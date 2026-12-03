@@ -1,0 +1,99 @@
+---
+import { projets, url } from "@/lib/projets";
+const mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+const debut = (d: string) => { const [a, m] = d.split("-"); return { cle: `${a}-${m ?? "01"}`, nom: m ? `${mois[+m - 1]} ${a}` : a }; };
+const groupes = new Map<string, { nom: string; liste: typeof projets }>();
+for (const p of projets) {
+  const d = [...p.etapes.map((e) => e.date)].sort()[0];
+  if (!d) continue;
+  const k = debut(d.slice(0, 7));
+  if (!groupes.has(k.cle)) groupes.set(k.cle, { nom: k.nom, liste: [] });
+  groupes.get(k.cle)!.liste.push(p);
+}
+const frise = [...groupes].sort(([a], [b]) => a.localeCompare(b)).map(([, g]) => g);
+const principes = [
+  ["De bout en bout", "L’idée, le dessin, le code, la mise en ligne : une seule personne tient le fil, du premier croquis au dernier détail."],
+  ["Utile avant tout", "Ce qui compte, c’est ce qui reste utile une fois l’onglet refermé."],
+  ["Chez vous d’abord", "Le local quand il suffit, l’hébergement maison quand c’est possible, et pas d’abonnement imposé."],
+  ["Pensé pour l’IA", "Beaucoup de projets se branchent à l’assistant que vous utilisez déjà, au lieu d’en facturer un de plus."],
+];
+---
+<section class="atelier" id="atelier" data-nuit aria-labelledby="t-atelier">
+  <div class="cadre">
+    <h2 id="t-atelier" class="t-grand" data-plis>Un labo, une personne, beaucoup d’idées menées au bout.</h2>
+    <div class="principes">
+      {principes.map(([t, x]) => <div data-leve><h3>{t}</h3><p>{x}</p></div>)}
+    </div>
+    <div class="frise" data-frise>
+      <svg class="fil" aria-hidden="true"><defs><linearGradient id="fil-g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#6f98ff" /><stop offset=".55" stop-color="#38c8e0" /><stop offset="1" stop-color="#7fe9cb" /></linearGradient></defs><path data-ombre /><path data-trait /></svg>
+      <i class="perle" data-perle aria-hidden="true"></i>
+      <ol>
+        {frise.map((g) => (
+          <li data-jalon><h3>{g.nom}</h3><p>{g.liste.map((p, i) => <>{i > 0 && ", "}<a href={url(p)}>{p.nom}</a></>)}</p></li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+  .atelier { position: relative; z-index: 4; margin-top: calc(-1 * clamp(2rem, 5vw, 5rem)); background: var(--nuit); color: #f2f6ff; --encre: #f2f6ff; --fond: var(--nuit); --doux: #b4c0de; padding-block: clamp(6rem, 17vh, 12rem); border-radius: clamp(2rem, 5vw, 5rem) clamp(2rem, 5vw, 5rem) 0 0; overflow: clip; }
+  @supports (corner-shape: squircle) { .atelier { corner-shape: squircle; border-radius: clamp(3rem, 9vw, 9rem) clamp(3rem, 9vw, 9rem) 0 0; } }
+  .atelier::before { content: ""; position: absolute; inset: 0; background: radial-gradient(50rem 50rem at 100% 0, #1f4fd84d, transparent 70%), radial-gradient(60rem 60rem at 0 80%, #0c9b7f3d, transparent 70%); }
+  .cadre { position: relative; }
+  h2 { max-width: 15ch; }
+  .principes { display: grid; gap: 2.4rem clamp(1.5rem, 4vw, 4rem); margin-top: clamp(3rem, 9vh, 6rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+  .principes h3 { font-family: var(--display); font-size: 1.5rem; letter-spacing: -0.025em; margin-bottom: 0.7rem; }
+  .principes p { color: var(--doux); }
+  .frise { position: relative; margin-top: clamp(5rem, 16vh, 10rem); }
+  .fil { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .fil path { fill: none; stroke-width: 3; stroke-linecap: round; }
+  [data-ombre] { stroke: #ffffff14; } [data-trait] { stroke: url(#fil-g); }
+  .perle { position: absolute; left: 0; top: 0; width: 1.7rem; height: 1.7rem; margin: -0.85rem; background: linear-gradient(135deg, #bcd0ff, #2a58e6 45%, #0c9b7f); rotate: 45deg; border-radius: 0.45rem; box-shadow: 0 0 2.6rem 0.4rem #3f74ff99; }
+  ol { position: relative; display: grid; gap: clamp(4rem, 12vh, 8rem); }
+  li { width: min(100%, 25rem); transition: opacity 0.7s, translate 1s var(--glisse); }
+  li:nth-child(even) { margin-left: auto; }
+  :global(html.js) li:not([data-vu]) { opacity: 0.22; translate: 0 1.6rem; }
+  li h3 { font-family: var(--display); font-size: clamp(1.5rem, 2.4vw, 2.2rem); letter-spacing: -0.03em; margin-bottom: 0.5rem; }
+  li h3::first-letter { text-transform: uppercase; }
+  li p { color: var(--doux); line-height: 1.7; }
+  li a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 0.5s var(--glisse), color 0.3s; }
+  li a:hover { color: #fff; background-size: 100% 1px; }
+  @media (max-width: 760px) { li, li:nth-child(even) { margin-left: 3.6rem; width: auto; } }
+</style>
+
+<script>
+  import { ScrollTrigger } from "@/lib/defilement";
+  import { reduit } from "@/lib/qualite";
+  const f = document.querySelector<HTMLElement>("[data-frise]")!;
+  const jalons = [...f.querySelectorAll<HTMLElement>("[data-jalon]")];
+  const trait = f.querySelector<SVGPathElement>("[data-trait]")!, ombre = f.querySelector<SVGPathElement>("[data-ombre]")!, perle = f.querySelector<HTMLElement>("[data-perle]")!;
+  let long = 1;
+  const tracer = () => {
+    const W = f.clientWidth, H = f.clientHeight, mob = W < 760, n = jalons.length;
+    const pts: [number, number][] = [[mob ? 18 : W * 0.5, -40]];
+    jalons.forEach((j, i) => {
+      const y = j.offsetTop + j.offsetHeight / 2;
+      pts.push(mob ? [i % 2 ? 30 : 8, y] : [i % 2 ? W * 0.56 : W * 0.44, y]);
+    });
+    pts.push([mob ? 18 : W * 0.5, H + 60]);
+    let d = `M${pts[0]}`;
+    for (let i = 1; i < pts.length; i++) { const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], k = (y1 - y0) * 0.5, amp = mob ? 0 : 0; d += `C${x0 + amp},${y0 + k} ${x1 - amp},${y1 - k} ${x1},${y1}`; }
+    trait.setAttribute("d", d); ombre.setAttribute("d", d);
+    long = trait.getTotalLength();
+    trait.style.strokeDasharray = `${long}`;
+    void n;
+  };
+  const poser = (p: number) => {
+    const pt = trait.getPointAtLength(long * p);
+    trait.style.strokeDashoffset = `${long * (1 - p)}`;
+    perle.style.translate = `${pt.x}px ${pt.y}px`;
+    jalons.forEach((j) => j.toggleAttribute("data-vu", pt.y > j.offsetTop - 10));
+  };
+  tracer();
+  if (reduit()) { poser(1); perle.hidden = true; }
+  else {
+    poser(0);
+    ScrollTrigger.create({ trigger: f, start: "top 62%", end: "bottom 62%", scrub: 0.6, onUpdate: (s) => poser(s.progress), onRefresh: (s) => { tracer(); poser(s.progress); } });
+  }
+</script>

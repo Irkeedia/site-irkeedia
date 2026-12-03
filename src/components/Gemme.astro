@@ -1,0 +1,14 @@
+---
+/* Le saphir du logo, en vectoriel : losange facetté */
+interface Props { class?: string }
+const { class: c } = Astro.props;
+---
+<svg class={c} viewBox="0 0 40 40" aria-hidden="true">
+  <path d="M20 2 38 20 20 38 2 20Z" fill="#163fb8" />
+  <path d="M20 2 38 20H27L20 13Z" fill="#3f74ff" />
+  <path d="M20 2 2 20h11l7-7Z" fill="#6f98ff" />
+  <path d="M38 20 20 38V27l7-7Z" fill="#0c9b7f" />
+  <path d="M2 20 20 38V27l-7-7Z" fill="#12308f" />
+  <path d="m20 13 7 7-7 7-7-7Z" fill="#2a58e6" />
+  <path d="m20 13 7 7H13Z" fill="#a9c4ff" opacity=".85" />
+</svg>

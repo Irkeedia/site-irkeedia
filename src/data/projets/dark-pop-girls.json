@@ -1,0 +1,179 @@
+{
+  "slug": "dark-pop-girls",
+  "nom": "Dark Pop Girls",
+  "categorie": "site",
+  "accroche": "Le média francophone des chanteuses de la dark pop, concerts vérifiés compris.",
+  "resume": "Un magazine en ligne sur les femmes de la dark pop : portraits, journal et agenda des concerts en Europe. Chaque date vient d’une source officielle, et une mascotte nommée Nyx répond aux questions.",
+  "concept": [
+    "Dark Pop Girls suit sept artistes de la dark pop internationale. Le site raconte leurs sorties, présente chacune dans une fiche, et surtout rassemble les dates de concert en France et en Europe, avec des liens qui mènent uniquement aux billetteries officielles.",
+    "On s’y promène comme dans une application : carrousel qui avance au défilement, orbe qui ondule, lexique en cartes à retourner, test de personnalité, lettre de contact en cartes de tarot. Nyx, petite poupée gothique en bas de l’écran, salue, réfléchit et répond avec des réponses préparées, sans IA payante.",
+    "Le site parle aussi aux assistants : en ajoutant une adresse dans Claude, ChatGPT ou Le Chat, on peut interroger l’agenda et les fiches en langage courant."
+  ],
+  "histoire": [
+    "Le projet démarre mi-novembre 2026. En quelques jours, le site existe en français et en anglais, avec une règle posée dès le départ : aucune date inventée, aucun revendeur, aucune photo d’artiste prise sur le web.",
+    "Un agent automatique est ensuite chargé de surveiller les billetteries trois fois par jour. Une date n’est publiée que si elle figure mot pour mot sur la page officielle, et elle disparaît si la billetterie la retire.",
+    "Fin novembre, une grande refonte baptisée « Édition de minuit » apporte les animations, et Nyx devient une vraie mascotte animée."
+  ],
+  "points": [
+    {
+      "titre": "Des dates vérifiées trois fois par jour",
+      "texte": "Un agent relit les sources officielles matin, midi et soir et affiche l’heure de son dernier passage."
+    },
+    {
+      "titre": "Aucune photo d’artiste",
+      "texte": "Toutes les ambiances sont générées et ne représentent personne de réel."
+    },
+    {
+      "titre": "Nyx, la mascotte",
+      "texte": "Six poses dessinées : elle respire, cligne des yeux, suit le curseur et sourit quand elle répond."
+    },
+    {
+      "titre": "Branché sur les assistants IA",
+      "texte": "Un serveur public en lecture seule propose huit outils : artistes, concerts, articles et recommandations."
+    },
+    {
+      "titre": "La confession",
+      "texte": "Le formulaire de contact est une lettre qui s’écrit au fil de cartes de tarot, scellée à la cire."
+    },
+    {
+      "titre": "Deux langues",
+      "texte": "Tout le site existe en français et en anglais, adresses comprises."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "7",
+      "libelle": "artistes suivies"
+    },
+    {
+      "valeur": "3×/jour",
+      "libelle": "vérification des dates"
+    },
+    {
+      "valeur": "8",
+      "libelle": "outils pour les assistants IA"
+    },
+    {
+      "valeur": "2",
+      "libelle": "langues"
+    }
+  ],
+  "technique": [
+    "Next.js 16",
+    "React 19",
+    "Tailwind CSS 4",
+    "GSAP",
+    "Three.js",
+    "Cloudflare Workers",
+    "MCP"
+  ],
+  "etapes": [
+    {
+      "date": "2026-11-14",
+      "texte": "Premières pages, direction artistique et premiers articles."
+    },
+    {
+      "date": "2026-11-15",
+      "texte": "Agent de surveillance des concerts, version anglaise, accès pour les IA."
+    },
+    {
+      "date": "2026-11-22",
+      "texte": "Refonte « Édition de minuit » : animations, carrousel, nouvel accueil."
+    },
+    {
+      "date": "2026-11-23",
+      "texte": "Nyx devient une mascotte animée, animations des pages intérieures."
+    }
+  ],
+  "annee": "2026",
+  "statut": "En ligne",
+  "lien": "https://darkpopgirls.com",
+  "prive": true,
+  "couleurs": [
+    "#a8102a",
+    "#e4adb7"
+  ],
+  "captures": [
+    {
+      "src": "/images/dark-pop-girls/01-accueil.webp",
+      "petit": "/images/dark-pop-girls/01-accueil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’accueil, son orbe et le compte à rebours"
+    },
+    {
+      "src": "/images/dark-pop-girls/02-carrousel.webp",
+      "petit": "/images/dark-pop-girls/02-carrousel-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La pile de cartes des artistes incontournables"
+    },
+    {
+      "src": "/images/dark-pop-girls/03-saison.webp",
+      "petit": "/images/dark-pop-girls/03-saison-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La saison en un coup d’œil"
+    },
+    {
+      "src": "/images/dark-pop-girls/05-ton-ia.webp",
+      "petit": "/images/dark-pop-girls/05-ton-ia-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Brancher son assistant IA sur le site"
+    },
+    {
+      "src": "/images/dark-pop-girls/06-confession.webp",
+      "petit": "/images/dark-pop-girls/06-confession-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La confession, en cartes de tarot"
+    },
+    {
+      "src": "/images/dark-pop-girls/07-dico.webp",
+      "petit": "/images/dark-pop-girls/07-dico-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le petit dico qui mord"
+    },
+    {
+      "src": "/images/dark-pop-girls/08-accueil-telephone.webp",
+      "petit": "/images/dark-pop-girls/08-accueil-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil sur téléphone"
+    },
+    {
+      "src": "/images/dark-pop-girls/09-nyx-telephone.webp",
+      "petit": "/images/dark-pop-girls/09-nyx-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Nyx répond aux questions"
+    },
+    {
+      "src": "/images/dark-pop-girls/10-calendrier-telephone.webp",
+      "petit": "/images/dark-pop-girls/10-calendrier-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le calendrier des concerts"
+    }
+  ]
+}

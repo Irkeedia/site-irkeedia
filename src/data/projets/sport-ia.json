@@ -1,0 +1,158 @@
+{
+  "slug": "sport-ia",
+  "nom": "Sport",
+  "categorie": "app",
+  "accroche": "L’app de sport que n’importe quelle IA peut piloter.",
+  "resume": "Une app iPhone de musculation, de chrono et d’alimentation, reliée à l’IA de son choix. L’IA prépare la séance, l’iPhone la déroule, série après série.",
+  "concept": [
+    "On demande à son IA de préparer une séance ; elle apparaît aussitôt sur l’iPhone, prête à démarrer. L’app compte les séries, lance les repos, préremplit les charges et garde le carnet de progression.",
+    "La même liaison sert au reste : créer un HIIT que le chrono fait défiler seul, lancer un minuteur, noter un repas et voir ce qu’il reste à manger dans la journée. L’app ne fabrique pas d’IA ; elle ouvre une porte standard à celle que l’on utilise déjà.",
+    "À la salle, sans réseau, tout continue : l’iPhone garde une copie et envoie ses changements dès que la connexion revient."
+  ],
+  "histoire": [
+    "Sport reprend le meilleur d’un outil personnel plus vaste, MyCare4AI : son moteur de séance, son chrono et sa nutrition. Tout ce qui touche à la santé a été laissé de côté pour en faire une app autonome.",
+    "La première version est construite le 15 novembre 2026 : l’app native, son serveur et son connecteur. Le même jour arrivent Apple Santé dans les deux sens, une interface en blocs de couleur et un tutoriel pour relier Claude, ChatGPT ou Le Chat.",
+    "La liaison a été simplifiée ensuite : au lieu de recopier un code, on autorise l’IA directement depuis l’app."
+  ],
+  "points": [
+    {
+      "titre": "Ouverte à toutes les IA",
+      "texte": "Le connecteur suit le standard MCP : toute IA capable de s’y brancher peut lire et préparer l’entraînement."
+    },
+    {
+      "titre": "La séance se déroule seule",
+      "texte": "Série faite, repos, série suivante préremplie : le téléphone mène le rythme, y compris pour les séries dégressives ou alternées."
+    },
+    {
+      "titre": "Sans mot de passe",
+      "texte": "Le compte se crée à la première ouverture, sans e-mail. Les données sont chiffrées sur le serveur."
+    },
+    {
+      "titre": "Un minuteur à distance",
+      "texte": "L’IA peut lancer un chrono sans que l’app soit ouverte : une notification réveille l’iPhone."
+    },
+    {
+      "titre": "Des calories calculées",
+      "texte": "Dépense, repas et objectifs sont calculés par le serveur avec des formules connues, jamais par une IA payée en coulisses."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "20",
+      "libelle": "outils offerts à l’IA"
+    },
+    {
+      "valeur": "4",
+      "libelle": "onglets"
+    }
+  ],
+  "technique": [
+    "Swift",
+    "SwiftUI",
+    "iOS 26",
+    "Next.js",
+    "MCP",
+    "OAuth 2.1",
+    "HealthKit"
+  ],
+  "etapes": [
+    {
+      "date": "2026-11-15",
+      "texte": "Première version : app iPhone et serveur pilotés par une IA."
+    },
+    {
+      "date": "2026-11-15",
+      "texte": "Apple Santé, dans les deux sens, et mise en ligne du serveur."
+    },
+    {
+      "date": "2026-11-15",
+      "texte": "Nouveau design en blocs de couleur et tutoriel de liaison."
+    },
+    {
+      "date": "2026-11-15",
+      "texte": "Autorisation d’une IA directement depuis l’iPhone."
+    }
+  ],
+  "annee": "2026",
+  "statut": "En développement",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#CFF76F",
+    "#22A06B"
+  ],
+  "captures": [
+    {
+      "src": "/images/sport-ia/01-aujourdhui.webp",
+      "petit": "/images/sport-ia/01-aujourdhui-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil du jour. Données de démonstration"
+    },
+    {
+      "src": "/images/sport-ia/02-seance-preparee.webp",
+      "petit": "/images/sport-ia/02-seance-preparee-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Une séance préparée par l’IA. Données de démonstration"
+    },
+    {
+      "src": "/images/sport-ia/03-serie-en-cours.webp",
+      "petit": "/images/sport-ia/03-serie-en-cours-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Une série en cours. Données de démonstration"
+    },
+    {
+      "src": "/images/sport-ia/04-repos.webp",
+      "petit": "/images/sport-ia/04-repos-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le repos, puis la suite. Données de démonstration"
+    },
+    {
+      "src": "/images/sport-ia/05-tabata.webp",
+      "petit": "/images/sport-ia/05-tabata-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Un Tabata qui défile seul. Données de démonstration"
+    },
+    {
+      "src": "/images/sport-ia/06-semaine.webp",
+      "petit": "/images/sport-ia/06-semaine-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La semaine en blocs de couleur. Données de démonstration"
+    },
+    {
+      "src": "/images/sport-ia/07-nutrition.webp",
+      "petit": "/images/sport-ia/07-nutrition-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’alimentation du jour. Données de démonstration"
+    },
+    {
+      "src": "/images/sport-ia/08-chronos.webp",
+      "petit": "/images/sport-ia/08-chronos-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les chronos. Données de démonstration"
+    }
+  ]
+}

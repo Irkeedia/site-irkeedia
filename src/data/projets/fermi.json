@@ -1,0 +1,204 @@
+{
+  "slug": "fermi",
+  "nom": "Fermi",
+  "categorie": "app",
+  "accroche": "Plonger d’un seul geste, du cosmos jusqu’aux quarks.",
+  "resume": "Une app iPhone en 3D pour comprendre le nucléaire et le quantique en manipulant. On écarte deux doigts et l’on descend d’une échelle, de la centrale au cœur, de l’atome au noyau.",
+  "concept": [
+    "Fermi est un seul univers en trois dimensions, sans menu ni liste de chapitres. On se déplace en plongeant : la centrale contient un bâtiment, qui contient une cuve, qui contient un cœur, un assemblage, un crayon, une pastille, un cristal, un atome, un noyau, puis un nucléon. On remonte de la même façon.",
+    "Chaque étape est un lieu à manipuler, avec ses pièces à toucher, ses commandes, ses mesures en direct et sa simulation. Un curseur y change la physique : la puissance d’un réacteur, le courant d’un plasma, la forme d’un atome d’hydrogène. Trois niveaux de lecture accompagnent chaque pièce : l’essentiel, l’approfondi et les équations.",
+    "L’app s’adresse à toute personne curieuse, sans formation en physique. On y navigue d’un pouce, en vue hologramme, réaliste ou rayons X, et dix-huit visites guidées racontent les grandes histoires : la fission, les fentes d’Young, Tchernobyl, le trou noir."
+  ],
+  "histoire": [
+    "Fermi est née dans la nuit du 2 au 3 décembre 2026, quatre-vingt-quatre ans jour pour jour après la mise en marche du premier réacteur nucléaire artificiel par Enrico Fermi, à Chicago. L’idée et la direction sont de Mathieu Toffolon ; le code et les textes ont été écrits avec Claude.",
+    "Les premiers essais ont tout de suite changé le projet. La règle graduée est devenue une navigation complète au pouce, puis le zoom a été connecté partout pour ne plus jamais tomber dans le vide. Dans la journée sont arrivés la relativité, le CERN, le Big Bang, la médecine nucléaire, la physique cachée dans un téléphone et la vue réaliste.",
+    "Une relecture complète a ensuite corrigé dix-neuf erreurs de physique. La documentation dit aussi ce qui est simplifié et ce qui reste à vérifier : les textes n’ont pas encore été relus par un physicien."
+  ],
+  "points": [
+    {
+      "titre": "Plus de quarante ordres de grandeur",
+      "texte": "Le plus grand champ de vision mesure 93 milliards d’années-lumière, le plus petit un attomètre. Le moteur change de repère pendant la plongée pour rester précis."
+    },
+    {
+      "titre": "Un réacteur qui tourne vraiment",
+      "texte": "Une simulation unique anime toute la centrale. Baisser les grappes dans la salle de commande se voit dans le cœur, la turbine et le réseau électrique."
+    },
+    {
+      "titre": "Un moteur 3D fait maison",
+      "texte": "Aucun fichier 3D, aucune photo, aucune bibliothèque externe : formes, matières, volumes et sons sont fabriqués par du code Swift et Metal."
+    },
+    {
+      "titre": "Un trou noir calculé pixel par pixel",
+      "texte": "La déformation de la lumière autour du trou noir vient du trajet des rayons, recalculé pour chaque point de l’écran."
+    },
+    {
+      "titre": "Claude comme guide",
+      "texte": "Une fois la liaison activée, Claude voit le lieu affiché, montre une pièce, pose une question ou compose une visite sur mesure."
+    },
+    {
+      "titre": "La triche est annoncée",
+      "texte": "Quand une échelle, un temps ou un effet est simplifié, la fiche le dit."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "105",
+      "libelle": "lieux à explorer"
+    },
+    {
+      "valeur": "734",
+      "libelle": "fiches"
+    },
+    {
+      "valeur": "624",
+      "libelle": "commandes à manipuler"
+    },
+    {
+      "valeur": "18",
+      "libelle": "visites guidées"
+    }
+  ],
+  "technique": [
+    "Swift",
+    "SwiftUI",
+    "Metal",
+    "iOS 26",
+    "MCP"
+  ],
+  "etapes": [
+    {
+      "date": "2026-12-02",
+      "texte": "Première version dans la nuit : le moteur, la centrale, le réacteur simulé, le quantique et la fusion."
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Navigation au pouce, zoom continu, liaison avec Claude et quatre nouveaux mondes."
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Documentation complète, monde par monde."
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Relecture du code et correction de dix-neuf erreurs de physique."
+    }
+  ],
+  "annee": "2026",
+  "statut": "Usage personnel",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#2BD9FF",
+    "#FF3DBB"
+  ],
+  "captures": [
+    {
+      "src": "/images/fermi/01-cosmos.webp",
+      "petit": "/images/fermi/01-cosmos-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le Cosmos, carte des douze mondes"
+    },
+    {
+      "src": "/images/fermi/02-trou-noir.webp",
+      "petit": "/images/fermi/02-trou-noir-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le trou noir, rendu du moteur"
+    },
+    {
+      "src": "/images/fermi/03-tokamak.webp",
+      "petit": "/images/fermi/03-tokamak-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Un tokamak en coupe et son plasma"
+    },
+    {
+      "src": "/images/fermi/04-coeur-reacteur.webp",
+      "petit": "/images/fermi/04-coeur-reacteur-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le cœur du réacteur, en puissance"
+    },
+    {
+      "src": "/images/fermi/05-centrale.webp",
+      "petit": "/images/fermi/05-centrale-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La centrale, du fleuve aux lignes électriques"
+    },
+    {
+      "src": "/images/fermi/06-fentes-young.webp",
+      "petit": "/images/fermi/06-fentes-young-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les fentes d’Young, en visite guidée"
+    },
+    {
+      "src": "/images/fermi/07-salle-commande.webp",
+      "petit": "/images/fermi/07-salle-commande-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La salle de commande du réacteur simulé"
+    },
+    {
+      "src": "/images/fermi/08-atome-hydrogene.webp",
+      "petit": "/images/fermi/08-atome-hydrogene-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’atome d’hydrogène et ses niveaux"
+    },
+    {
+      "src": "/images/fermi/09-fiche-proton.webp",
+      "petit": "/images/fermi/09-fiche-proton-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Une fiche, à trois niveaux de lecture"
+    },
+    {
+      "src": "/images/fermi/10-fusion-laser.webp",
+      "petit": "/images/fermi/10-fusion-laser-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La fusion par laser, en vue réaliste"
+    },
+    {
+      "src": "/images/fermi/11-salle-machines.webp",
+      "petit": "/images/fermi/11-salle-machines-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La salle des machines, en vue réaliste"
+    },
+    {
+      "src": "/images/fermi/12-reaction-en-chaine.webp",
+      "petit": "/images/fermi/12-reaction-en-chaine-p.webp",
+      "l": 1000,
+      "h": 2168,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La réaction en chaîne, neutron par neutron"
+    }
+  ]
+}

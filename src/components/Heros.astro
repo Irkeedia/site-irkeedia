@@ -1,0 +1,81 @@
+---
+import Fleche from "./Fleche.astro";
+import Gemme from "./Gemme.astro";
+---
+<section class="heros" data-heros>
+  <div class="ecran">
+    <div class="lueurs" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="secours" aria-hidden="true"><Gemme /></div>
+    <div class="cadre interieur">
+      <h1 class="t-geant" data-titre>
+        <span data-ligne>Des idées</span>
+        <span data-ligne class="decale">qui prennent</span>
+        <span data-ligne>forme.</span>
+      </h1>
+      <div class="bas">
+        <p class="t-sous">Irkeedia Labs est le laboratoire de Mathieu Toffolon. Des applications, des jeux, des sites et des intelligences artificielles, du premier croquis à la mise en ligne.</p>
+        <div class="actions">
+          <a class="bouton" href="#projets">Voir les projets <Fleche /></a>
+        </div>
+      </div>
+    </div>
+    <canvas data-pierre aria-hidden="true"></canvas>
+  </div>
+</section>
+
+<style>
+  .heros { position: relative; height: 230svh; color: #080b16; }
+  .ecran { position: sticky; top: 0; height: 100svh; overflow: clip; isolation: isolate; background: var(--perle); }
+  .lueurs i { position: absolute; border-radius: 50%; aspect-ratio: 1; will-change: transform; }
+  .lueurs i:nth-child(1) { width: 95vmax; right: -30vmax; top: -45vmax; background: radial-gradient(closest-side, #a9c6ff, #a9c6ff00); animation: derive 19s ease-in-out infinite alternate; }
+  .lueurs i:nth-child(2) { width: 80vmax; left: -28vmax; bottom: -42vmax; background: radial-gradient(closest-side, #9ff0d9, #9ff0d900); animation: derive 23s ease-in-out infinite alternate-reverse; }
+  .lueurs i:nth-child(3) { width: 50vmax; left: 34vw; top: 30vh; background: radial-gradient(closest-side, #ffffff, #ffffff00); animation: derive 15s ease-in-out infinite alternate; }
+  @keyframes derive { from { transform: translate3d(-4%, -3%, 0) scale(0.95); } to { transform: translate3d(6%, 5%, 0) scale(1.1); } }
+  .interieur { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: clamp(1.6rem, 4vh, 3.5rem); padding-block: 6.5rem clamp(1.6rem, 5vh, 3.6rem); }
+  h1 span { display: block; width: max-content; max-width: 100%; }
+  .decale { margin-left: clamp(0rem, 9vw, 11rem); }
+  .bas { display: grid; gap: 1.6rem; align-items: end; }
+  .bas p { max-width: 35rem; color: #1c2338; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; opacity: 0; transition: opacity 0.9s; }
+  canvas[data-pret] { opacity: 1; }
+  .actions { position: relative; z-index: 3; }
+  .secours { position: absolute; right: 8vw; top: 18vh; width: min(40vw, 30rem); opacity: 0.9; }
+  :global(html.pierre) .secours { display: none; }
+  .secours :global(svg) { width: 100%; filter: drop-shadow(0 3rem 4rem #1f4fd855); }
+  @media (min-width: 900px) { .bas { grid-template-columns: 1fr auto; } }
+  @media (max-width: 760px) {
+    .t-geant { font-size: clamp(2.9rem, 15.6vw, 6.5rem); }
+    .decale { margin-left: 0; }
+    .interieur { justify-content: flex-end; }
+    .secours { right: 10%; top: 12vh; width: 60vw; }
+  }
+  @media (prefers-reduced-motion: reduce) { .heros { height: 100svh; } }
+</style>
+
+<script>
+  import { creerPierre } from "@/lib/pierre";
+  import { ScrollTrigger, gsap } from "@/lib/defilement";
+  import { reduit, niveau, approche } from "@/lib/qualite";
+
+  const zone = document.querySelector<HTMLElement>("[data-heros]")!;
+  const ecran = zone.querySelector<HTMLElement>(".ecran")!;
+  const canvas = zone.querySelector<HTMLCanvasElement>("[data-pierre]")!;
+  const titre = zone.querySelector<HTMLElement>("[data-titre]")!;
+  let p: ReturnType<typeof creerPierre> = null;
+  if (niveau()) {
+    document.documentElement.classList.add("pierre");
+    /* Le texte d'abord, la pierre juste après : la page répond tout de suite */
+    const lancer = () => { p = creerPierre(canvas, ecran, titre); requestAnimationFrame(() => canvas.setAttribute("data-pret", "")); };
+    document.fonts.ready.then(() => approche(ecran, lancer));
+  }
+  if (!reduit()) {
+    const bas = zone.querySelector(".bas");
+    ScrollTrigger.create({
+      trigger: zone, start: "top top", end: "bottom bottom",
+      onUpdate: (s) => {
+        p?.plonge(s.progress);
+        gsap.set(bas, { opacity: 1 - Math.min(1, s.progress * 4), y: -40 * s.progress });
+      },
+    });
+  } 
+</script>

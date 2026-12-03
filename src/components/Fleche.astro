@@ -1,0 +1,7 @@
+---
+interface Props { sort?: boolean }
+const { sort } = Astro.props;
+---
+<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {sort ? <path d="M5.5 14.5 14.5 5.5M7.5 5.5h7v7" /> : <path d="M3 10h14M11 4l6 6-6 6" />}
+</svg>

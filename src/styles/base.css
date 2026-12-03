@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Irkeedia Labs — fondations
+   Tout part du saphir du logo : une pierre (le point du « i ») et son dégradé
+   saphir → émeraude. Deux ambiances : la perle (jour) et l'intérieur de la pierre (nuit).
+   ========================================================================== */
+
+@font-face {
+  font-family: "Flex";
+  src: url("/fonts/google-sans-flex.woff2") format("woff2");
+  font-weight: 300 800;
+  font-stretch: 80% 130%;
+  font-display: swap;
+}
+/* Coupe d'affichage, arrondie, figée : la même en HTML et dans la texture WebGL. */
+@font-face {
+  font-family: "Irkeedia Display";
+  src: url("/fonts/irkeedia-display.woff2") format("woff2");
+  font-weight: 590;
+  font-display: swap;
+}
+
+@property --fond { syntax: "<color>"; inherits: true; initial-value: #f3f5fa; }
+@property --encre { syntax: "<color>"; inherits: true; initial-value: #080b16; }
+@property --teinte { syntax: "<color>"; inherits: true; initial-value: #1f4fd8; }
+@property --angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+:root {
+  --perle: #f3f5fa;
+  --blanc: #ffffff;
+  --nuit: #050a22;
+  --nuit-2: #0a1233;
+  --saphir: #1f4fd8;
+  --saphir-vif: #3f74ff;
+  --emeraude: #0c9b7f;
+  --menthe: #7fe9cb;
+
+  --fond: var(--perle);
+  --encre: #080b16;
+  --teinte: var(--saphir);
+  --doux: color-mix(in oklab, var(--encre) 66%, transparent);
+  --tenu: color-mix(in oklab, var(--encre) 55%, transparent);
+  --filet: color-mix(in oklab, var(--encre) 12%, transparent);
+  --voile: color-mix(in oklab, var(--encre) 5%, transparent);
+
+  --display: "Irkeedia Display", "Flex", ui-rounded, system-ui, sans-serif;
+  --texte: "Flex", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --gouttiere: clamp(1.15rem, 4vw, 4rem);
+  --large: 92rem;
+  --rayon: clamp(1.4rem, 2.4vw, 2.5rem);
+  --rayon-s: 1.1rem;
+
+  /* Ressorts (linear() généré) : toutes les courbes du site en dérivent */
+  --ressort: linear(0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1.004 83.8%, 1);
+  --glisse: cubic-bezier(0.22, 1, 0.36, 1);
+  --souple: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html {
+  background: var(--fond);
+  color: var(--encre);
+  font-family: var(--texte);
+  font-variation-settings: "ROND" 60;
+  font-optical-sizing: none;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in oklab, var(--encre) 30%, transparent) transparent;
+}
+body { min-height: 100svh; overflow-x: clip; line-height: 1.6; font-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem); }
+img, svg, canvas, video { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; font-variation-settings: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+ul, ol { list-style: none; padding: 0; }
+h1, h2, h3 { font-weight: 590; line-height: 0.98; letter-spacing: -0.035em; text-wrap: balance; }
+p { text-wrap: pretty; }
+::selection { background: var(--teinte); color: #fff; }
+:focus-visible { outline: 2.5px solid var(--teinte); outline-offset: 4px; border-radius: 0.6rem; }
+[hidden] { display: none !important; }
+
+.cadre { width: 100%; max-width: var(--large); margin-inline: auto; padding-inline: var(--gouttiere); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.saut { position: fixed; left: 1rem; top: -5rem; z-index: 100; padding: 0.8rem 1.2rem; border-radius: 99rem; background: var(--encre); color: var(--fond); transition: top 0.25s; }
+.saut:focus { top: 1rem; }
+
+.t-geant { font-family: var(--display); font-size: clamp(3.2rem, 12.6vw, 13.5rem); line-height: 0.88; letter-spacing: -0.05em; }
+.t-grand { font-family: var(--display); font-size: clamp(2.5rem, 7.4vw, 7.4rem); line-height: 0.94; letter-spacing: -0.042em; }
+.t-titre { font-family: var(--display); font-size: clamp(2rem, 4.4vw, 4.2rem); line-height: 1; letter-spacing: -0.034em; }
+.t-sous { font-size: clamp(1.2rem, 1rem + 0.9vw, 1.75rem); line-height: 1.38; letter-spacing: -0.012em; font-weight: 400; }
+.t-petit { font-size: 0.9375rem; line-height: 1.5; }
+
+/* Courbure continue là où le navigateur la connaît */
+.galbe { border-radius: var(--rayon); }
+@supports (corner-shape: squircle) {
+  .galbe { corner-shape: squircle; border-radius: calc(var(--rayon) * 1.7); }
+}
+
+/* Bouton : une goutte. Le fond coule depuis le point d'entrée du pointeur. */
+.bouton {
+  --bx: 50%; --by: 100%;
+  position: relative; isolation: isolate; overflow: clip;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.7rem;
+  min-height: 3.5rem; padding: 0.9rem 1.7rem; border-radius: 99rem;
+  background: var(--encre); color: var(--fond);
+  font-weight: 560; letter-spacing: -0.01em; white-space: nowrap;
+  transition: transform 0.7s var(--ressort), color 0.4s var(--glisse), border-radius 0.6s var(--ressort);
+}
+.bouton::before {
+  content: ""; position: absolute; z-index: -1; left: var(--bx); top: var(--by);
+  width: 2.4em; aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; scale: 0;
+  background: linear-gradient(120deg, var(--saphir-vif), var(--emeraude));
+  transition: scale 0.8s var(--glisse);
+}
+.bouton:hover::before, .bouton:focus-visible::before { scale: 20; }
+.bouton:hover { color: #fff; }
+.bouton:active { transform: scale(0.95); }
+.bouton.clair { background: color-mix(in oklab, var(--encre) 8%, transparent); color: var(--encre); }
+.bouton svg { width: 1.1em; transition: translate 0.6s var(--ressort); }
+.bouton:hover svg { translate: 0.2em 0; }
+.bouton.sort:hover svg { translate: 0.12em -0.12em; }
+
+/* Passage d'une page à l'autre : vraies transitions natives, sans JavaScript */
+@view-transition { navigation: auto; }
+::view-transition-group(*) { animation-duration: 0.75s; animation-timing-function: var(--glisse); }
+::view-transition-old(root) { animation: vt-sort 0.4s var(--souple) both; }
+::view-transition-new(root) { animation: vt-entre 0.65s 0.08s var(--glisse) both; }
+::view-transition-image-pair(couverture) { isolation: auto; }
+::view-transition-old(couverture), ::view-transition-new(couverture) { height: 100%; width: 100%; object-fit: cover; mix-blend-mode: normal; }
+@keyframes vt-sort { to { opacity: 0; scale: 0.985; } }
+@keyframes vt-entre { from { opacity: 0; translate: 0 1.6rem; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  @view-transition { navigation: none; }
+}

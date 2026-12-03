@@ -1,0 +1,125 @@
+{
+  "slug": "silence-of-celeste",
+  "nom": "Silence of Céleste",
+  "categorie": "site",
+  "accroche": "Une plateforme e-commerce complète, encore derrière sa porte.",
+  "resume": "Boutique, vendeurs partenaires, espaces clients, abonnements et assistante : une place de marché entière construite au labo. Elle est réservée aux adultes et reste en accès restreint.",
+  "concept": [
+    "Silence of Céleste est la plus grosse plateforme web du labo. Elle réunit une boutique de marque, des vendeurs extérieurs qui tiennent leur propre espace, des services et la présentation d’une application de suivi.",
+    "Côté client, tout le parcours d’une vraie boutique : compte, commandes, abonnements et conseils. Côté vendeur, un tableau de bord pour les produits et les ventes. L’ensemble existe en français et en anglais.",
+    "Le site s’arrête aujourd’hui à une page d’attente. Le détail du produit reste confidentiel jusqu’à l’ouverture."
+  ],
+  "histoire": [
+    "C’est le plus ancien des grands projets web du laboratoire : le premier enregistrement date de mai 2025, et le mois de juin suivant en compte près de cent cinquante. Les débuts portent surtout sur l’image, la mise en page et les animations.",
+    "À l’automne 2025 puis en mars 2026, la vitrine devient une plateforme : catalogue, comptes, espace client, espace vendeur, administration, abonnements et versions en deux langues.",
+    "En août 2026, un audit technique complet passe le code au crible. Les défauts les plus graves sont corrigés et le poids des images ramené de 213 à 50 Mo, avant une ouverture qui reste à décider."
+  ],
+  "points": [
+    {
+      "titre": "Deux espaces bien séparés",
+      "texte": "Les clients suivent leurs commandes, les professionnels gèrent leurs produits et leurs ventes, chacun dans son interface."
+    },
+    {
+      "titre": "Plusieurs vendeurs, un seul panier",
+      "texte": "Le panier regroupe les articles par boutique, quel que soit le vendeur."
+    },
+    {
+      "titre": "Une porte fermée à clé",
+      "texte": "Tant que le lancement n’est pas décidé, chaque visite est renvoyée vers la page d’attente et les moteurs de recherche sont écartés."
+    },
+    {
+      "titre": "Une identité de film",
+      "texte": "Néons violets, noir profond, matières : chaque page est composée comme une affiche."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "51",
+      "libelle": "pages dans le projet"
+    },
+    {
+      "valeur": "80",
+      "libelle": "composants"
+    },
+    {
+      "valeur": "2",
+      "libelle": "langues"
+    }
+  ],
+  "technique": [
+    "Astro 5",
+    "React 19",
+    "Tailwind CSS",
+    "Stripe",
+    "PostgreSQL (Neon)",
+    "Vercel"
+  ],
+  "etapes": [
+    {
+      "date": "2025-05",
+      "texte": "Premiers écrans et identité visuelle."
+    },
+    {
+      "date": "2025-06",
+      "texte": "Mois de construction intense de la vitrine."
+    },
+    {
+      "date": "2025-10",
+      "texte": "Suite du chantier : pages, contenus et mise en page."
+    },
+    {
+      "date": "2026-03",
+      "texte": "Espaces client et vendeur, abonnements, page d’attente."
+    },
+    {
+      "date": "2026-08",
+      "texte": "Audit technique complet et corrections."
+    }
+  ],
+  "annee": "2025",
+  "statut": "En développement",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#7c3aed",
+    "#f04dd6"
+  ],
+  "captures": [
+    {
+      "src": "/images/silence-of-celeste/10-univers.webp",
+      "petit": "/images/silence-of-celeste/10-univers-p.webp",
+      "l": 1820,
+      "h": 1137,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’univers visuel de la marque (visuel généré)"
+    },
+    {
+      "src": "/images/silence-of-celeste/11-univers-boutique.webp",
+      "petit": "/images/silence-of-celeste/11-univers-boutique-p.webp",
+      "l": 1820,
+      "h": 1137,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’entrée de la boutique (visuel généré)"
+    },
+    {
+      "src": "/images/silence-of-celeste/06-connexion.webp",
+      "petit": "/images/silence-of-celeste/06-connexion-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Deux entrées : client ou professionnel"
+    },
+    {
+      "src": "/images/silence-of-celeste/07-acces-reserve.webp",
+      "petit": "/images/silence-of-celeste/07-acces-reserve-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La porte du site, aujourd’hui : accès réservé"
+    }
+  ]
+}

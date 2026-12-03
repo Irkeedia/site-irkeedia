@@ -1,0 +1,172 @@
+{
+ "fermi": {
+  "type": "telephones",
+  "images": [
+   "03-tokamak",
+   "04-coeur-reacteur",
+   "06-fentes-young"
+  ]
+ },
+ "conquete-voix-basse": {
+  "type": "plein",
+  "images": [
+   "02-planete"
+  ],
+  "cadrage": "50% 50%"
+ },
+ "silence-of-celeste": {
+  "type": "plein",
+  "images": [
+   "10-univers"
+  ],
+  "cadrage": "50% 50%"
+ },
+ "reflexoharri": {
+  "type": "plein",
+  "images": [
+   "04-visite-pied"
+  ],
+  "cadrage": "50% 50%"
+ },
+ "trading-ia": {
+  "type": "fenetre",
+  "images": [
+   "01-cockpit",
+   "07-cockpit-telephone"
+  ]
+ },
+ "celeste-fard": {
+  "type": "plein",
+  "images": [
+   "01-accueil"
+  ],
+  "cadrage": "50% 40%"
+ },
+ "dark-pop-girls": {
+  "type": "plein",
+  "images": [
+   "01-accueil"
+  ],
+  "cadrage": "50% 40%"
+ },
+ "parenthese-repit": {
+  "type": "telephones",
+  "images": [
+   "07-services-telephone",
+   "06-accueil-telephone",
+   "08-pourquoi-telephone"
+  ]
+ },
+ "the-hunt-3d": {
+  "type": "plein",
+  "images": [
+   "02-abysse-azur"
+  ],
+  "cadrage": "50% 50%"
+ },
+ "the-hunt": {
+  "type": "plein",
+  "images": [
+   "04-secteur-soleil"
+  ],
+  "cadrage": "50% 50%"
+ },
+ "dead-grid": {
+  "type": "plein",
+  "images": [
+   "03-wendigo"
+  ],
+  "cadrage": "60% 50%"
+ },
+ "phantom-social": {
+  "type": "telephones",
+  "images": [
+   "02-suspects",
+   "01-fil",
+   "04-profil-suspect"
+  ]
+ },
+ "suno-player": {
+  "type": "telephones",
+  "images": [
+   "01-accueil",
+   "02-lecteur",
+   "05-bibliotheque"
+  ]
+ },
+ "motion-design": {
+  "type": "plein",
+  "images": [
+   "02-tout-en-un"
+  ],
+  "cadrage": "50% 50%"
+ },
+ "sous-titres-shorts": {
+  "type": "telephones",
+  "images": [
+   "01-charlie-clair",
+   "03-charlie-punch",
+   "02-mot-a-mot"
+  ]
+ },
+ "forge3d": {
+  "type": "plein",
+  "images": [
+   "02-machine"
+  ],
+  "cadrage": "100% 50%"
+ },
+ "charlie-codex": {
+  "type": "telephones",
+  "images": [
+   "02-inventaire",
+   "01-accueil",
+   "04-roue-outils"
+  ]
+ },
+ "sport-ia": {
+  "type": "telephones",
+  "images": [
+   "03-serie-en-cours",
+   "01-aujourdhui",
+   "06-semaine"
+  ]
+ },
+ "mycare4ai": {
+  "type": "telephones",
+  "images": [
+   "03-nuit-en-detail",
+   "01-aujourdhui",
+   "06-nuits-ambiance-mer"
+  ]
+ },
+ "orion": {
+  "type": "plein",
+  "images": [
+   "01-visage"
+  ],
+  "cadrage": "50% 50%"
+ },
+ "irkeedia-social": {
+  "type": "telephones",
+  "images": [
+   "05-journal",
+   "01-aujourdhui",
+   "06-comptes"
+  ]
+ },
+ "messagerie-mcp": {
+  "type": "plein",
+  "images": [
+   "03-photos"
+  ],
+  "cadrage": "50% 50%"
+ },
+ "nexusnas": {
+  "type": "fenetre",
+  "images": [
+   "02-fichiers",
+   "03-mobile-accueil"
+  ]
+ }
+}

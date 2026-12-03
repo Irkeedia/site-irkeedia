@@ -1,0 +1,32 @@
+---
+import Page from "@/layouts/Page.astro";
+import Contact from "@/components/Contact.astro";
+const mail = "irkeedia.com@gmail.com";
+---
+<Page titre="Mentions légales | Irkeedia Labs" description="Éditeur, hébergeur, propriété intellectuelle et données personnelles du site irkeedia.com.">
+  <section class="cadre legal">
+    <h1 class="t-grand">Mentions légales</h1>
+    <p class="t-sous">Conformément aux articles 6-III et 19 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique (LCEN).</p>
+    <h2>Éditeur du site</h2>
+    <p>Irkeedia Labs, Mathieu Toffolon, auto-entrepreneur (micro-entreprise).<br />Responsable de la publication : Mathieu Toffolon.<br />Narbonne, Aude (11), France.<br />E-mail : <a href={`mailto:${mail}`}>{mail}</a><br />Téléphone : 07 81 73 01 14</p>
+    <h2>Hébergeur</h2>
+    <p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis. <a href="https://vercel.com" rel="noopener">vercel.com</a></p>
+    <h2>Propriété intellectuelle</h2>
+    <p>L’ensemble du contenu de ce site (textes, images, graphismes, logo, icônes, code source, animations, vidéos) est la propriété exclusive de Mathieu Toffolon / Irkeedia Labs, sauf mention contraire. Les captures des sites réalisés pour des clients sont présentées pour illustrer le travail effectué. Toute reproduction, distribution, modification, adaptation ou retransmission est interdite sans accord écrit préalable, conformément aux articles L.335-2 et suivants du Code de la propriété intellectuelle.</p>
+    <p>Police Google Sans Flex, © Google LLC, sous licence SIL Open Font License 1.1.</p>
+    <h2>Données personnelles</h2>
+    <p>Ce site ne dépose aucun cookie, n’enregistre rien dans votre navigateur et n’utilise aucun outil de mesure d’audience publicitaire. Si vous écrivez par e-mail, votre adresse et votre message servent uniquement à vous répondre, sont conservés le temps nécessaire puis supprimés sous 12 mois au maximum. Aucune cession à des tiers. L’hébergement peut impliquer un transfert technique hors de l’Union européenne (Vercel).</p>
+    <p>Conformément au RGPD (UE 2016/679) et à la loi Informatique et Libertés, vous disposez de droits d’accès, de rectification, de suppression, de portabilité et d’opposition : <a href={`mailto:${mail}`}>{mail}</a>.</p>
+    <h2>Responsabilité et liens</h2>
+    <p>Mathieu Toffolon / Irkeedia Labs s’efforce de fournir des informations exactes et ne saurait être tenu responsable des omissions, inexactitudes ou défauts de mise à jour, ni du contenu des sites tiers vers lesquels pointent certains liens.</p>
+    <h2>Droit applicable</h2>
+    <p>Droit français. En cas de litige, les tribunaux français sont compétents après tentative de règlement amiable.</p>
+    <p class="maj">Dernière mise à jour : décembre 2026.</p>
+  </section>
+  <Contact />
+</Page>
+<style>
+  .legal { padding-block: clamp(7rem, 18vh, 12rem) clamp(5rem, 12vh, 9rem); } .legal > * { max-width: 48rem; } h1 { margin-bottom: 0.4em; } .t-sous { color: var(--doux); }
+  h2 { font-family: var(--display); font-size: 1.7rem; margin: 3rem 0 0.9rem; } p + p { margin-top: 1rem; } a { text-decoration: underline; text-underline-offset: 0.2em; } .maj { color: var(--doux); margin-top: 3rem; }
+</style>
+<script>import "@/lib/pages";</script>

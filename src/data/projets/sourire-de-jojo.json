@@ -1,0 +1,159 @@
+{
+  "slug": "sourire-de-jojo",
+  "nom": "Le Sourire de Jojo",
+  "categorie": "site",
+  "accroche": "Une dame de compagnie à domicile, son carnet et un petit assistant fleuri.",
+  "resume": "Le site de Céline, dame de compagnie en Tarn-et-Garonne. Il présente ses visites et ses activités, dessine les communes desservies et confie les questions à Jojo, une mascotte couronnée de fleurs.",
+  "concept": [
+    "Céline rend visite à des seniors autonomes, à des personnes immobilisées quelque temps et à des parents solos. Lecture, jeux, sorties, papiers du quotidien : elle vient avec le matériel, sans acte médical.",
+    "Le site explique tout cela avec des mots simples et une ambiance d’aquarelle : crème, bleu marine, fleurs et papier. Une carte animée montre les communes et un simulateur aide à se faire une idée du coût.",
+    "L’outil que l’on remarque, c’est le carnet de sourires : un carnet rempli à chaque visite pour que la famille garde le fil, et bientôt un espace en ligne réservé aux proches."
+  ],
+  "histoire": [
+    "Le premier site sort en mai 2026, suivi d’une présentation, d’une galerie et de pages de services. Il grandit vite, au risque de devenir touffu.",
+    "En novembre, après un long échange avec Céline, tout est repris : cinq pages au lieu d’un labyrinthe, des titres plus lisibles, des animations douces et l’arrivée de Jojo, l’assistant du site.",
+    "Décembre 2026 est consacré aux derniers réglages avant l’ouverture : adresse définitive, compteur de visites sans cookie, carte de visite numérique."
+  ],
+  "points": [
+    {
+      "titre": "Jojo, l’assistant",
+      "texte": "Une mascotte couronnée de fleurs répond aux questions à partir du contenu du site : quand une activité ou un prix change, elle suit."
+    },
+    {
+      "titre": "Le carnet de sourires",
+      "texte": "Un journal de liaison entre les visites, sur papier, pensé pour la famille autant que pour la personne."
+    },
+    {
+      "titre": "Une carte dessinée",
+      "texte": "Les communes desservies s’animent autour du point de départ."
+    },
+    {
+      "titre": "Des visites comptées sans pister",
+      "texte": "Le compteur fonctionne sans cookie ; le cookie maison ne s’active qu’avec un accord."
+    },
+    {
+      "titre": "Trois pôles, une seule personne",
+      "texte": "Compagnie, mobilité et répit sont présentés de la même façon, pour s’y retrouver vite."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "3",
+      "libelle": "pôles d’activités"
+    },
+    {
+      "valeur": "8",
+      "libelle": "communes desservies"
+    },
+    {
+      "valeur": "45 min",
+      "libelle": "pour la visite d’évaluation offerte"
+    }
+  ],
+  "technique": [
+    "Astro 5",
+    "TypeScript",
+    "Tailwind CSS",
+    "PostgreSQL (Neon)",
+    "Vercel"
+  ],
+  "etapes": [
+    {
+      "date": "2026-05",
+      "texte": "Premier site et premières illustrations."
+    },
+    {
+      "date": "2026-08",
+      "texte": "Documents à télécharger et corrections sur téléphone."
+    },
+    {
+      "date": "2026-11-08",
+      "texte": "Retours de Céline et premier espace familles."
+    },
+    {
+      "date": "2026-11-20",
+      "texte": "Refonte : nouveau design et site en cinq pages."
+    },
+    {
+      "date": "2026-11-21",
+      "texte": "Jojo l’assistant, carte animée et animations."
+    },
+    {
+      "date": "2026-12",
+      "texte": "Adresse définitive et carte de visite numérique."
+    }
+  ],
+  "annee": "2026",
+  "statut": "En ligne",
+  "lien": "https://le-sourire-de-jojo.fr",
+  "prive": false,
+  "couleurs": [
+    "#1D3557",
+    "#E9C46A"
+  ],
+  "captures": [
+    {
+      "src": "/images/sourire-de-jojo/01-accueil.webp",
+      "petit": "/images/sourire-de-jojo/01-accueil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’accueil (photo d’illustration)"
+    },
+    {
+      "src": "/images/sourire-de-jojo/02-pour-qui.webp",
+      "petit": "/images/sourire-de-jojo/02-pour-qui-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "À qui s’adressent les visites"
+    },
+    {
+      "src": "/images/sourire-de-jojo/03-activites.webp",
+      "petit": "/images/sourire-de-jojo/03-activites-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les trois pôles d’activités (photos d’illustration)"
+    },
+    {
+      "src": "/images/sourire-de-jojo/04-carnet-de-sourires.webp",
+      "petit": "/images/sourire-de-jojo/04-carnet-de-sourires-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le carnet de sourires (exemple fictif)"
+    },
+    {
+      "src": "/images/sourire-de-jojo/05-communes.webp",
+      "petit": "/images/sourire-de-jojo/05-communes-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La carte animée des communes"
+    },
+    {
+      "src": "/images/sourire-de-jojo/07-espace-familles.webp",
+      "petit": "/images/sourire-de-jojo/07-espace-familles-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’entrée de l’espace familles, bientôt ouvert"
+    },
+    {
+      "src": "/images/sourire-de-jojo/08-accueil-telephone.webp",
+      "petit": "/images/sourire-de-jojo/08-accueil-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil sur téléphone"
+    }
+  ]
+}

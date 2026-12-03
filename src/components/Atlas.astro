@@ -1,0 +1,117 @@
+---
+import Fleche from "./Fleche.astro";
+import { projets, couverture, url, CATEGORIES, CATEGORIE, type Categorie } from "@/lib/projets";
+const cats = (Object.keys(CATEGORIES) as Categorie[]).filter((c) => projets.some((p) => p.categorie === c));
+---
+<section class="atlas" data-atlas aria-labelledby="t-atlas">
+  <div class="cadre tete">
+    <h2 id="t-atlas" class="t-grand">Tout ce qui est<br />sorti du labo.</h2>
+    <p class="t-sous">{projets.length} projets. <span class="si3d">Faites tourner, changez la figure, ouvrez celui qui vous attire.</span></p>
+  </div>
+  <div class="scene">
+    <canvas data-canvas aria-hidden="true"></canvas>
+    <div class="etiquette" data-etiquette aria-hidden="true"><b></b><span></span></div>
+    <img class="envol" data-envol alt="" hidden />
+    <div class="commandes">
+      <div class="groupe filtres" role="group" aria-label="Filtrer par type">
+        <button type="button" data-filtre="tout" aria-pressed="true">Tout</button>
+        {cats.map((c) => <button type="button" data-filtre={c} aria-pressed="false">{CATEGORIES[c]}</button>)}
+      </div>
+      <div class="groupe figures" role="group" aria-label="Figure">
+        <i class="curseur" aria-hidden="true"></i>
+        <button type="button" data-figure="sphere" aria-pressed="true" aria-label="Sphère"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><ellipse cx="12" cy="12" rx="3.8" ry="8.5" /><path d="M3.5 12h17" /></svg></button>
+        <button type="button" data-figure="vague" aria-pressed="false" aria-label="Vague"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M3 8.5c3-4 6-4 9 0s6 4 9 0M3 15.5c3-4 6-4 9 0s6 4 9 0" /></svg></button>
+        <button type="button" data-figure="spirale" aria-pressed="false" aria-label="Spirale"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 12c1.8-1.6 4 .6 2.4 2.7-2 2.6-6.8 1.2-7-2.6C7.2 7.600 12 5 15.900 7c4.300 2.200 4.700 8 1.500 11.200" /></svg></button>
+      </div>
+    </div>
+  </div>
+  <ul class="cadre repli">
+    {projets.map((p) => (
+      <li data-item data-slug={p.slug} data-cat={p.categorie}>
+        <a href={url(p)} data-vers data-nom={p.nom} data-genre={CATEGORIE[p.categorie]} data-image={couverture(p, true)}>
+          <img data-couv src={couverture(p, true)} alt="" width="800" height="500" loading="lazy" decoding="async" /><b>{p.nom}</b><span>{p.accroche}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p class="cadre suite"><a class="bouton" href="/projets">Ouvrir l’index <Fleche /></a></p>
+</section>
+
+<style>
+  .atlas { position: relative; background: var(--perle); padding-block: clamp(5rem, 14vh, 10rem) clamp(7rem, 16vh, 12rem); overflow: clip; z-index: 3; margin-top: calc(-1 * clamp(2rem, 5vw, 5rem)); border-radius: clamp(2rem, 5vw, 5rem) clamp(2rem, 5vw, 5rem) 0 0; }
+  @supports (corner-shape: squircle) { .atlas { corner-shape: squircle; border-radius: clamp(3rem, 9vw, 9rem) clamp(3rem, 9vw, 9rem) 0 0; } }
+  .tete { display: grid; gap: 1.4rem; align-items: end; }
+  .tete p { max-width: 30rem; color: var(--doux); }
+  @media (min-width: 900px) { .tete { grid-template-columns: 1.5fr 1fr; } }
+  .si3d { display: none; } :global(html.atl) .si3d { display: inline; }
+  .scene { display: none; }
+  .repli { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1.6rem 1.2rem; margin-top: 3rem; }
+  .repli img { width: 100%; border-radius: var(--rayon-s); margin-bottom: 0.7rem; }
+  .repli b { display: block; font-weight: 600; } .repli span { color: var(--doux); font-size: 0.9375rem; }
+  .suite { margin-top: 2.5rem; display: flex; justify-content: center; }
+
+  :global(html.atl) .scene { display: block; position: relative; height: min(100svh, 62rem); margin-top: -2rem; }
+  :global(html.atl) .repli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; }
+  .etiquette { position: absolute; left: 0; top: 0; z-index: 3; pointer-events: none; display: grid; padding: 0.7rem 1.2rem; border-radius: 1.3rem; background: color-mix(in oklab, #070b1c 88%, transparent); color: #fff; opacity: 0; scale: 0.6; transform-origin: 0 100%; transition: opacity 0.25s, scale 0.55s var(--ressort); will-change: transform; white-space: nowrap; }
+  .etiquette[data-vu] { opacity: 1; scale: 1; }
+  .etiquette b { font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; } .etiquette span { font-size: 0.8438rem; opacity: 0.72; }
+  .commandes { position: absolute; z-index: 2; left: 50%; bottom: 1rem; translate: -50% 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; width: max-content; max-width: calc(100vw - 1.4rem); }
+  .groupe { position: relative; display: flex; padding: 0.35rem; border-radius: 99rem; background: color-mix(in oklab, #fff 68%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--encre) 7%, transparent), 0 14px 40px -18px #0b1a4a66; overflow-x: auto; scrollbar-width: none; max-width: 100%; }
+  .groupe button { position: relative; flex: none; min-height: 2.75rem; padding: 0 1.05rem; border-radius: 99rem; font-size: 0.9375rem; font-weight: 500; transition: color 0.35s, background 0.35s; }
+  .filtres button[aria-pressed="true"] { background: var(--encre); color: #fff; }
+  .figures button { width: 2.9rem; padding: 0; display: grid; place-items: center; }
+  .figures button[aria-pressed="true"] { color: #fff; }
+  .figures svg { width: 1.35rem; }
+  .curseur { position: absolute; left: 0.35rem; top: 0.35rem; width: 2.9rem; height: 2.75rem; border-radius: 99rem; background: linear-gradient(130deg, var(--saphir), var(--emeraude)); translate: calc(var(--i, 0) * 100%) 0; transition: translate 0.8s var(--ressort); }
+  .envol { position: fixed; z-index: 50; object-fit: cover; border-radius: var(--rayon-s); }
+  @media (max-width: 760px) { :global(html.atl) .scene { height: 86svh; margin-top: 0; } .filtres button { padding: 0 0.9rem; } }
+</style>
+
+<script>
+  import { creerAtlas } from "@/lib/atlas";
+  import { niveau, approche } from "@/lib/qualite";
+  const s = document.querySelector<HTMLElement>("[data-atlas]")!;
+  const items = [...s.querySelectorAll<HTMLElement>("[data-item]")];
+  if (niveau()) {
+    document.documentElement.classList.add("atl");
+    const scene = s.querySelector<HTMLElement>(".scene")!, et = s.querySelector<HTMLElement>("[data-etiquette]")!, envol = s.querySelector<HTMLImageElement>("[data-envol]")!;
+    const lien = (i: number) => items[i].querySelector<HTMLAnchorElement>("a")!;
+    let dernier = -1, ex = 0, ey = 0;
+    const partir = (i: number, r: DOMRect) => {
+      const a = lien(i);
+      envol.src = a.dataset.image!;
+      const w = Math.max(r.width, 40), h = w / 1.6;
+      Object.assign(envol.style, { left: `${r.x}px`, top: `${r.y + (r.height - h) / 2}px`, width: `${w}px`, height: `${h}px`, viewTransitionName: "couverture" });
+      envol.hidden = false;
+      location.href = a.href;
+    };
+    let atlas: ReturnType<typeof creerAtlas> = null;
+    approche(scene, () => {
+    atlas = creerAtlas(s.querySelector("canvas")!, scene, items.map((li) => ({ slug: li.dataset.slug!, categorie: li.dataset.cat!, image: lien(items.indexOf(li)).dataset.image! })), {
+      survol(i, x, y) {
+        if (i !== dernier) {
+          dernier = i;
+          if (i >= 0) { et.querySelector("b")!.textContent = lien(i).dataset.nom!; et.querySelector("span")!.textContent = lien(i).dataset.genre!; }
+          et.toggleAttribute("data-vu", i >= 0);
+        }
+        const X = ((x + 1) / 2) * scene.clientWidth + 18, Y = ((1 - y) / 2) * scene.clientHeight - 74;
+        const mx = Math.min(X, scene.clientWidth - et.offsetWidth - 12);
+        if (x > -2) { ex += (mx - ex) * 0.22; ey += (Y - ey) * 0.22; et.style.transform = `translate3d(${ex}px,${ey}px,0)`; }
+      },
+      clic: partir,
+    });
+    });
+    s.querySelectorAll<HTMLElement>("[data-filtre]").forEach((b) => b.addEventListener("click", () => {
+      s.querySelectorAll("[data-filtre]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      atlas?.filtre(b.dataset.filtre!);
+      b.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+    }));
+    s.querySelectorAll<HTMLElement>("[data-figure]").forEach((b, i) => b.addEventListener("click", () => {
+      s.querySelectorAll("[data-figure]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      s.querySelector<HTMLElement>(".curseur")!.style.setProperty("--i", String(i));
+      atlas?.figure(b.dataset.figure as "sphere");
+    }));
+    addEventListener("pageshow", () => { envol.hidden = true; envol.style.viewTransitionName = ""; });
+  }
+</script>

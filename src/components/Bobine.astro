@@ -1,0 +1,119 @@
+---
+import Fleche from "./Fleche.astro";
+import { vedettes, couverture, url, CATEGORIE } from "@/lib/projets";
+import { nuit, lueur } from "@/lib/couleurs";
+
+---
+<section class="bobine" id="projets" data-nuit data-bobine style={`--n:${vedettes.length}`} aria-label="Projets phares">
+  <div class="ecran" style={`--c:#050a22;--d:${lueur(vedettes[0]?.couleurs[1] ?? "#0c9b7f")}`}>
+    <canvas data-canvas aria-hidden="true"></canvas>
+    <div class="cadre textes">
+      {vedettes.map((p, i) => (
+        <article class="bloc" data-bloc data-carte data-c={nuit(p.couleurs[0])} data-d={lueur(p.couleurs[1] ?? p.couleurs[0])} data-etat={i ? "apres" : "actif"}>
+          <p class="genre">{CATEGORIE[p.categorie]}<span>{p.annee}</span></p>
+          <h2 class="t-grand"><a href={url(p)} data-vers>{p.nom}</a></h2>
+          <p class="t-sous accroche">{p.accroche}</p>
+          <a class="bouton clair" href={url(p)} data-vers>Découvrir <Fleche /></a>
+          <a class="vignette" href={url(p)} data-vers tabindex="-1" aria-hidden="true"><img data-couv src={couverture(p)} alt="" width="1600" height="1000" loading="lazy" decoding="sync" /></a>
+        </article>
+      ))}
+    </div>
+    <nav class="jauge" aria-label="Aller à un projet phare">
+      {vedettes.map((p, i) => <button type="button" data-aller={i} aria-label={p.nom}><i></i></button>)}
+    </nav>
+  </div>
+</section>
+
+<style>
+  .bobine { position: relative; background: var(--nuit); color: #f4f7ff; --encre: #f4f7ff; }
+  .ecran { --c: #050a22; --d: #0c9b7f; position: relative; background: var(--c); transition: background-color 1.1s var(--glisse); }
+  .textes { display: grid; gap: 6rem; padding-block: 6rem; }
+  .genre { display: flex; gap: 0.9rem; font-weight: 500; opacity: 0.8; }
+  .genre span { opacity: 0.6; }
+  h2 { margin-block: 0.28em 0.36em; }
+  .accroche { max-width: 26ch; margin-bottom: 1.8rem; opacity: 0.86; }
+  .vignette { display: block; margin-top: 2rem; }
+  .vignette img { border-radius: var(--rayon); width: 100%; }
+  canvas, .jauge { display: none; }
+
+  :global(html.bob) .bobine { height: calc(var(--n) * 105svh); }
+  :global(html.bob) .ecran { position: sticky; top: 0; height: 100svh; overflow: clip; }
+  :global(html.bob) .ecran::before { content: ""; position: absolute; inset: -20%; background: radial-gradient(45% 50% at 72% 50%, color-mix(in oklab, var(--d) 55%, transparent), transparent 72%); transition: opacity 0.6s; }
+  :global(html.bob) canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+  :global(html.bob) .textes { position: absolute; inset: 0; display: block; padding-block: 0; pointer-events: none; }
+  :global(html.bob) .bloc { position: absolute; left: max(var(--gouttiere), calc((100vw - var(--large)) / 2 + var(--gouttiere))); top: 50%; width: min(36vw, 34rem); translate: 0 -50%; }
+  :global(html.bob) .bloc > * { transition: opacity 0.45s, translate 0.9s var(--glisse), filter 0.5s; }
+  :global(html.bob) .bloc > *:nth-child(2) { transition-delay: 0.04s; }
+  :global(html.bob) .bloc > *:nth-child(3) { transition-delay: 0.08s; }
+  :global(html.bob) .bloc > *:nth-child(4) { transition-delay: 0.12s; }
+  :global(html.bob) .bloc[data-etat="avant"] > * { opacity: 0; translate: 0 -3.2rem; }
+  :global(html.bob) .bloc[data-etat="apres"] > * { opacity: 0; translate: 0 3.2rem; }
+  :global(html.bob) .bloc[data-etat="actif"] { pointer-events: auto; }
+  :global(html.bob) .bloc:not([data-etat="actif"]) { visibility: hidden; transition: visibility 0s 0.5s; }
+  :global(html.bob) .vignette:not([data-montre]) { display: none; }
+  :global(html.bob) .vignette { position: fixed; margin: 0; left: 0; top: 0; opacity: 0 !important; pointer-events: none; transition: none !important; translate: none !important; }
+  :global(html.bob) .vignette[data-montre] { opacity: 1 !important; }
+  :global(html.bob) .vignette img { width: 100%; height: 100%; object-fit: cover; }
+  :global(html.bob) .bobine h2 { font-size: clamp(2.4rem, 5.2vw, 5.4rem); }
+  .jauge button { display: grid; place-items: center; width: 2.75rem; height: 1.9rem; }
+  .jauge i { display: block; width: 0.4rem; height: 0.4rem; border-radius: 9rem; background: currentColor; opacity: 0.35; transition: height 0.7s var(--ressort), opacity 0.4s; }
+  .jauge button[aria-current] i { height: 1.7rem; opacity: 1; }
+  :global(html.bob) .jauge { position: absolute; right: 0.4rem; top: 50%; translate: 0 -50%; display: grid; }
+  @media (max-width: 899px) {
+    :global(html.bob) .bloc { left: var(--gouttiere); right: var(--gouttiere); width: auto; top: auto; bottom: max(2.2rem, 5svh); translate: none; }
+    :global(html.bob) .bobine h2 { font-size: clamp(2.3rem, 11vw, 4rem); margin-block: 0.18em 0.24em; }
+    .accroche { margin-bottom: 1.2rem; font-size: 1.125rem; }
+    .jauge button { width: 1.9rem; }
+    :global(html.bob) .jauge { right: -0.1rem; top: 32%; }
+  }
+</style>
+
+<script>
+  import { creerBobine } from "@/lib/bobine";
+  import { ScrollTrigger, lenis } from "@/lib/defilement";
+  import { niveau, approche } from "@/lib/qualite";
+  const s = document.querySelector<HTMLElement>("[data-bobine]")!;
+  const ecran = s.querySelector<HTMLElement>(".ecran")!;
+  const blocs = [...s.querySelectorAll<HTMLElement>("[data-bloc]")];
+  const pts = [...s.querySelectorAll<HTMLElement>("[data-aller]")];
+  if (niveau() && blocs.length) {
+    document.documentElement.classList.add("bob");
+    const images = blocs.map((b) => b.querySelector("img")!.getAttribute("src")!.replace(".webp", innerWidth < 760 ? "-p.webp" : ".webp"));
+    const partir = (i: number) => blocs[i]?.querySelector<HTMLAnchorElement>("h2 a")?.click();
+    let b: ReturnType<typeof creerBobine> = null, dernier = 0;
+    approche(s, () => { b = creerBobine(s.querySelector("canvas")!, ecran, images, partir); b?.progres(dernier); });
+    let actif = -1;
+    const montrer = (i: number) => {
+      if (i === actif) return;
+      actif = i;
+      blocs.forEach((x, k) => (x.dataset.etat = k < i ? "avant" : k > i ? "apres" : "actif"));
+      pts.forEach((x, k) => x.toggleAttribute("aria-current", k === i));
+      teinte();
+      ecran.style.setProperty("--d", blocs[i].dataset.d!);
+    };
+    /* Au-dessus de la section, elle garde la nuit : on entre sans couture */
+    let dedans = false;
+    const teinte = () => ecran.style.setProperty("--c", dedans ? blocs[Math.max(0, actif)].dataset.c! : "#050a22");
+    montrer(0);
+    ScrollTrigger.create({ trigger: s, start: "top 18%", onToggle: (t) => { dedans = t.isActive || t.progress === 1; teinte(); }, end: "bottom top-=9999" });
+    const st = ScrollTrigger.create({
+      trigger: s, start: "top top", end: "bottom bottom",
+      onUpdate: (t) => { const p = (dernier = t.progress * (blocs.length - 1)); b?.progres(p); montrer(Math.round(p)); },
+    });
+    pts.forEach((x, i) => x.addEventListener("click", () => {
+      const y = st.start + ((st.end - st.start) * i) / (blocs.length - 1);
+      lenis ? lenis.scrollTo(y, { duration: 1.4 }) : scrollTo({ top: y, behavior: "smooth" });
+    }));
+    /* Élément partagé : la vignette HTML prend la place exacte de l'écran WebGL au moment du clic */
+    s.addEventListener("click", (e) => {
+      const a = (e.target as HTMLElement).closest("a[data-vers]");
+      const bloc = a?.closest<HTMLElement>("[data-bloc]");
+      if (!bloc || !b) return;
+      const r = b.rect(), v = bloc.querySelector<HTMLElement>(".vignette")!, c = ecran.getBoundingClientRect();
+      Object.assign(v.style, { left: `${c.left + r.x}px`, top: `${c.top + r.y}px`, width: `${r.w}px`, height: `${r.h}px` });
+      document.body.appendChild(v);
+      v.setAttribute("data-montre", "");
+    }, { capture: true });
+    addEventListener("pageshow", () => document.querySelectorAll("[data-montre]").forEach((x) => x.remove()));
+  }
+</script>

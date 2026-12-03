@@ -1,0 +1,154 @@
+{
+  "slug": "parenthese-repit",
+  "nom": "Parenthèse Répit",
+  "categorie": "site",
+  "accroche": "Un relais à domicile pour les familles d’enfants en situation de handicap.",
+  "resume": "Le site d’Audrey, qui accompagne à domicile des enfants et des jeunes, notamment en situation de handicap, entre Narbonne et Béziers. Des pages douces et courtes, pour des parents qui manquent de temps.",
+  "concept": [
+    "Souffler quelques heures, aller à un rendez-vous, consacrer du temps aux frères et sœurs : Parenthèse Répit propose aux parents un relais de confiance, à la maison.",
+    "Le site va droit au but. Une page d’accueil rassurante, une page pour les services, une pour les modalités et un formulaire de contact. Les mots sont simples, les couleurs terre et sauge, le titre écrit à la main.",
+    "Il est pensé pour être lu d’une main sur un téléphone, entre deux choses à faire."
+  ],
+  "histoire": [
+    "Le site est construit et mis en ligne en quelques jours, en juin 2026. La structure en plusieurs pages et le menu plein écran sur téléphone arrivent dès le premier jour.",
+    "Les jours suivants servent à ajuster avec Audrey : textes, photos, formulaire et pages légales. Dans le même temps, la sécurité est renforcée, car un site qui parle d’enfants mérite de la retenue."
+  ],
+  "points": [
+    {
+      "titre": "Aucun traceur",
+      "texte": "Le site n’a ni base de données ni cookie de suivi."
+    },
+    {
+      "titre": "Une sécurité soignée",
+      "texte": "Des règles strictes limitent ce que le navigateur peut charger, et le formulaire est protégé contre les envois abusifs."
+    },
+    {
+      "titre": "Le menu plein écran",
+      "texte": "Sur téléphone, le menu s’ouvre en grand, avec de larges zones à toucher."
+    },
+    {
+      "titre": "Des situations concrètes",
+      "texte": "La page d’accueil part des besoins : souffler, sortir à deux, être disponible pour les autres enfants."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "6",
+      "libelle": "pages"
+    },
+    {
+      "valeur": "5",
+      "libelle": "accompagnements présentés"
+    },
+    {
+      "valeur": "5",
+      "libelle": "étapes expliquées"
+    }
+  ],
+  "technique": [
+    "Astro 6",
+    "Tailwind CSS 4",
+    "TypeScript",
+    "Vercel"
+  ],
+  "etapes": [
+    {
+      "date": "2026-06-20",
+      "texte": "Site à plusieurs pages, menu animé et sécurité renforcée."
+    },
+    {
+      "date": "2026-06-21",
+      "texte": "Textes et pages légales mis au point."
+    },
+    {
+      "date": "2026-06-22",
+      "texte": "Contenus d’Audrey, formulaire et nouvelles images."
+    },
+    {
+      "date": "2026-06-24",
+      "texte": "Dernières précisions sur les modalités."
+    }
+  ],
+  "annee": "2026",
+  "statut": "En ligne",
+  "lien": "https://parenthese-repit.vercel.app",
+  "prive": false,
+  "couleurs": [
+    "#c17a6b",
+    "#2a3020"
+  ],
+  "captures": [
+    {
+      "src": "/images/parenthese-repit/01-accueil.webp",
+      "petit": "/images/parenthese-repit/01-accueil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’accueil (photo d’illustration)"
+    },
+    {
+      "src": "/images/parenthese-repit/03-pourquoi.webp",
+      "petit": "/images/parenthese-repit/03-pourquoi-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les situations où l’on peut demander un relais"
+    },
+    {
+      "src": "/images/parenthese-repit/04-approche.webp",
+      "petit": "/images/parenthese-repit/04-approche-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le déroulé d’un accompagnement"
+    },
+    {
+      "src": "/images/parenthese-repit/05-services.webp",
+      "petit": "/images/parenthese-repit/05-services-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La page des services (photo d’illustration)"
+    },
+    {
+      "src": "/images/parenthese-repit/06-accueil-telephone.webp",
+      "petit": "/images/parenthese-repit/06-accueil-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil sur téléphone"
+    },
+    {
+      "src": "/images/parenthese-repit/07-services-telephone.webp",
+      "petit": "/images/parenthese-repit/07-services-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les services sur téléphone"
+    },
+    {
+      "src": "/images/parenthese-repit/08-pourquoi-telephone.webp",
+      "petit": "/images/parenthese-repit/08-pourquoi-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les besoins des familles, sur téléphone"
+    },
+    {
+      "src": "/images/parenthese-repit/09-menu-telephone.webp",
+      "petit": "/images/parenthese-repit/09-menu-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le menu plein écran"
+    }
+  ]
+}

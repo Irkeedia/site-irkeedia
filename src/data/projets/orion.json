@@ -1,0 +1,144 @@
+{
+  "slug": "orion",
+  "nom": "Orion",
+  "categorie": "robot",
+  "accroche": "Un robot qui voit, parle et a son caractère.",
+  "resume": "Un robot compagnon bâti sur un Raspberry Pi 5 : il reconnaît les objets, converse à voix haute, affiche ses émotions sur un visage animé et roule sur demande.",
+  "concept": [
+    "Orion est un robot à roues avec un écran pour visage. Une caméra et une puce dédiée repèrent personnes et objets autour de lui, un micro écoute, et une IA vocale répond directement en audio, avec un ton volontairement hautain et drôle.",
+    "On le conduit à la voix, ou depuis un téléphone avec une télécommande à joystick. Son visage change de couleur et d’expression selon l’humeur, et sa bouche suit les syllabes.",
+    "Un connecteur permet aussi à Claude de prendre la conversation : il regarde par la caméra, écoute, parle et propose de petits déplacements mesurés par les capteurs des roues."
+  ],
+  "histoire": [
+    "Les premières sauvegardes datent de février 2026 : vision, ouïe et mémoire, puis un visage animé et la reconnaissance des visages. En quelques semaines, Orion apprend à répondre en continu et à réagir sans qu’on lui parle.",
+    "En avril arrivent la télécommande avec caméra et le réglage du Wi-Fi sans clavier. En juillet, tout passe à une IA vocale en direct : fini l’enchaînement écoute, texte, synthèse. La mémoire devient locale.",
+    "Le 3 décembre 2026, Orion est relié à Claude, avec des lignes de guidage dessinées sur l’image, façon caméra de recul, et des mouvements courts et bornés."
+  ],
+  "points": [
+    {
+      "titre": "Un regard qui change de couleur",
+      "texte": "Treize expressions dessinées en code, de la joie au soupçon, avec dix palettes lumineuses."
+    },
+    {
+      "titre": "Trois sécurités pour s’arrêter",
+      "texte": "Relâcher la commande, une surveillance sur le robot et une autre dans l’Arduino : sans ordre, le freinage arrive en une demi-seconde au plus."
+    },
+    {
+      "titre": "Une vision embarquée",
+      "texte": "Une puce Hailo reconnaît quatre-vingts catégories d’objets autour de trente fois par seconde, sans passer par Internet."
+    },
+    {
+      "titre": "Une mémoire locale",
+      "texte": "Ce qu’Orion retient reste dans une petite base de données, sur le robot."
+    },
+    {
+      "titre": "Conduit par petites touches",
+      "texte": "Avec Claude, un déplacement vaut au plus quarante centimètres ou un quart de tour, et le robot trouve seul la puissance nécessaire."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "13",
+      "libelle": "expressions"
+    },
+    {
+      "valeur": "80",
+      "libelle": "catégories d’objets reconnues"
+    },
+    {
+      "valeur": "7",
+      "libelle": "outils offerts à Claude"
+    },
+    {
+      "valeur": "500 ms",
+      "libelle": "avant freinage sans ordre"
+    }
+  ],
+  "technique": [
+    "Raspberry Pi 5",
+    "Hailo 8L",
+    "YOLOv8",
+    "Gemini Live",
+    "Python",
+    "Flask",
+    "Arduino",
+    "MCP"
+  ],
+  "etapes": [
+    {
+      "date": "2026-02-07",
+      "texte": "Première sauvegarde : vision, ouïe et mémoire."
+    },
+    {
+      "date": "2026-02-17",
+      "texte": "Visage animé, reconnaissance des visages et roues motrices."
+    },
+    {
+      "date": "2026-04",
+      "texte": "Télécommande avec caméra et réglage du Wi-Fi."
+    },
+    {
+      "date": "2026-07",
+      "texte": "IA vocale en direct, mémoire locale, visage V4 et navigation par la vision."
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Connecteur Claude, lignes de guidage et mouvements mesurés."
+    }
+  ],
+  "annee": "2026",
+  "statut": "Prototype",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#4DE8FF",
+    "#E8C547"
+  ],
+  "captures": [
+    {
+      "src": "/images/orion/01-visage.webp",
+      "petit": "/images/orion/01-visage-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le visage au repos"
+    },
+    {
+      "src": "/images/orion/02-visage-tendre.webp",
+      "petit": "/images/orion/02-visage-tendre-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le visage qui parle, humeur tendre"
+    },
+    {
+      "src": "/images/orion/03-expressions.webp",
+      "petit": "/images/orion/03-expressions-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Dix des expressions d’Orion"
+    },
+    {
+      "src": "/images/orion/04-telecommande.webp",
+      "petit": "/images/orion/04-telecommande-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La télécommande. Données de démonstration, image simulée"
+    },
+    {
+      "src": "/images/orion/05-allumage.webp",
+      "petit": "/images/orion/05-allumage-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’écran d’allumage"
+    }
+  ]
+}

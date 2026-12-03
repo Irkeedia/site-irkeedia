@@ -1,0 +1,19 @@
+---
+import Page from "@/layouts/Page.astro";
+import Heros from "@/components/Heros.astro";
+import Manifeste from "@/components/Manifeste.astro";
+import Bobine from "@/components/Bobine.astro";
+import Atlas from "@/components/Atlas.astro";
+import Atelier from "@/components/Atelier.astro";
+import Contact from "@/components/Contact.astro";
+const ld = { "@context": "https://schema.org", "@type": "Organization", name: "Irkeedia Labs", url: "https://www.irkeedia.com", founder: { "@type": "Person", name: "Mathieu Toffolon" }, sameAs: ["https://github.com/Irkeedia"] };
+---
+<Page titre="Irkeedia Labs : applications, jeux, sites et IA" description="Le laboratoire de Mathieu Toffolon. Des applications, des jeux, des sites et des intelligences artificielles, du premier croquis à la mise en ligne." ld={ld}>
+  <Heros />
+  <Manifeste />
+  <Bobine />
+  <Atlas />
+  <Atelier />
+  <Contact />
+</Page>
+<script>import "@/lib/pages";</script>

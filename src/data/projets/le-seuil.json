@@ -1,0 +1,177 @@
+{
+  "slug": "le-seuil",
+  "nom": "Le Seuil",
+  "categorie": "site",
+  "accroche": "Les essais et poèmes d’André Jacques, à lire sans distraction.",
+  "resume": "Une bibliothèque en ligne pour les textes d’André Jacques : philosophie, sciences et poésie. On choisit une œuvre, l’écran s’assombrit et les phrases apparaissent au rythme de la lecture.",
+  "concept": [
+    "Le Seuil rassemble les écrits d’André Jacques, auteur qui navigue entre philosophie, physique quantique et poésie. Le site part d’une idée simple : avant de lire, il y a un seuil à franchir.",
+    "L’accueil ouvre sur une mosaïque de couvertures, puis sur un catalogue que l’on filtre par genre ou que l’on fouille par mot. Un clic sur une œuvre, et la lecture commence en plein écran : titre, épigraphe, image, puis le texte qui se dévoile doucement.",
+    "Les œuvres s’enchaînent jusqu’à une vraie fin, « Fin de la traversée ». Le lecteur sait toujours où il en est et peut revenir au catalogue."
+  ],
+  "histoire": [
+    "En mars 2026, le site ouvre avec neuf œuvres et une mise en scène très spectaculaire : carrousel, effets de lumière, entrée immersive.",
+    "Au fil du printemps, le spectacle s’efface devant le texte. Une version simple apparaît en avril, devient l’unique expérience en mai, et les animations s’adaptent aux petites machines.",
+    "L’auteur envoie ses textes par e-mail. Depuis août, une chaîne de publication les met en page et contrôle que le texte publié est fidèle à l’original. En novembre 2026, le catalogue compte 44 œuvres."
+  ],
+  "points": [
+    {
+      "titre": "Le texte se révèle en lisant",
+      "texte": "Sur ordinateur, les mots suivent le défilement ; sur téléphone, chaque paragraphe se dévoile tout seul."
+    },
+    {
+      "titre": "Une recherche qui comprend les thèmes",
+      "texte": "On cherche un philosophe, un concept ou un mot précis : les passages trouvés sont surlignés, synonymes compris."
+    },
+    {
+      "titre": "Une couverture par œuvre",
+      "texte": "Chaque texte a son image, pensée comme une couverture de livre."
+    },
+    {
+      "titre": "Fidélité contrôlée",
+      "texte": "Un script compare le texte publié avec l’e-mail d’origine de l’auteur."
+    },
+    {
+      "titre": "Une fin assumée",
+      "texte": "La lecture en boucle des débuts a été remplacée par un écran de fin, sur lequel on peut s’arrêter."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "44",
+      "libelle": "œuvres en ligne"
+    },
+    {
+      "valeur": "25",
+      "libelle": "essais"
+    },
+    {
+      "valeur": "12",
+      "libelle": "poèmes"
+    },
+    {
+      "valeur": "7",
+      "libelle": "textes « Physique & seuil »"
+    }
+  ],
+  "technique": [
+    "Next.js 16",
+    "React 19",
+    "Tailwind CSS 4",
+    "Framer Motion",
+    "Lenis"
+  ],
+  "etapes": [
+    {
+      "date": "2026-03",
+      "texte": "Ouverture avec neuf œuvres et un carrousel immersif."
+    },
+    {
+      "date": "2026-04",
+      "texte": "Une version simple, par fiches, apparaît à côté de l’immersive."
+    },
+    {
+      "date": "2026-05",
+      "texte": "Lecture continue unique et recherche dans le catalogue."
+    },
+    {
+      "date": "2026-08",
+      "texte": "Chaîne de publication automatisée et vraie fin de lecture."
+    },
+    {
+      "date": "2026-11",
+      "texte": "Six nouveaux textes : le catalogue atteint 44 œuvres."
+    }
+  ],
+  "annee": "2026",
+  "statut": "En ligne",
+  "lien": "https://seuildeloeuvre.fr",
+  "prive": true,
+  "couleurs": [
+    "#c9a96e",
+    "#0a0a0a"
+  ],
+  "captures": [
+    {
+      "src": "/images/le-seuil/01-accueil.webp",
+      "petit": "/images/le-seuil/01-accueil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’accueil et sa mosaïque de couvertures"
+    },
+    {
+      "src": "/images/le-seuil/02-catalogue.webp",
+      "petit": "/images/le-seuil/02-catalogue-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le catalogue, filtrable par genre"
+    },
+    {
+      "src": "/images/le-seuil/03-couvertures.webp",
+      "petit": "/images/le-seuil/03-couvertures-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Chaque œuvre a sa couverture"
+    },
+    {
+      "src": "/images/le-seuil/04-oeuvre.webp",
+      "petit": "/images/le-seuil/04-oeuvre-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’ouverture d’une œuvre"
+    },
+    {
+      "src": "/images/le-seuil/05-lecture.webp",
+      "petit": "/images/le-seuil/05-lecture-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le texte apparaît au rythme de la lecture"
+    },
+    {
+      "src": "/images/le-seuil/06-recherche.webp",
+      "petit": "/images/le-seuil/06-recherche-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La recherche surligne les passages trouvés"
+    },
+    {
+      "src": "/images/le-seuil/07-accueil-telephone.webp",
+      "petit": "/images/le-seuil/07-accueil-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil sur téléphone"
+    },
+    {
+      "src": "/images/le-seuil/08-catalogue-telephone.webp",
+      "petit": "/images/le-seuil/08-catalogue-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le catalogue sur téléphone"
+    },
+    {
+      "src": "/images/le-seuil/09-lecture-telephone.webp",
+      "petit": "/images/le-seuil/09-lecture-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La lecture sur téléphone"
+    }
+  ]
+}

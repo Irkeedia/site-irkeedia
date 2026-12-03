@@ -1,0 +1,122 @@
+{
+  "slug": "sous-titres-shorts",
+  "nom": "Sous-titres Shorts",
+  "categorie": "outil",
+  "accroche": "Une vidéo entre, une vidéo sous-titrée sort. Sans quitter l’ordinateur.",
+  "resume": "Une chaîne de sous-titres pour vidéos courtes, entièrement locale. Elle écoute, découpe en deux ou trois mots, et incruste le texte au style de la marque.",
+  "concept": [
+    "On dépose une vidéo verticale, l’outil en transcrit la parole, la découpe en petits cartons et les incruste, mot par mot. Rien n’est envoyé sur Internet, il n’y a ni abonnement ni quota.",
+    "Avant le rendu, les cartons se relisent et se corrigent dans un simple fichier. Un lexique retient les noms propres. Un aperçu dans le navigateur montre exactement ce qui sortira, avec les zones que les applications recouvrent."
+  ],
+  "histoire": [
+    "L’outil a été monté le 4 août 2026, à côté de l’atelier motion design, pour remplacer les services payants de sous-titrage et respecter la charte de la marque plutôt que celle de l’outil.",
+    "Un détail a tout décidé : le réglage qui donne l’instant exact de chaque mot ne marche qu’en désactivant une optimisation, sans quoi il échoue en silence. Une fois trouvé, les sous-titres mot à mot devenaient possibles."
+  ],
+  "points": [
+    {
+      "titre": "Au mot près",
+      "texte": "Chaque mot s’allume quand il est prononcé, grâce à l’alignement de Whisper."
+    },
+    {
+      "titre": "Le style est une feuille de style",
+      "texte": "Un nouveau style, c’est un fichier CSS."
+    },
+    {
+      "titre": "Une coupe qui se lit",
+      "texte": "Un carton ne finit jamais sur un article ou une préposition."
+    },
+    {
+      "titre": "Dix essais, une transcription",
+      "texte": "La transcription est gardée : on peut changer de style sans tout refaire."
+    },
+    {
+      "titre": "Aucun fichier intermédiaire",
+      "texte": "Les images passent directement du navigateur à FFmpeg, soit environ 400 Mo évités par minute de vidéo."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "2 à 3",
+      "libelle": "mots par carton"
+    },
+    {
+      "valeur": "2",
+      "libelle": "styles"
+    },
+    {
+      "valeur": "6 s",
+      "libelle": "pour transcrire 11 s de vidéo (Mac M4)"
+    },
+    {
+      "valeur": "10 s",
+      "libelle": "pour les rendre"
+    }
+  ],
+  "technique": [
+    "whisper.cpp",
+    "FFmpeg",
+    "Node.js",
+    "Chrome sans interface"
+  ],
+  "etapes": [
+    {
+      "date": "2026-08-04",
+      "texte": "Chaîne complète validée sur un clip de contrôle"
+    }
+  ],
+  "annee": "2026",
+  "statut": "Usage personnel",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#4c1d95",
+    "#c026d3"
+  ],
+  "captures": [
+    {
+      "src": "/images/sous-titres-shorts/01-charlie-clair.webp",
+      "petit": "/images/sous-titres-shorts/01-charlie-clair-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le style clair (image de démonstration)"
+    },
+    {
+      "src": "/images/sous-titres-shorts/02-mot-a-mot.webp",
+      "petit": "/images/sous-titres-shorts/02-mot-a-mot-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le mot prononcé prend la couleur (image de démonstration)"
+    },
+    {
+      "src": "/images/sous-titres-shorts/03-charlie-punch.webp",
+      "petit": "/images/sous-titres-shorts/03-charlie-punch-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le style pour plans sombres (image de démonstration)"
+    },
+    {
+      "src": "/images/sous-titres-shorts/04-apercu.webp",
+      "petit": "/images/sous-titres-shorts/04-apercu-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’aperçu : on règle avant de rendre (démonstration)"
+    },
+    {
+      "src": "/images/sous-titres-shorts/05-zones-sures.webp",
+      "petit": "/images/sous-titres-shorts/05-zones-sures-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les zones cachées par TikTok ou Reels (démonstration)"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "nexusnas",
+  "nom": "NexusNAS",
+  "categorie": "outil",
+  "accroche": "Son propre nuage, chez soi, sans abonnement.",
+  "resume": "Un serveur de fichiers personnel avec une interface soignée : on dépose, on range, on prévisualise et on partage depuis un téléphone ou un ordinateur, sur son réseau.",
+  "concept": [
+    "NexusNAS transforme un petit ordinateur sous Linux en espace de stockage privé. On y accède depuis un navigateur, on dépose des fichiers par glisser-déposer, on les range en dossiers et on les retrouve par la recherche.",
+    "Images, vidéos, musique, textes et PDF s’ouvrent directement dans la page. Chaque personne a son espace séparé et son quota, et l’administrateur suit l’état de la machine.",
+    "L’interface rouge et noire s’installe sur l’écran d’accueil d’un téléphone comme une application."
+  ],
+  "histoire": [
+    "Le projet paraît le 24 février 2026 en version complète, avec comptes, explorateur, corbeille et suivi du système. Son dépôt porte le nom du mini-PC auquel il était destiné.",
+    "Le 8 mars, une refonte améliore les filtres et les icônes, et ajoute le partage par lien, l’export en archive, le déplacement de fichiers et les mises à jour en temps réel.",
+    "Le serveur reste volontairement simple : une base de données légère, pas de service extérieur, une installation par script."
+  ],
+  "points": [
+    {
+      "titre": "Rien ne sort de la maison",
+      "texte": "Fichiers, comptes et journal vivent sur la machine, sans service en ligne à payer."
+    },
+    {
+      "titre": "Une application sans boutique",
+      "texte": "La page s’installe sur l’écran d’accueil et garde son interface disponible hors connexion."
+    },
+    {
+      "titre": "Chacun chez soi",
+      "texte": "Les données sont isolées par utilisateur, avec un quota réglable, fixé à cinquante gigaoctets par défaut."
+    },
+    {
+      "titre": "Des liens de partage maîtrisés",
+      "texte": "Un lien peut porter un mot de passe, une date d’expiration et un nombre maximal de téléchargements."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "50 Go",
+      "libelle": "de quota par défaut"
+    },
+    {
+      "valeur": "10 Go",
+      "libelle": "par envoi au maximum"
+    }
+  ],
+  "technique": [
+    "Python",
+    "FastAPI",
+    "SQLite",
+    "JavaScript",
+    "PWA",
+    "WebSocket",
+    "systemd"
+  ],
+  "etapes": [
+    {
+      "date": "2026-02-24",
+      "texte": "Première version complète, installable comme une application."
+    },
+    {
+      "date": "2026-02-24",
+      "texte": "Documentation."
+    },
+    {
+      "date": "2026-03-08",
+      "texte": "Version 6 de l’interface : partage, archives, déplacement, temps réel."
+    }
+  ],
+  "annee": "2026",
+  "statut": "Prototype",
+  "lien": null,
+  "prive": false,
+  "couleurs": [
+    "#E63946",
+    "#0C0C10"
+  ],
+  "captures": [
+    {
+      "src": "/images/nexusnas/01-accueil.webp",
+      "petit": "/images/nexusnas/01-accueil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’accueil. Données de démonstration"
+    },
+    {
+      "src": "/images/nexusnas/02-fichiers.webp",
+      "petit": "/images/nexusnas/02-fichiers-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les fichiers en grille. Données de démonstration"
+    },
+    {
+      "src": "/images/nexusnas/03-mobile-accueil.webp",
+      "petit": "/images/nexusnas/03-mobile-accueil-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil sur téléphone. Données de démonstration"
+    },
+    {
+      "src": "/images/nexusnas/04-mobile-connexion.webp",
+      "petit": "/images/nexusnas/04-mobile-connexion-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’écran de connexion"
+    },
+    {
+      "src": "/images/nexusnas/05-mobile-systeme.webp",
+      "petit": "/images/nexusnas/05-mobile-systeme-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’état du système. Données de démonstration"
+    }
+  ]
+}

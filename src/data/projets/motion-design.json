@@ -1,0 +1,163 @@
+{
+  "slug": "motion-design",
+  "nom": "Atelier motion design",
+  "categorie": "outil",
+  "accroche": "Des vidéos écrites comme des pages web.",
+  "resume": "Un atelier où une vidéo est un fichier HTML. On la lit, on la corrige et on la traduit comme du texte, puis une commande la transforme en film.",
+  "concept": [
+    "Ici, pas de logiciel de montage. Une vidéo est une page web animée, photographiée image par image puis assemblée. Une affiche est une page web prise en photo une seule fois. Une animation de site n’a même pas besoin de rendu.",
+    "L’intérêt est très concret : changer un mot dans cinq langues coûte une commande, pas cinq exports. Les règles techniques, valables pour toutes les marques, sont séparées de l’identité de chacune."
+  ],
+  "histoire": [
+    "L’atelier ouvre début août 2026 avec une commande interne : la vidéo de présentation de Charlie Codex pour Google Play. Trente secondes, cinq langues, en 1080p et en 4K.",
+    "Très vite, les moteurs sont séparés de la marque, et un moteur d’images fixes s’ajoute, puis un moteur d’animations pour le web avec un bandeau en CSS pur.",
+    "Le 16 août sort le premier format vertical, 24 secondes sur les agents IA, retravaillé pour montrer ce que l’agent fait vraiment."
+  ],
+  "points": [
+    {
+      "titre": "Cinq langues, une commande",
+      "texte": "Les textes sont des données : français, anglais, espagnol, allemand et italien sortent de la même composition."
+    },
+    {
+      "titre": "Trois moteurs",
+      "texte": "Vidéo, image fixe et animation web reposent sur le même principe."
+    },
+    {
+      "titre": "Tout se relit",
+      "texte": "Une version se compare à une autre comme un texte, ligne par ligne."
+    },
+    {
+      "titre": "Les licences respectées",
+      "texte": "Modèles 3D achetés, musiques et captures restent hors du dépôt."
+    },
+    {
+      "titre": "Une charte écrite",
+      "texte": "Couleurs exactes, rythme des animations, ton des phrases : rien n’est improvisé."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "3",
+      "libelle": "moteurs"
+    },
+    {
+      "valeur": "5",
+      "libelle": "langues"
+    },
+    {
+      "valeur": "30 s",
+      "libelle": "pour la vidéo Play Store"
+    },
+    {
+      "valeur": "24 s",
+      "libelle": "pour le format vertical"
+    }
+  ],
+  "technique": [
+    "HTML / CSS",
+    "HyperFrames",
+    "GSAP",
+    "FFmpeg",
+    "Node.js"
+  ],
+  "etapes": [
+    {
+      "date": "2026-08-04",
+      "texte": "Atelier et projet Charlie Codex mis en dépôt"
+    },
+    {
+      "date": "2026-08-04",
+      "texte": "Moteurs séparés de la marque, moteur d’images fixes"
+    },
+    {
+      "date": "2026-08-08",
+      "texte": "Moteur web et bandeau d’accueil animé"
+    },
+    {
+      "date": "2026-08-16",
+      "texte": "Premier format vertical : les agents IA"
+    }
+  ],
+  "annee": "2026",
+  "statut": "Usage personnel",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#7c3aed",
+    "#c026d3"
+  ],
+  "captures": [
+    {
+      "src": "/images/motion-design/01-ouverture.webp",
+      "petit": "/images/motion-design/01-ouverture-p.webp",
+      "l": 2000,
+      "h": 1125,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Ouverture de la vidéo de présentation de Charlie Codex"
+    },
+    {
+      "src": "/images/motion-design/02-tout-en-un.webp",
+      "petit": "/images/motion-design/02-tout-en-un-p.webp",
+      "l": 2000,
+      "h": 1125,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Texte animé et objets 3D"
+    },
+    {
+      "src": "/images/motion-design/03-assistant.webp",
+      "petit": "/images/motion-design/03-assistant-p.webp",
+      "l": 2000,
+      "h": 1125,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Une fonction de l’app mise en scène"
+    },
+    {
+      "src": "/images/motion-design/04-fiches.webp",
+      "petit": "/images/motion-design/04-fiches-p.webp",
+      "l": 2000,
+      "h": 1125,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’écran de l’app défile dans un téléphone"
+    },
+    {
+      "src": "/images/motion-design/05-signature.webp",
+      "petit": "/images/motion-design/05-signature-p.webp",
+      "l": 2000,
+      "h": 1125,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le plan final"
+    },
+    {
+      "src": "/images/motion-design/06-vertical-titre.webp",
+      "petit": "/images/motion-design/06-vertical-titre-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le format court vertical"
+    },
+    {
+      "src": "/images/motion-design/07-vertical-cartes.webp",
+      "petit": "/images/motion-design/07-vertical-cartes-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Des cartes qui s’empilent"
+    },
+    {
+      "src": "/images/motion-design/08-vertical-reseau.webp",
+      "petit": "/images/motion-design/08-vertical-reseau-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Des lignes animées vers le bilan"
+    }
+  ]
+}

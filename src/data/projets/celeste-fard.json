@@ -1,0 +1,173 @@
+{
+  "slug": "celeste-fard",
+  "nom": "Celeste Fard",
+  "categorie": "site",
+  "accroche": "Une chanteuse qui n’existe pas, et qui le dit dès la première phrase.",
+  "resume": "Le site officiel d’une chanteuse créée avec l’intelligence artificielle. Elle l’annonce d’entrée, « Je suis une IA. Écoute. », puis laisse place à la musique : 22 titres à écouter sur la page.",
+  "concept": [
+    "Celeste Fard est une artiste imaginaire : un visage, une voix, un caractère et un disque, tous fabriqués avec des outils d’intelligence artificielle. Son site lui sert de scène. On y arrive comme dans un clip, noir profond et rouge incandescent, et c’est elle qui parle, à la première personne, avec humour.",
+    "On peut écouter l’album entier dans un lecteur fait maison, lire les paroles qui s’allument au rythme de la chanson, parcourir la galerie, regarder des clips verticaux ou jeter un œil à la petite boutique. La boutique prévient elle-même qu’aucune vente n’est ouverte pour l’instant.",
+    "Rien n’est caché : la galerie précise qu’aucun photographe n’a été dérangé, et le pied de page rappelle qu’il s’agit d’une création artistique assistée par IA."
+  ],
+  "histoire": [
+    "Le site naît fin avril 2026, avec un récit d’artiste assez classique. En juin, tout change : le texte assume franchement l’intelligence artificielle, et le ton devient plus drôle.",
+    "Entre juillet et août, le site est refait trois fois : d’abord blanc et minimaliste, puis remis à zéro autour d’une chanteuse afro pop, et enfin habillé de rouge néon, son apparence actuelle. Les paroles, d’abord calées à l’estime, sont recalées d’après une transcription mesurée.",
+    "En septembre, le catalogue atteint 22 titres, le site passe en anglais par défaut avec une version française, et un studio privé permet de produire de nouvelles images en gardant toujours le même visage."
+  ],
+  "points": [
+    {
+      "titre": "L’artifice comme ligne éditoriale",
+      "texte": "« Je n’essaie pas de passer pour humaine. Ce serait le plus mauvais usage de ce que je suis. » Tout le site tient ce ton."
+    },
+    {
+      "titre": "Un lecteur fait maison",
+      "texte": "Forme d’onde, file d’attente, lecture aléatoire et enchaînement automatique, sans service d’écoute extérieur."
+    },
+    {
+      "titre": "Les paroles qui s’allument",
+      "texte": "Deux chansons ont leur propre section plein écran, où les vers apparaissent au moment exact où ils sont chantés."
+    },
+    {
+      "titre": "Le même visage partout",
+      "texte": "Un jeu d’images de référence et une description fixe du personnage gardent Celeste reconnaissable d’une image à l’autre."
+    },
+    {
+      "titre": "Deux langues à une seule adresse",
+      "texte": "Un bouton bascule tout le site entre français et anglais, sans recharger la page."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "22",
+      "libelle": "titres à écouter"
+    },
+    {
+      "valeur": "57 min",
+      "libelle": "de musique"
+    },
+    {
+      "valeur": "2",
+      "libelle": "langues"
+    }
+  ],
+  "technique": [
+    "Next.js 16",
+    "React 19",
+    "TypeScript",
+    "CSS Modules",
+    "Vercel"
+  ],
+  "etapes": [
+    {
+      "date": "2026-04",
+      "texte": "Première version du site, un récit d’artiste en plusieurs pages."
+    },
+    {
+      "date": "2026-06",
+      "texte": "Refonte complète des textes : l’intelligence artificielle est assumée."
+    },
+    {
+      "date": "2026-08",
+      "texte": "Remise à zéro du concept, puis direction artistique rouge néon."
+    },
+    {
+      "date": "2026-08",
+      "texte": "Paroles synchronisées d’après une transcription."
+    },
+    {
+      "date": "2026-09",
+      "texte": "22 titres au catalogue, anglais par défaut et studio d’images privé."
+    }
+  ],
+  "annee": "2026",
+  "statut": "En ligne",
+  "lien": "https://www.celestefard.com",
+  "prive": false,
+  "couleurs": [
+    "#ff1e3c",
+    "#d9007a"
+  ],
+  "captures": [
+    {
+      "src": "/images/celeste-fard/01-accueil.webp",
+      "petit": "/images/celeste-fard/01-accueil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’accueil annonce la couleur (visage généré par IA)"
+    },
+    {
+      "src": "/images/celeste-fard/02-salle-ecoute.webp",
+      "petit": "/images/celeste-fard/02-salle-ecoute-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La salle d’écoute, pendant « Fréquence »"
+    },
+    {
+      "src": "/images/celeste-fard/03-slow-burn.webp",
+      "petit": "/images/celeste-fard/03-slow-burn-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les paroles de « Slow Burn » s’allument en rythme"
+    },
+    {
+      "src": "/images/celeste-fard/04-galerie.webp",
+      "petit": "/images/celeste-fard/04-galerie-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La galerie « Sans filtre », entièrement générée"
+    },
+    {
+      "src": "/images/celeste-fard/05-videos.webp",
+      "petit": "/images/celeste-fard/05-videos-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le carrousel de clips verticaux"
+    },
+    {
+      "src": "/images/celeste-fard/06-musique.webp",
+      "petit": "/images/celeste-fard/06-musique-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’album Nouvelle Génération et sa liste de titres"
+    },
+    {
+      "src": "/images/celeste-fard/07-boutique.webp",
+      "petit": "/images/celeste-fard/07-boutique-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le vestiaire, pas encore en vente"
+    },
+    {
+      "src": "/images/celeste-fard/08-accueil-telephone.webp",
+      "petit": "/images/celeste-fard/08-accueil-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil sur téléphone"
+    },
+    {
+      "src": "/images/celeste-fard/09-lecteur-telephone.webp",
+      "petit": "/images/celeste-fard/09-lecteur-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le lecteur sur téléphone"
+    }
+  ]
+}

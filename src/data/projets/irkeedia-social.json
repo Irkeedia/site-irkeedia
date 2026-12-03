@@ -1,0 +1,141 @@
+{
+  "slug": "irkeedia-social",
+  "nom": "Irkeedia Social",
+  "categorie": "ia",
+  "accroche": "Préparer et publier ses posts en parlant à Claude.",
+  "resume": "Un serveur privé qui relie Claude aux réseaux sociaux d’Irkeedia Labs, avec aperçu obligatoire, calendrier, journal complet et arrêt d’urgence.",
+  "concept": [
+    "Irkeedia Social donne à Claude les outils d’un responsable de publication : importer un média, rédiger, adapter le texte à chaque réseau, prévisualiser, programmer, lire les statistiques et répondre aux commentaires.",
+    "Rien ne part à l’aveugle. Avant chaque publication, un aperçu montre le post tel qu’il apparaîtra, et le serveur refuse d’envoyer un contenu qui aurait changé depuis. Un compte peut aussi passer en mode brouillon : on valide alors d’un geste, en faisant glisser la carte.",
+    "Le tableau de bord réunit la journée, le calendrier, les posts à valider et le journal de tout ce qui a été fait, par qui et quand."
+  ],
+  "histoire": [
+    "Le projet est construit le 20 novembre 2026 pour remplacer un service tiers par un outil maison. Première étape choisie : Instagram et Facebook, de bout en bout, avant d’ouvrir d’autres réseaux.",
+    "Le serveur est mis en ligne le jour même. La connexion se fait avec le visage ou l’empreinte, et aucune IA payante ne tourne côté serveur : Claude écrit, le serveur vérifie.",
+    "La suite est tracée : YouTube, TikTok, Threads, LinkedIn et X, chacun avec ses règles et ses quotas."
+  ],
+  "points": [
+    {
+      "titre": "Ce qui part est ce qui a été vu",
+      "texte": "La publication exige l’identifiant de l’aperçu et une empreinte du contenu. Un post modifié entre-temps est refusé."
+    },
+    {
+      "titre": "Un arrêt d’urgence",
+      "texte": "Un bouton à maintenir, ou une phrase à Claude, et plus rien ne part, ni direct ni programmé."
+    },
+    {
+      "titre": "Une vraie lecture seule",
+      "texte": "Sans autorisation d’écriture, les outils de publication ne sont même pas proposés à l’IA."
+    },
+    {
+      "titre": "Tout est consigné",
+      "texte": "Le journal garde qui a agi, le résultat, le coût et l’aperçu exact de chaque publication."
+    },
+    {
+      "titre": "Un design de poche",
+      "texte": "Cartes en relief, gros dégradés, pile à faire glisser : le tableau de bord est dessiné d’abord pour le téléphone."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "24",
+      "libelle": "outils pour Claude"
+    },
+    {
+      "valeur": "30",
+      "libelle": "tests automatiques"
+    },
+    {
+      "valeur": "2",
+      "libelle": "réseaux pris en charge"
+    }
+  ],
+  "technique": [
+    "Next.js 16",
+    "TypeScript",
+    "Postgres",
+    "Drizzle",
+    "MCP",
+    "OAuth 2.1",
+    "Passkeys",
+    "ffmpeg"
+  ],
+  "etapes": [
+    {
+      "date": "2026-11-20",
+      "texte": "Socle du serveur, Instagram et Facebook."
+    },
+    {
+      "date": "2026-11-20",
+      "texte": "Documentation de reprise et nom de domaine."
+    },
+    {
+      "date": "2026-11-20",
+      "texte": "Base de données créée et premier déploiement en ligne."
+    }
+  ],
+  "annee": "2026",
+  "statut": "En développement",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#E8FF59",
+    "#FF6B5B"
+  ],
+  "captures": [
+    {
+      "src": "/images/irkeedia-social/01-aujourdhui.webp",
+      "petit": "/images/irkeedia-social/01-aujourdhui-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil du jour. Données de démonstration"
+    },
+    {
+      "src": "/images/irkeedia-social/02-tableau-de-bord.webp",
+      "petit": "/images/irkeedia-social/02-tableau-de-bord-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les comptes et l’activité. Données de démonstration"
+    },
+    {
+      "src": "/images/irkeedia-social/03-a-valider.webp",
+      "petit": "/images/irkeedia-social/03-a-valider-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La pile à valider. Données de démonstration"
+    },
+    {
+      "src": "/images/irkeedia-social/04-calendrier.webp",
+      "petit": "/images/irkeedia-social/04-calendrier-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La semaine éditoriale. Données de démonstration"
+    },
+    {
+      "src": "/images/irkeedia-social/05-journal.webp",
+      "petit": "/images/irkeedia-social/05-journal-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le journal. Données de démonstration"
+    },
+    {
+      "src": "/images/irkeedia-social/06-comptes.webp",
+      "petit": "/images/irkeedia-social/06-comptes-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le branchement des comptes. Données de démonstration"
+    }
+  ]
+}

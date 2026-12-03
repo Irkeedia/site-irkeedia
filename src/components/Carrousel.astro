@@ -1,0 +1,193 @@
+---
+import type { Capture } from "@/lib/projets";
+interface Props { captures: Capture[]; nom: string }
+const { captures, nom } = Astro.props;
+const n = captures.length;
+---
+<section class="carrousel" data-carrousel aria-roledescription="carrousel" aria-label={`${nom} en images`}>
+  <div class="piste" data-piste tabindex="0" role="group" aria-label="Images, flèches du clavier pour avancer">
+    <ul>
+      {captures.map((c, i) => (
+        <li data-vue data-ratio={c.l / c.h} class={c.format} style={`--ratio:${c.l / c.h}`}>
+          <button type="button" data-zoom={i} aria-label={`Agrandir : ${c.legende}`} tabindex="-1">
+            <img src={c.src} srcset={`${c.petit} ${c.lp}w, ${c.src} ${c.l}w`} sizes={c.format === "telephone" ? "(max-width: 760px) 60vw, 24rem" : "(max-width: 760px) 86vw, 62rem"} width={c.l} height={c.h} alt={c.legende} loading="lazy" decoding="async" draggable="false" />
+          </button>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <div class="bas cadre">
+    <p class="legende" aria-live="polite" data-legende>{captures[0]?.legende}</p>
+    <div class="pellicule" data-pellicule data-libre>
+      {captures.map((c, i) => <button type="button" data-aller={i} class={c.format} aria-label={`Image ${i + 1} sur ${n} : ${c.legende}`}><img src={c.petit} alt="" width={c.lp} height={Math.round(c.lp * c.h / c.l)} loading="lazy" decoding="async" /></button>)}
+    </div>
+    <div class="fleches">
+      <button type="button" data-pas="-1" aria-label="Image précédente"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10H3M9 4l-6 6 6 6" /></svg></button>
+      <button type="button" data-pas="1" aria-label="Image suivante"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h14M11 4l6 6-6 6" /></svg></button>
+    </div>
+  </div>
+  <dialog class="loupe" data-loupe aria-label="Image agrandie">
+    <img data-grande alt="" />
+    <p data-grande-legende></p>
+    <button type="button" data-fermer aria-label="Fermer"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" /></svg></button>
+  </dialog>
+  <script type="application/json" data-donnees set:html={JSON.stringify(captures.map((c) => ({ s: c.src, t: c.legende, l: c.l, h: c.h })))} />
+</section>
+
+<style>
+  .carrousel { position: relative; overflow-x: clip; }
+  .piste { --haut: min(66svh, 46rem); position: relative; height: calc(var(--haut) + 7rem); touch-action: pan-y; cursor: grab; outline-offset: -8px; user-select: none; -webkit-user-select: none; }
+  .piste:active { cursor: grabbing; }
+  ul { position: absolute; inset: 0; transform-style: flat; }
+  li { position: absolute; left: 50%; top: 50%; height: var(--h, 60vh); aspect-ratio: var(--ratio); margin: 0; will-change: transform; transform: translate(-50%, -50%); backface-visibility: hidden; }
+  li button { display: block; width: 100%; height: 100%; border-radius: clamp(1rem, 1.7vw, 1.7rem); overflow: clip; box-shadow: 0 40px 90px -34px #00041ccc, 0 0 0 1px #ffffff1f; background: #0a1030; cursor: inherit; }
+  li.telephone button { border-radius: calc(var(--h, 60vh) * 0.062); box-shadow: 0 0 0 calc(var(--h, 60vh) * 0.011) #05070f, 0 0 0 calc(var(--h, 60vh) * 0.0135) #ffffff3d, 0 46px 100px -30px #00041cdd; }
+  li img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+  li::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: #03061a; opacity: var(--ombre, 0); pointer-events: none; border-radius: clamp(1rem, 1.7vw, 1.7rem); }
+  li.telephone::after { border-radius: calc(var(--h, 60vh) * 0.062); }
+  .bas { display: grid; gap: 1.1rem 2rem; align-items: center; grid-template-columns: minmax(0, 1fr) auto; }
+  .legende { min-height: 1.6em; font-size: 1.0625rem; transition: opacity 0.25s; }
+  .legende { grid-area: 1 / 1; }
+  .fleches { grid-area: 1 / 2; display: flex; gap: 0.6rem; }
+  .fleches button { display: grid; place-items: center; width: 3.3rem; height: 3.3rem; border-radius: 50%; background: color-mix(in oklab, currentColor 13%, transparent); transition: transform 0.7s var(--ressort), background 0.3s; }
+  .fleches button:hover { background: color-mix(in oklab, currentColor 24%, transparent); transform: scale(1.07); }
+  .fleches button:active { transform: scale(0.92); } .fleches svg { width: 1.2rem; }
+  .pellicule { grid-area: 2 / 1 / 3 / -1; display: flex; gap: 0.5rem; overflow-x: auto; scrollbar-width: none; padding: 0.6rem 0.3rem; margin-inline: -0.3rem; }
+  .pellicule button { flex: none; height: 3.9rem; border-radius: 0.8rem; overflow: clip; opacity: 0.45; transition: opacity 0.4s, transform 0.7s var(--ressort), box-shadow 0.4s; }
+  .pellicule button.telephone { border-radius: 0.6rem; }
+  .pellicule img { height: 100%; width: auto; }
+  .pellicule button:hover { opacity: 0.85; }
+  .pellicule button[aria-current] { opacity: 1; transform: translateY(-0.28rem) scale(1.07); box-shadow: 0 0 0 2px currentColor; margin-inline: 0.25rem; }
+  .loupe { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; padding: 0; border: 0; background: none; color: #fff; overflow: hidden; }
+  .loupe::backdrop { background: #02051acc; -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+  .loupe[open] { display: grid; place-items: center; }
+  .loupe img { max-width: min(94vw, 110rem); max-height: 86svh; width: auto; height: auto; border-radius: 1.2rem; box-shadow: 0 40px 140px #000; touch-action: none; }
+  .loupe p { position: absolute; left: 1rem; right: 1rem; bottom: max(1.1rem, env(safe-area-inset-bottom)); text-align: center; }
+  .loupe button { position: absolute; right: 1rem; top: max(1rem, env(safe-area-inset-top)); display: grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 50%; background: #ffffff26; } .loupe svg { width: 1.2rem; }
+  @media (max-width: 760px) { .piste { --haut: min(62svh, 34rem); height: calc(var(--haut) + 4.5rem); } }
+</style>
+
+<script>
+  import { Ressort, borne } from "@/lib/ressort";
+  import { boucle, reduit } from "@/lib/qualite";
+
+  document.querySelectorAll<HTMLElement>("[data-carrousel]").forEach((c) => {
+    const piste = c.querySelector<HTMLElement>("[data-piste]")!, vues = [...c.querySelectorAll<HTMLElement>("[data-vue]")];
+    const vignettes = [...c.querySelectorAll<HTMLElement>("[data-aller]")], bande = c.querySelector<HTMLElement>("[data-pellicule]")!;
+    const legende = c.querySelector<HTMLElement>("[data-legende]")!, loupe = c.querySelector<HTMLDialogElement>("[data-loupe]")!, grande = loupe.querySelector<HTMLImageElement>("[data-grande]")!;
+    const donnees = JSON.parse(c.querySelector("[data-donnees]")!.textContent!) as { s: string; t: string; l: number; h: number }[];
+    const n = vues.length, calme = reduit();
+    const debut = n > 2 ? 1 : 0;
+    const pos = new Ressort(calme ? debut : Math.min(n - 1, debut + 2.5), debut, 95, calme ? 22 : 15);
+    let larg: number[] = [], centres: number[] = [], L = 1, actif = -1, tenu = false, x0 = 0, p0 = 0, vit = 0, xAv = 0, tAv = 0, bouge = 0, prete = true;
+
+    const mesurer = () => {
+      L = piste.clientWidth;
+      const haut = parseFloat(getComputedStyle(piste).height) - (L < 760 ? 72 : 112);
+      larg = vues.map((v) => {
+        const r = parseFloat(v.dataset.ratio!), max = L * (L < 760 ? 0.84 : 0.66);
+        const h = Math.min(haut, max / r);
+        v.style.setProperty("--h", `${h}px`);
+        return h * r;
+      });
+      centres = []; let x = 0;
+      larg.forEach((w, i) => { if (i) x += larg[i - 1] * 0.36 + w * 0.36 + Math.min(70, L * 0.05); centres.push(x); });
+      prete = true;
+    };
+    const centre = (p: number) => { const i = borne(Math.floor(p), 0, n - 1), f = p - i; const a = centres[i], b = centres[Math.min(n - 1, i + 1)] ?? a; return a + (b - a) * f + (p < 0 ? p * 120 : 0) + (p > n - 1 ? (p - n + 1) * 120 - (b - a) * f : 0); };
+    const poser = () => {
+      const C = centre(pos.x);
+      vues.forEach((v, i) => {
+        const d = i - pos.x, a = Math.abs(d), t = Math.tanh(d * 1.25);
+        const visible = a < 3.6;
+        v.style.visibility = visible ? "" : "hidden";
+        if (!visible) return;
+        const rot = calme ? 0 : -t * 40, z = -Math.min(a, 1) * 190 - Math.max(0, a - 1) * 90;
+        const biais = borne(pos.v * -0.6, -5, 5) * (calme ? 0 : 1);
+        v.style.transform = `translate(-50%,-50%) perspective(1500px) translate3d(${(centres[i] - C).toFixed(2)}px,0,${z.toFixed(1)}px) rotateY(${rot.toFixed(2)}deg) rotateZ(${(biais * 0.25).toFixed(2)}deg)`;
+        v.style.zIndex = String(100 - Math.round(a * 10));
+        v.style.setProperty("--ombre", Math.min(0.62, a * 0.3).toFixed(3));
+      });
+      const k = borne(Math.round(pos.x), 0, n - 1);
+      if (k !== actif) {
+        actif = k;
+        vignettes.forEach((b, i) => b.toggleAttribute("aria-current", i === k));
+        const b = vignettes[k];
+        bande.scrollTo({ left: b.offsetLeft - bande.clientWidth / 2 + b.offsetWidth / 2, behavior: "smooth" });
+        legende.style.opacity = "0";
+        setTimeout(() => { legende.textContent = donnees[actif].t; legende.style.opacity = "1"; }, 180);
+        vues.forEach((v, i) => v.toggleAttribute("inert", Math.abs(i - k) > 3));
+      }
+    };
+    const aller = (i: number) => { pos.but = borne(i, 0, n - 1); prete = true; };
+    boucle(piste, (_t, dt) => {
+      if (!prete && pos.repos && !tenu) return;
+      if (!tenu) pos.pas(dt);
+      poser(); prete = !pos.repos;
+    }, "20%");
+    new ResizeObserver(() => { mesurer(); poser(); }).observe(piste);
+    mesurer(); poser();
+
+    const pasPx = () => { const i = borne(Math.round(pos.x), 0, Math.max(0, n - 2)); return Math.max(140, (centres[i + 1] ?? centres[i] + 300) - centres[i]); };
+    piste.addEventListener("pointerdown", (e) => { if (e.button) return; tenu = true; bouge = 0; x0 = xAv = e.clientX; tAv = e.timeStamp; p0 = pos.x; vit = 0; pos.v = 0; });
+    window.addEventListener("pointermove", (e) => {
+      if (!tenu) return;
+      const dx = e.clientX - x0; bouge = Math.max(bouge, Math.abs(dx));
+      if (bouge > 6 && !piste.hasPointerCapture(e.pointerId)) { try { piste.setPointerCapture(e.pointerId); } catch {} }
+      let p = p0 - dx / pasPx();
+      if (p < 0) p *= 0.35; if (p > n - 1) p = n - 1 + (p - n + 1) * 0.35;
+      const dt = Math.max(1, e.timeStamp - tAv);
+      vit = vit * 0.6 + ((xAv - e.clientX) / pasPx() / dt) * 1000 * 0.4;
+      xAv = e.clientX; tAv = e.timeStamp;
+      pos.x = p; prete = true;
+    });
+    const fin = () => {
+      if (!tenu) return; tenu = false;
+      if (bouge > 6) { pos.v = borne(vit, -9, 9); aller(Math.round(pos.x + borne(vit * 0.22, -2.4, 2.4))); }
+    };
+    window.addEventListener("pointerup", fin); window.addEventListener("pointercancel", fin);
+    piste.addEventListener("click", (e) => {
+      if (bouge > 6) { e.preventDefault(); e.stopPropagation(); return; }
+      const b = (e.target as HTMLElement).closest<HTMLElement>("[data-zoom]");
+      if (!b) return;
+      const i = Number(b.dataset.zoom);
+      i === actif ? ouvrir(i) : aller(i);
+    });
+    piste.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { e.preventDefault(); aller(Math.round(pos.but) + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); aller(Math.round(pos.but) - 1); }
+      if (e.key === "Home") { e.preventDefault(); aller(0); } if (e.key === "End") { e.preventDefault(); aller(n - 1); }
+      if (e.key === "Enter" && e.target === piste) ouvrir(actif);
+    });
+    let roue = 0;
+    piste.addEventListener("wheel", (e) => { if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); roue += e.deltaX; if (Math.abs(roue) > 60) { aller(Math.round(pos.but) + Math.sign(roue)); roue = 0; } }, { passive: false });
+    c.querySelectorAll<HTMLElement>("[data-pas]").forEach((b) => b.addEventListener("click", () => { const v = Math.round(pos.but) + Number(b.dataset.pas); aller(v < 0 ? n - 1 : v >= n ? 0 : v); }));
+    vignettes.forEach((b, i) => b.addEventListener("click", () => aller(i)));
+
+    /* Loupe : l'image grandit depuis sa place dans le carrousel */
+    const montrer = (i: number) => { const d = donnees[i]; grande.src = d.s; grande.width = d.l; grande.height = d.h; grande.alt = d.t; loupe.querySelector("[data-grande-legende]")!.textContent = d.t; };
+    const ouvrir = (i: number) => {
+      const de = vues[i].getBoundingClientRect();
+      montrer(i); loupe.showModal(); document.documentElement.style.overflow = "hidden";
+      const va = grande.getBoundingClientRect();
+      if (!calme && va.width) grande.animate([{ transform: `translate(${de.x + de.width / 2 - va.x - va.width / 2}px,${de.y + de.height / 2 - va.y - va.height / 2}px) scale(${de.width / va.width})` }, { transform: "none" }], { duration: 620, easing: "cubic-bezier(.22,1,.36,1)" });
+    };
+    const clore = () => {
+      const va = grande.getBoundingClientRect(), de = vues[actif].getBoundingClientRect();
+      const fini = () => loupe.close();
+      if (calme || !va.width) return fini();
+      grande.animate([{ transform: getComputedStyle(grande).transform, opacity: 1 }, { transform: `translate(${de.x + de.width / 2 - va.x - va.width / 2}px,${de.y + de.height / 2 - va.y - va.height / 2}px) scale(${de.width / va.width})`, opacity: 0.6 }], { duration: 360, easing: "cubic-bezier(.4,0,.2,1)" }).onfinish = fini;
+    };
+    loupe.addEventListener("close", () => (document.documentElement.style.overflow = ""));
+    loupe.addEventListener("cancel", (e) => { e.preventDefault(); clore(); });
+    loupe.querySelector("[data-fermer]")!.addEventListener("click", clore);
+    loupe.addEventListener("click", (e) => { if (e.target === loupe) clore(); });
+    const changer = (k: number) => { const i = borne(actif + k, 0, n - 1); if (i === actif) return; pos.x = pos.but = i; pos.v = 0; poser(); montrer(i); if (!calme) grande.animate([{ transform: `translateX(${k * 60}px)`, opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 420, easing: "cubic-bezier(.22,1,.36,1)" }); };
+    loupe.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") changer(1); if (e.key === "ArrowLeft") changer(-1); });
+    let gx = 0, gy = 0, g = false;
+    grande.addEventListener("pointerdown", (e) => { g = true; gx = e.clientX; gy = e.clientY; grande.setPointerCapture(e.pointerId); e.preventDefault(); });
+    grande.addEventListener("pointermove", (e) => { if (g) grande.style.transform = `translate(${(e.clientX - gx) * 0.6}px,${(e.clientY - gy) * 0.6}px)`; });
+    const lache = (e: PointerEvent) => { if (!g) return; g = false; const dx = e.clientX - gx, dy = e.clientY - gy; grande.style.transform = ""; if (Math.abs(dy) > 110 && Math.abs(dy) > Math.abs(dx)) clore(); else if (Math.abs(dx) > 60) changer(dx < 0 ? 1 : -1); };
+    grande.addEventListener("pointerup", lache); grande.addEventListener("pointercancel", () => { g = false; grande.style.transform = ""; });
+  });
+</script>

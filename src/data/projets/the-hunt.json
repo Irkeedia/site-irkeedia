@@ -1,0 +1,155 @@
+{
+  "slug": "the-hunt",
+  "nom": "The Hunt",
+  "categorie": "jeu",
+  "accroche": "Fuir dans l’espace, une seconde de plus à chaque partie.",
+  "resume": "Un jeu de survie et de poursuite qui se lance dans le navigateur, sans compte. Un à cinq prédateurs, deux décors, et un score fait de temps et de distance.",
+  "concept": [
+    "On pilote un vaisseau traqué par un ou plusieurs prédateurs. Rien à détruire : il faut fuir, contourner, couper les trajectoires et atteindre les bonus avant d’être rattrapé.",
+    "La version en ligne propose deux décors, l’espace et la forêt, deux modes (des traqueurs agiles ou des titans lents et implacables) et cinq niveaux de menace, de Solo à Horde. Le jeu se joue à la souris, au clavier ou au doigt, et s’installe sur l’écran d’accueil du téléphone."
+  ],
+  "histoire": [
+    "The Hunt est né le 3 juin 2026 sous la forme d’une simple page HTML. Le même jour, il reçoit un classement, un nouveau menu et le contrôle à la souris.",
+    "Le 4 et le 5 juin viennent l’installation sur téléphone, les refuges, les monstres territoriaux, les titans et un décor de forêt. Les bêtes de cette forêt sont finalement remplacées par des poulpes.",
+    "Une version suivante, avec de vrais vaisseaux dessinés et des skins à débloquer, existe sur l’ordinateur de l’atelier. En juillet, l’idée passe à la 3D et devient The Hunt 3D."
+  ],
+  "points": [
+    {
+      "titre": "Pas de refuge dans l’immobilité",
+      "texte": "Rester trop longtemps dans la même zone déclenche une onde destructrice."
+    },
+    {
+      "titre": "Des pièges à double tranchant",
+      "texte": "Le trou noir attire tout, y compris les poursuivants. Trop près, il tue."
+    },
+    {
+      "titre": "Cinq niveaux de menace",
+      "texte": "Solo, Duo, Trio, Meute, Horde : le nombre de prédateurs se choisit au départ."
+    },
+    {
+      "titre": "Rien à installer",
+      "texte": "Le jeu s’ouvre dans le navigateur et peut s’ajouter à l’écran d’accueil."
+    },
+    {
+      "titre": "Des scores qui restent chez soi",
+      "texte": "Le classement est conservé dans le navigateur, sans serveur."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "5",
+      "libelle": "prédateurs au maximum"
+    },
+    {
+      "valeur": "5",
+      "libelle": "secteurs spatiaux"
+    },
+    {
+      "valeur": "2",
+      "libelle": "décors : espace et forêt"
+    }
+  ],
+  "technique": [
+    "JavaScript",
+    "Canvas",
+    "PWA",
+    "IndexedDB",
+    "Vercel"
+  ],
+  "etapes": [
+    {
+      "date": "2026-06-03",
+      "texte": "Première version HTML, classement et contrôle souris"
+    },
+    {
+      "date": "2026-06-04",
+      "texte": "Installable sur iOS et Android, refuges et monstres"
+    },
+    {
+      "date": "2026-06-05",
+      "texte": "Titans, ambiance de secteur et décor Forêt"
+    }
+  ],
+  "annee": "2026",
+  "statut": "En ligne",
+  "lien": "https://jeux-the-hunt.vercel.app",
+  "prive": false,
+  "couleurs": [
+    "#ffd166",
+    "#ff6f73"
+  ],
+  "captures": [
+    {
+      "src": "/images/the-hunt/01-menu-en-ligne.webp",
+      "petit": "/images/the-hunt/01-menu-en-ligne-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le menu de la version en ligne"
+    },
+    {
+      "src": "/images/the-hunt/02-nebuleuse.webp",
+      "petit": "/images/the-hunt/02-nebuleuse-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Nébuleuse Violette : le prédateur est juste derrière (version d’atelier)"
+    },
+    {
+      "src": "/images/the-hunt/03-abysse-azur.webp",
+      "petit": "/images/the-hunt/03-abysse-azur-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Passage dans un nouveau secteur (version d’atelier)"
+    },
+    {
+      "src": "/images/the-hunt/04-secteur-soleil.webp",
+      "petit": "/images/the-hunt/04-secteur-soleil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Secteur Soleil : slalom entre les météores (version d’atelier)"
+    },
+    {
+      "src": "/images/the-hunt/05-zone-rouge.webp",
+      "petit": "/images/the-hunt/05-zone-rouge-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Zone Rouge, version téléphone (version d’atelier)"
+    },
+    {
+      "src": "/images/the-hunt/06-trou-noir.webp",
+      "petit": "/images/the-hunt/06-trou-noir-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Un trou noir droit devant (version d’atelier)"
+    },
+    {
+      "src": "/images/the-hunt/07-poursuite.webp",
+      "petit": "/images/the-hunt/07-poursuite-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Fuite dans l’Abysse Azur (version d’atelier)"
+    },
+    {
+      "src": "/images/the-hunt/08-skins.webp",
+      "petit": "/images/the-hunt/08-skins-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Huit vaisseaux à débloquer (version d’atelier)"
+    }
+  ]
+}

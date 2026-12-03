@@ -1,0 +1,178 @@
+{
+  "slug": "reflexoharri",
+  "nom": "ReflexoHarri",
+  "categorie": "site",
+  "accroche": "Une réflexologue à domicile, et un pied qui se visite zone par zone.",
+  "resume": "Le site d’Harriet, réflexologue à domicile. Deux moulages, un pied et une main, s’animent dans une visite guidée plein écran. Le ton reste prudent : une technique de bien-être, jamais un soin médical.",
+  "concept": [
+    "Harriet se déplace chez les gens, avec son fauteuil, pour des séances de réflexologie du pied ou de la main. Son site répond aux questions que l’on se pose avant d’ouvrir sa porte : qui vient, comment ça se passe, combien de temps, à quel prix.",
+    "Le cœur du site est la visite guidée. Un moulage apparaît sur fond sombre, une zone se dessine, une courte explication l’accompagne, puis la suivante s’allume. On peut laisser défiler, mettre en pause ou choisir une zone.",
+    "Les correspondances montrées sont celles de la tradition réflexologique, et le site le dit. À la question « est-ce prouvé ? », la réponse est claire : « Pas comme un soin. »"
+  ],
+  "histoire": [
+    "La première version, en août 2026, propose des cartes dessinées et un assistant de rendez-vous. Harriet corrige, précise, retire ce qui ne lui ressemble pas : le site adopte ses mots et passe à la première personne.",
+    "En septembre viennent la version anglaise, l’agenda en ligne et une section pour les avis, relus avant publication. Fin novembre, le site passe d’une longue page à cinq pages, et les dessins deviennent des moulages.",
+    "La prudence est un choix de fond : chaque promesse a été retirée des textes et de l’assistant, et une question sur les preuves scientifiques a été ajoutée à la foire aux questions. La visite guidée plein écran arrive le 30 novembre."
+  ],
+  "points": [
+    {
+      "titre": "Une visite en plein écran",
+      "texte": "Le pied et la main se parcourent comme une petite animation, zone par zone, avec lecture, pause et choix libre."
+    },
+    {
+      "titre": "Des moulages, pas des schémas",
+      "texte": "Les zones se dessinent en courbes fines sur un volume sculpté, comme les courbes de niveau d’une carte."
+    },
+    {
+      "titre": "Une prudence assumée",
+      "texte": "Le site écrit noir sur blanc que la réflexologie ne soigne pas et ne remplace pas un suivi médical."
+    },
+    {
+      "titre": "Pied ou main ?",
+      "texte": "Trois questions, posées une à une, aident à choisir entre les deux approches."
+    },
+    {
+      "titre": "Écrit avec la praticienne",
+      "texte": "Les textes des zones reprennent ses mots et ses gestes, jusqu’au terme juste pour chaque mouvement."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "6",
+      "libelle": "zones du pied"
+    },
+    {
+      "valeur": "5",
+      "libelle": "zones de la main"
+    },
+    {
+      "valeur": "5",
+      "libelle": "pages"
+    },
+    {
+      "valeur": "2",
+      "libelle": "langues"
+    }
+  ],
+  "technique": [
+    "Next.js 16",
+    "React 19",
+    "Tailwind CSS 4",
+    "GSAP",
+    "Motion",
+    "Lenis"
+  ],
+  "etapes": [
+    {
+      "date": "2026-08",
+      "texte": "Premier site avec cartes dessinées et assistant de rendez-vous."
+    },
+    {
+      "date": "2026-09",
+      "texte": "Version anglaise, agenda en ligne et section avis."
+    },
+    {
+      "date": "2026-11-23",
+      "texte": "Cinq pages, cartes en moulage et textes prudents."
+    },
+    {
+      "date": "2026-11-29",
+      "texte": "Textes des zones réécrits avec Harriet."
+    },
+    {
+      "date": "2026-11-30",
+      "texte": "Visite guidée en plein écran."
+    }
+  ],
+  "annee": "2026",
+  "statut": "En ligne",
+  "lien": "https://reflexoharri.vercel.app",
+  "prive": true,
+  "couleurs": [
+    "#96cdb0",
+    "#0b1413"
+  ],
+  "captures": [
+    {
+      "src": "/images/reflexoharri/04-visite-pied.webp",
+      "petit": "/images/reflexoharri/04-visite-pied-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La visite guidée du pied"
+    },
+    {
+      "src": "/images/reflexoharri/05-visite-main.webp",
+      "petit": "/images/reflexoharri/05-visite-main-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La visite guidée de la main"
+    },
+    {
+      "src": "/images/reflexoharri/01-accueil.webp",
+      "petit": "/images/reflexoharri/01-accueil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’accueil et ses courbes de niveau"
+    },
+    {
+      "src": "/images/reflexoharri/02-manifeste.webp",
+      "petit": "/images/reflexoharri/02-manifeste-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le texte qui se révèle : une technique de bien-être"
+    },
+    {
+      "src": "/images/reflexoharri/03-carte-du-pied.webp",
+      "petit": "/images/reflexoharri/03-carte-du-pied-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Choisir une zone ou lancer la visite"
+    },
+    {
+      "src": "/images/reflexoharri/06-laquelle-pour-vous.webp",
+      "petit": "/images/reflexoharri/06-laquelle-pour-vous-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Pied ou main : trois questions"
+    },
+    {
+      "src": "/images/reflexoharri/07-prudence.webp",
+      "petit": "/images/reflexoharri/07-prudence-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La question des preuves, posée franchement"
+    },
+    {
+      "src": "/images/reflexoharri/08-accueil-telephone.webp",
+      "petit": "/images/reflexoharri/08-accueil-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil sur téléphone"
+    },
+    {
+      "src": "/images/reflexoharri/09-visite-telephone.webp",
+      "petit": "/images/reflexoharri/09-visite-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La visite guidée sur téléphone"
+    }
+  ]
+}

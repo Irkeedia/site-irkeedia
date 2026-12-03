@@ -1,0 +1,122 @@
+{
+  "slug": "suno-player",
+  "nom": "Suno Player",
+  "categorie": "app",
+  "accroche": "Un lecteur de musique Android, pour ses propres fichiers.",
+  "resume": "Un lecteur musical pour Android, pensé pour rassembler des morceaux créés avec Suno. Pas de compte, pas de publicité : il lit ce qui est sur le téléphone.",
+  "concept": [
+    "Suno Player lit les fichiers audio déjà présents sur le téléphone. Il les trouve tout seul, affiche leurs pochettes et les range par titre, album, artiste ou liste.",
+    "Tout tient en trois onglets : Accueil, Recherche, Bibliothèque. Un mini-lecteur reste en bas de l’écran, et s’ouvre en grand avec une pochette ronde éclairée de violet."
+  ],
+  "histoire": [
+    "Le projet est né le 25 février 2026 d’un besoin simple : écouter au même endroit des morceaux générés, éparpillés dans les téléchargements.",
+    "Le 8 mars, l’interface est refaite : l’or du début laisse place au bleu nuit et au violet, avec trois onglets. En avril s’ajoutent les tris, les listes de lecture, des gestes, une analyse plus rapide et la gestion des interruptions audio."
+  ],
+  "points": [
+    {
+      "titre": "Une analyse rapide",
+      "texte": "Les pochettes ne sont chargées qu’à l’affichage : c’était le point lent de la première version."
+    },
+    {
+      "titre": "L’ordre affiché est l’ordre joué",
+      "texte": "Changer le tri change la suite de la lecture."
+    },
+    {
+      "titre": "Six formats",
+      "texte": "MP3, WAV, FLAC, M4A, OGG et AAC."
+    },
+    {
+      "titre": "Lecture complète",
+      "texte": "Aléatoire, répétition d’un titre ou de tout, file d’attente."
+    },
+    {
+      "titre": "Rien ne sort du téléphone",
+      "texte": "Ni compte, ni diffusion en ligne, ni publicité."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "6",
+      "libelle": "formats audio"
+    },
+    {
+      "valeur": "3",
+      "libelle": "onglets"
+    }
+  ],
+  "technique": [
+    "Flutter",
+    "Dart",
+    "just_audio",
+    "on_audio_query"
+  ],
+  "etapes": [
+    {
+      "date": "2026-02-25",
+      "texte": "Première version"
+    },
+    {
+      "date": "2026-03-08",
+      "texte": "Nouvelle interface bleu nuit et violet, trois onglets"
+    },
+    {
+      "date": "2026-04-16",
+      "texte": "Tris, listes de lecture, analyse rapide et gestes"
+    }
+  ],
+  "annee": "2026",
+  "statut": "Usage personnel",
+  "lien": "https://github.com/Irkeedia/Lecteur-musical",
+  "prive": false,
+  "couleurs": [
+    "#4A6CF7",
+    "#8B5CF6"
+  ],
+  "captures": [
+    {
+      "src": "/images/suno-player/01-accueil.webp",
+      "petit": "/images/suno-player/01-accueil-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil. Données de démonstration"
+    },
+    {
+      "src": "/images/suno-player/02-lecteur.webp",
+      "petit": "/images/suno-player/02-lecteur-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le lecteur plein écran. Données de démonstration"
+    },
+    {
+      "src": "/images/suno-player/03-mini-lecteur.webp",
+      "petit": "/images/suno-player/03-mini-lecteur-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le mini-lecteur suit partout. Données de démonstration"
+    },
+    {
+      "src": "/images/suno-player/04-recherche.webp",
+      "petit": "/images/suno-player/04-recherche-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La recherche et ses raccourcis. Données de démonstration"
+    },
+    {
+      "src": "/images/suno-player/05-bibliotheque.webp",
+      "petit": "/images/suno-player/05-bibliotheque-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La bibliothèque et ses tris. Données de démonstration"
+    }
+  ]
+}

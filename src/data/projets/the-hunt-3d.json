@@ -1,0 +1,167 @@
+{
+  "slug": "the-hunt-3d",
+  "nom": "The Hunt 3D",
+  "categorie": "jeu",
+  "accroche": "Une proie, un traqueur plus rapide qu’elle, un monde sans fin.",
+  "resume": "Un jeu de poursuite en 3D pour téléphone. Le traqueur est 25 % plus rapide que la proie : il faut feinter, utiliser le décor et tenir le plus longtemps possible.",
+  "concept": [
+    "On incarne une petite fusée poursuivie par un traqueur qui ne renonce jamais. Le monde se construit au fur et à mesure, à l’infini, et traverse trois univers très différents : rose, bleu et vert.",
+    "Un seul pouce suffit : un joystick, une caméra fixe, et le décor pour s’en sortir. Trous noirs, téléporteurs et boîtes mystère (bouclier, super-vitesse, leurre) peuvent sauver une partie ou la terminer. Rester sur place déclenche une onde destructrice.",
+    "Trois modes : Classique pour survivre, Compétition dans une arène noire où seule compte la distance, et Exploration pour se promener sans traqueur, avec les autres dangers toujours présents."
+  ],
+  "histoire": [
+    "The Hunt 3D est la réécriture en trois dimensions du jeu The Hunt, né un mois plus tôt dans le navigateur. Le premier commit date du 5 juillet 2026.",
+    "En deux jours, le jeu gagne ses hitboxes précises, ses skins, ses versions iPhone et Android, puis les mondes bleu et vert. Des ralentissements obligent à alléger fortement les modèles 3D, et l’invisibilité, jugée moins intéressante, devient une super-vitesse.",
+    "Le 7 juillet arrivent le classement mondial, la boutique de vaisseaux, l’Arène noire et l’Exploration. En novembre, la connexion passe à Google et la sauvegarde à Firebase."
+  ],
+  "points": [
+    {
+      "titre": "Le traqueur va plus vite",
+      "texte": "C’est le cœur du jeu : sa vitesse de pointe dépasse de 25 % celle de la proie, mais ses virages se trompent."
+    },
+    {
+      "titre": "Un monde jamais enregistré",
+      "texte": "Chaque zone est recalculée à l’identique à partir de ses coordonnées : on peut y revenir sans rien stocker."
+    },
+    {
+      "titre": "La distance vaut des points",
+      "texte": "Dans l’Arène noire, chaque anneau de 90 unités augmente le multiplicateur, et le nombre d’ennemis."
+    },
+    {
+      "titre": "Jouable sans réseau",
+      "texte": "Record, lumières et boutique fonctionnent hors ligne, puis se synchronisent."
+    },
+    {
+      "titre": "Une physique régulière",
+      "texte": "La simulation tourne à 60 pas par seconde, quel que soit l’écran."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "3",
+      "libelle": "modes de jeu"
+    },
+    {
+      "valeur": "3",
+      "libelle": "mondes, plus l’arène noire"
+    },
+    {
+      "valeur": "16",
+      "libelle": "vaisseaux à débloquer ou acheter"
+    },
+    {
+      "valeur": "25 %",
+      "libelle": "de vitesse en plus pour le traqueur"
+    }
+  ],
+  "technique": [
+    "Three.js",
+    "Vite",
+    "Capacitor",
+    "Firebase"
+  ],
+  "etapes": [
+    {
+      "date": "2026-07-05",
+      "texte": "Réécriture en 3D de The Hunt"
+    },
+    {
+      "date": "2026-07-06",
+      "texte": "Support Android, mondes bleu et vert, lumières à ramasser"
+    },
+    {
+      "date": "2026-07-07",
+      "texte": "Classement mondial, boutique, Arène noire, mode Exploration"
+    },
+    {
+      "date": "2026-07-22",
+      "texte": "Correction du blocage hors ligne à la connexion"
+    },
+    {
+      "date": "2026-11-16",
+      "texte": "Connexion Google et sauvegarde Firebase"
+    }
+  ],
+  "annee": "2026",
+  "statut": "En développement",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#ff6fb8",
+    "#4dbeff"
+  ],
+  "captures": [
+    {
+      "src": "/images/the-hunt-3d/01-menu.webp",
+      "petit": "/images/the-hunt-3d/01-menu-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le menu et ses trois modes"
+    },
+    {
+      "src": "/images/the-hunt-3d/02-abysse-azur.webp",
+      "petit": "/images/the-hunt-3d/02-abysse-azur-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Abysse Azur : fleurs géantes, portails et trous noirs"
+    },
+    {
+      "src": "/images/the-hunt-3d/03-nebuleuse-rose.webp",
+      "petit": "/images/the-hunt-3d/03-nebuleuse-rose-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Nébuleuse Rose : bonus de vitesse au dernier moment"
+    },
+    {
+      "src": "/images/the-hunt-3d/04-sylve-emeraude.webp",
+      "petit": "/images/the-hunt-3d/04-sylve-emeraude-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Sylve Émeraude : on passe sous les arcs-en-ciel"
+    },
+    {
+      "src": "/images/the-hunt-3d/05-arene-noire.webp",
+      "petit": "/images/the-hunt-3d/05-arene-noire-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’Arène noire, le mode Compétition"
+    },
+    {
+      "src": "/images/the-hunt-3d/06-arene-noire-telephone.webp",
+      "petit": "/images/the-hunt-3d/06-arene-noire-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Plus on s’éloigne, plus chaque mètre rapporte"
+    },
+    {
+      "src": "/images/the-hunt-3d/07-fleur-geante.webp",
+      "petit": "/images/the-hunt-3d/07-fleur-geante-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Poursuite serrée derrière une rose géante"
+    },
+    {
+      "src": "/images/the-hunt-3d/08-skins.webp",
+      "petit": "/images/the-hunt-3d/08-skins-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La galerie de vaisseaux (progression de démonstration)"
+    }
+  ]
+}

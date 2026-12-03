@@ -1,0 +1,13 @@
+---
+import Page from "@/layouts/Page.astro";
+import Fleche from "@/components/Fleche.astro";
+import Gemme from "@/components/Gemme.astro";
+---
+<Page titre="Page introuvable | Irkeedia Labs" description="Cette page n’existe pas ou a changé d’adresse." noindex>
+  <section class="cadre p"><span class="g"><Gemme /></span><h1 class="t-grand">Cette facette n’existe pas.</h1><p class="t-sous">La page a changé d’adresse, ou n’a jamais été taillée.</p><a class="bouton" href="/projets">Voir les projets <Fleche /></a></section>
+</Page>
+<style>
+  .p { min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 1.6rem; text-align: center; } p { color: var(--doux); }
+  .g :global(svg) { width: 9rem; animation: t 9s linear infinite; } @keyframes t { to { rotate: 360deg; } }
+</style>
+<script>import "@/lib/pages";</script>

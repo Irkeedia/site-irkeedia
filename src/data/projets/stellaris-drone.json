@@ -1,0 +1,151 @@
+{
+  "slug": "stellaris-drone",
+  "nom": "Stellaris Drone",
+  "categorie": "site",
+  "accroche": "Le site de Mathieu Toffolon, télépilote : l’Occitanie vue du ciel.",
+  "resume": "La vitrine d’une activité de prise de vue aérienne dans l’Aude et aux alentours : inspection de toitures, images pour les entreprises, événements. Un simulateur donne une estimation en quelques clics.",
+  "concept": [
+    "Stellaris Drone présente les prestations de Mathieu Toffolon, télépilote en Occitanie : photos et vidéos de toitures et de terrains, images de domaines ou de biens, couverture d’événements.",
+    "Le site tient en une page à faire défiler. Une vidéo de ciel en ouverture, trois familles de prestations, un carrousel de réalisations à faire glisser, puis l’estimation.",
+    "On choisit une prestation, on indique la ville ou la distance, et le montant s’affiche avec le déplacement. Le devis définitif se règle ensuite de vive voix."
+  ],
+  "histoire": [
+    "La première version date de novembre 2025. Elle pose l’essentiel : un ciel, un drone, des services.",
+    "En mars 2026, le site est entièrement refait en noir et or. Le carrousel, le simulateur de tarifs et le formulaire arrivent ce jour-là, avec une rédaction plus claire sur ce que le télépilote fournit et sur ce qu’il faut confier à un expert du bâtiment."
+  ],
+  "points": [
+    {
+      "titre": "Une estimation sans attendre",
+      "texte": "Le simulateur additionne la prestation et le déplacement, sans demander d’adresse e-mail."
+    },
+    {
+      "titre": "Une limite annoncée",
+      "texte": "Le site fournit des images et recommande un professionnel du bâtiment pour l’analyse technique."
+    },
+    {
+      "titre": "Un carrousel à attraper",
+      "texte": "Les exemples de missions se font glisser à la souris ou au doigt."
+    },
+    {
+      "titre": "Sobre et rapide",
+      "texte": "Une seule page, presque entièrement statique, avec quelques blocs interactifs."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "10",
+      "libelle": "exemples de missions"
+    },
+    {
+      "valeur": "3",
+      "libelle": "familles de prestations"
+    },
+    {
+      "valeur": "4",
+      "libelle": "zones de déplacement"
+    }
+  ],
+  "technique": [
+    "Astro 5",
+    "React 19",
+    "TypeScript",
+    "Tailwind CSS",
+    "Vercel"
+  ],
+  "etapes": [
+    {
+      "date": "2025-11",
+      "texte": "Première version du site."
+    },
+    {
+      "date": "2026-02",
+      "texte": "Documentation complète du projet."
+    },
+    {
+      "date": "2026-03",
+      "texte": "Refonte noir et or : carrousel, simulateur et formulaire."
+    }
+  ],
+  "annee": "2025",
+  "statut": "En ligne",
+  "lien": "https://www.stellarisdrone.com",
+  "prive": false,
+  "couleurs": [
+    "#C9A84C",
+    "#B08E34"
+  ],
+  "captures": [
+    {
+      "src": "/images/stellaris-drone/01-accueil.webp",
+      "petit": "/images/stellaris-drone/01-accueil-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’accueil et sa vidéo de ciel"
+    },
+    {
+      "src": "/images/stellaris-drone/02-services.webp",
+      "petit": "/images/stellaris-drone/02-services-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les trois familles de prestations"
+    },
+    {
+      "src": "/images/stellaris-drone/03-realisations.webp",
+      "petit": "/images/stellaris-drone/03-realisations-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le carrousel d’exemples (visuels d’illustration)"
+    },
+    {
+      "src": "/images/stellaris-drone/04-estimation.webp",
+      "petit": "/images/stellaris-drone/04-estimation-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le simulateur : prestation et distance"
+    },
+    {
+      "src": "/images/stellaris-drone/05-a-propos.webp",
+      "petit": "/images/stellaris-drone/05-a-propos-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La présentation du télépilote"
+    },
+    {
+      "src": "/images/stellaris-drone/06-accueil-telephone.webp",
+      "petit": "/images/stellaris-drone/06-accueil-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil sur téléphone"
+    },
+    {
+      "src": "/images/stellaris-drone/07-realisations-telephone.webp",
+      "petit": "/images/stellaris-drone/07-realisations-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le carrousel sur téléphone"
+    },
+    {
+      "src": "/images/stellaris-drone/08-estimation-telephone.webp",
+      "petit": "/images/stellaris-drone/08-estimation-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le simulateur sur téléphone"
+    }
+  ]
+}

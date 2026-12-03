@@ -1,0 +1,179 @@
+{
+  "slug": "mycare4ai",
+  "nom": "MyCare4AI",
+  "categorie": "app",
+  "accroche": "Les données d’une bague connectée, enfin lisibles.",
+  "resume": "Un tableau de bord personnel pour anneau Oura : un site, puis une app iPhone qui raconte la nuit, la forme et le mouvement, comparés à ses propres habitudes.",
+  "concept": [
+    "Une bague connectée mesure beaucoup et explique peu. MyCare4AI récupère les mesures de l’anneau, avec l’accord de son propriétaire, et en fait une lecture claire : la nuit et ses cycles, la forme du jour, le mouvement, les tendances.",
+    "Tout est comparé à la personne elle-même, jamais à une moyenne de population. Le moteur relit cent vingt jours d’historique, cherche les liens entre les journées et les nuits, et n’affiche que ceux qui résistent à une vérification statistique.",
+    "L’app ajoute des outils du quotidien : respiration guidée, réveil avec aube, chrono, séances de sport, fils apaisants, et quatorze ambiances qui changent le décor. Claude peut lire le tout par un connecteur privé."
+  ],
+  "histoire": [
+    "Le projet commence le 11 octobre 2026 par un simple site affichant les scores de l’anneau. Le même jour naissent une app iPhone, alors appelée Aura, et un moteur d’analyse maison.",
+    "Les jours suivants sont intenses : près de cent modifications en six semaines, dont trente-neuf le 12 octobre. L’app gagne le détail des nuits, la courbe d’énergie, l’espace bien-être, puis des scènes apaisantes composées à l’infini par le code.",
+    "L’app a pris ensuite le nom de MyCare4AI. Son moteur de séance et son chrono ont donné naissance à une app séparée, Sport."
+  ],
+  "points": [
+    {
+      "titre": "Comparé à soi-même",
+      "texte": "Chaque mesure est située dans la zone habituelle de la personne, calculée sur les six semaines précédentes."
+    },
+    {
+      "titre": "Des liens vérifiés",
+      "texte": "Une corrélation n’est montrée qu’après retrait des tendances lentes, contrôle des fausses découvertes et vérification sur chaque moitié de la période."
+    },
+    {
+      "titre": "Une musique qui ne boucle pas",
+      "texte": "Les sons, les méditations et les scènes apaisantes sont composés par l’app, sans fichier téléchargé."
+    },
+    {
+      "titre": "Quatorze ambiances",
+      "texte": "Forêt, mer, montagne, cosmos, vaisseau : le décor, les couleurs et la typographie changent ensemble."
+    },
+    {
+      "titre": "Le serveur n’archive pas les mesures",
+      "texte": "Les données de l’anneau sont relues à la demande et ne sont pas conservées ; ce que l’on ajoute soi-même est chiffré."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "14",
+      "libelle": "ambiances"
+    },
+    {
+      "valeur": "120",
+      "libelle": "jours relus par le moteur"
+    },
+    {
+      "valeur": "99",
+      "libelle": "modifications enregistrées"
+    }
+  ],
+  "technique": [
+    "Swift",
+    "SwiftUI",
+    "RealityKit",
+    "Next.js",
+    "TypeScript",
+    "MCP",
+    "OAuth 2.1"
+  ],
+  "etapes": [
+    {
+      "date": "2026-10-11",
+      "texte": "Premier site, app iPhone native et moteur d’analyse."
+    },
+    {
+      "date": "2026-10-12",
+      "texte": "Détail des nuits, lecture du jour, espace bien-être."
+    },
+    {
+      "date": "2026-10-15",
+      "texte": "Fils apaisants et musique composés par le code."
+    },
+    {
+      "date": "2026-10-16",
+      "texte": "La bague en volume et une recherche dans toute l’app."
+    },
+    {
+      "date": "2026-10-17",
+      "texte": "Alimentation et objectifs."
+    },
+    {
+      "date": "2026-11-21",
+      "texte": "Réveils et minuteurs dans la Dynamic Island."
+    }
+  ],
+  "annee": "2026",
+  "statut": "Usage personnel",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#9FAEF5",
+    "#F5C8DF"
+  ],
+  "captures": [
+    {
+      "src": "/images/mycare4ai/01-aujourdhui.webp",
+      "petit": "/images/mycare4ai/01-aujourdhui-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La forme du jour. Données de démonstration"
+    },
+    {
+      "src": "/images/mycare4ai/02-ambiance-foret.webp",
+      "petit": "/images/mycare4ai/02-ambiance-foret-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’ambiance forêt. Données de démonstration"
+    },
+    {
+      "src": "/images/mycare4ai/03-nuit-en-detail.webp",
+      "petit": "/images/mycare4ai/03-nuit-en-detail-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Une nuit en détail. Données de démonstration"
+    },
+    {
+      "src": "/images/mycare4ai/04-analyses.webp",
+      "petit": "/images/mycare4ai/04-analyses-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les analyses expliquées. Données de démonstration"
+    },
+    {
+      "src": "/images/mycare4ai/05-respiration.webp",
+      "petit": "/images/mycare4ai/05-respiration-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La respiration guidée"
+    },
+    {
+      "src": "/images/mycare4ai/06-nuits-ambiance-mer.webp",
+      "petit": "/images/mycare4ai/06-nuits-ambiance-mer-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les nuits, ambiance mer. Données de démonstration"
+    },
+    {
+      "src": "/images/mycare4ai/07-reveil-aube.webp",
+      "petit": "/images/mycare4ai/07-reveil-aube-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le réveil et son aube"
+    },
+    {
+      "src": "/images/mycare4ai/08-mouvement.webp",
+      "petit": "/images/mycare4ai/08-mouvement-p.webp",
+      "l": 1000,
+      "h": 2171,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le mouvement de la journée. Données de démonstration"
+    },
+    {
+      "src": "/images/mycare4ai/09-site-web.webp",
+      "petit": "/images/mycare4ai/09-site-web-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le site, premier tableau de bord. Données de démonstration"
+    }
+  ]
+}

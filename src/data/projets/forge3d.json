@@ -1,0 +1,139 @@
+{
+  "slug": "forge3d",
+  "nom": "Forge3D",
+  "categorie": "ia",
+  "accroche": "Une phrase ou une image, et un objet 3D à télécharger.",
+  "resume": "Un atelier personnel qui transforme une image en objet 3D texturé. Un modèle libre tourne sur un serveur graphique qui s’éteint quand personne ne s’en sert.",
+  "concept": [
+    "On décrit un objet ou on importe une image. Une première étape propose une vue propre, avec l’ombre et l’angle dont le modèle a besoin ; la seconde reconstruit le volume et sa matière. L’objet s’affiche, tourne, et se télécharge au format GLB.",
+    "Quatre niveaux de finesse vont du brouillon en quelques secondes à un modèle très détaillé. Les objets déjà faits restent dans une bibliothèque, ouverte depuis n’importe quel appareil."
+  ],
+  "histoire": [
+    "Forge3D a été construit le 4 août 2026, en partie de nuit, pour remplacer un service payant. Le plus long n’a pas été l’interface mais l’environnement du modèle : plusieurs constructions de plus d’une heure, une piste suivie à tort trois fois, puis un retour à la configuration officielle qui a tout réglé.",
+    "Le journal du projet raconte aussi les choix de licence : le détourage par défaut interdisait l’usage commercial, il a été remplacé par un modèle libre équivalent.",
+    "Mise au point comprise, le journal note un coût cumulé d’environ trente centimes."
+  ],
+  "points": [
+    {
+      "titre": "L’ombre fait le volume",
+      "texte": "Sur une seule image, l’ombre est le seul indice de profondeur : le système la demande systématiquement."
+    },
+    {
+      "titre": "Éteint quand il ne sert pas",
+      "texte": "Le serveur graphique s’arrête de lui-même : quelques centimes par objet, pas d’abonnement."
+    },
+    {
+      "titre": "Des licences vérifiées",
+      "texte": "Chaque brique a été choisie pour rester utilisable, y compris commercialement."
+    },
+    {
+      "titre": "Pensé pour le téléphone",
+      "texte": "Les photos sont réduites avant l’envoi, car le modèle travaille en 1024 pixels."
+    },
+    {
+      "titre": "Un vrai visualiseur",
+      "texte": "Rotation, fil de fer, fond clair ou sombre, nombre de triangles et poids du fichier."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "4",
+      "libelle": "niveaux de finesse"
+    },
+    {
+      "valeur": "198 178",
+      "libelle": "triangles pour la fusée d’exemple"
+    },
+    {
+      "valeur": "26,9 Go",
+      "libelle": "d’image serveur à apprivoiser"
+    }
+  ],
+  "technique": [
+    "TRELLIS.2",
+    "RunPod Serverless",
+    "Three.js",
+    "Gemini",
+    "Cloudflare R2",
+    "Docker",
+    "Vercel"
+  ],
+  "etapes": [
+    {
+      "date": "2026-08-04",
+      "texte": "Génération via TRELLIS.2, journal de nuit"
+    },
+    {
+      "date": "2026-08-04",
+      "texte": "Image de départ générée et bibliothèque persistante"
+    },
+    {
+      "date": "2026-08-04",
+      "texte": "Interface refaite et suivi des tâches borné"
+    }
+  ],
+  "annee": "2026",
+  "statut": "Usage personnel",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#f0a52e",
+    "#08080b"
+  ],
+  "captures": [
+    {
+      "src": "/images/forge3d/01-fusee.webp",
+      "petit": "/images/forge3d/01-fusee-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Une phrase, une image, puis un objet en 3D. Données de démonstration"
+    },
+    {
+      "src": "/images/forge3d/02-machine.webp",
+      "petit": "/images/forge3d/02-machine-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Un mécanisme à engrenages reconstruit. Données de démonstration"
+    },
+    {
+      "src": "/images/forge3d/03-fil-de-fer.webp",
+      "petit": "/images/forge3d/03-fil-de-fer-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le maillage en fil de fer : 198 178 triangles"
+    },
+    {
+      "src": "/images/forge3d/04-fond-clair.webp",
+      "petit": "/images/forge3d/04-fond-clair-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le même objet sur fond clair"
+    },
+    {
+      "src": "/images/forge3d/05-telephone.webp",
+      "petit": "/images/forge3d/05-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Sur téléphone. Données de démonstration"
+    },
+    {
+      "src": "/images/forge3d/06-telephone-machine.webp",
+      "petit": "/images/forge3d/06-telephone-machine-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La bibliothèque s’ouvre en un geste. Données de démonstration"
+    }
+  ]
+}

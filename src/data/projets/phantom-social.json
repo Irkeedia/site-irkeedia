@@ -1,0 +1,131 @@
+{
+  "slug": "phantom-social",
+  "nom": "Phantom Social",
+  "categorie": "jeu",
+  "accroche": "Un faux réseau social, un agent caché, trois minutes pour le démasquer.",
+  "resume": "Un jeu d’enquête dans une fausse application sociale. Parmi les profils se cache un agent : il faut lire, recouper, éliminer, puis accuser.",
+  "concept": [
+    "L’écran ressemble à une application sociale ordinaire : un fil, des stories, des profils, une messagerie. Mais l’un des suspects est un agent infiltré. Comme dans « Qui est-ce ? », on observe, on élimine, et on accuse.",
+    "Chaque geste compte : deux touches par tour, puis l’agent réagit, poste un leurre ou provoque. Un équipier aide l’enquête, avec son caractère : rapide mais souvent dans l’erreur, précis mais lent, ou carrément capable de trahir.",
+    "La partie dure trois minutes. Tout est généré sur l’appareil, sans serveur ni connexion."
+  ],
+  "histoire": [
+    "Phantom Social est un prototype publié d’un bloc le 26 mai 2026, avec ses équipiers, ses stories et ses agents.",
+    "Le pari de départ : faire un jeu qui parle d’intelligence artificielle sans en utiliser dans le cloud. Le réseau, les profils et l’adversaire sont pilotés par des règles locales. La prochaine étape n’est pas écrite."
+  ],
+  "points": [
+    {
+      "titre": "Un adversaire qui ruse",
+      "texte": "Quatre agents, tirés au sort : Phantom bloque un tour, Blood joue deux fois, Spectre vole un joker, Drago retire quinze secondes."
+    },
+    {
+      "titre": "Un équipier qui peut trahir",
+      "texte": "Quatre équipiers aux qualités et défauts annoncés, dont un qui a une chance sur deux de changer de camp."
+    },
+    {
+      "titre": "Des indices à recouper",
+      "texte": "Une story n’a de sens qu’une fois comparée à la bio et au fil."
+    },
+    {
+      "titre": "Aucune IA dans le cloud",
+      "texte": "Pas de clé, pas de serveur : le jeu fonctionne dans l’avion."
+    },
+    {
+      "titre": "Quatre univers",
+      "texte": "Ville, campus, jeu vidéo, travail : le réseau change à chaque partie."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "161",
+      "libelle": "profils fictifs"
+    },
+    {
+      "valeur": "4",
+      "libelle": "agents adverses"
+    },
+    {
+      "valeur": "3 min",
+      "libelle": "par partie"
+    }
+  ],
+  "technique": [
+    "Flutter",
+    "Dart",
+    "Provider"
+  ],
+  "etapes": [
+    {
+      "date": "2026-05-26",
+      "texte": "Première version : binômes, stories et agents"
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Mise à jour des dépendances"
+    }
+  ],
+  "annee": "2026",
+  "statut": "Prototype",
+  "lien": null,
+  "prive": false,
+  "couleurs": [
+    "#E1306C",
+    "#1A1A2E"
+  ],
+  "captures": [
+    {
+      "src": "/images/phantom-social/01-fil.webp",
+      "petit": "/images/phantom-social/01-fil-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le fil d’un faux réseau social (profils fictifs générés)"
+    },
+    {
+      "src": "/images/phantom-social/02-suspects.webp",
+      "petit": "/images/phantom-social/02-suspects-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les suspects à surveiller (profils fictifs)"
+    },
+    {
+      "src": "/images/phantom-social/03-story.webp",
+      "petit": "/images/phantom-social/03-story-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Une story : le thème se recoupe avec la bio"
+    },
+    {
+      "src": "/images/phantom-social/04-profil-suspect.webp",
+      "petit": "/images/phantom-social/04-profil-suspect-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Éliminer ou accuser (profil fictif)"
+    },
+    {
+      "src": "/images/phantom-social/05-message-agent.webp",
+      "petit": "/images/phantom-social/05-message-agent-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’agent adverse se moque"
+    },
+    {
+      "src": "/images/phantom-social/06-mon-profil.webp",
+      "petit": "/images/phantom-social/06-mon-profil-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le carnet de l’enquêteur"
+    }
+  ]
+}

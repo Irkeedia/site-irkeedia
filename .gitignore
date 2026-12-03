@@ -4,3 +4,6 @@ dist
 *.log
 .env
 .env.*
+.astro
+.refonte
+.vercel

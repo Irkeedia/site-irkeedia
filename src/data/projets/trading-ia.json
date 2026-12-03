@@ -1,0 +1,143 @@
+{
+  "slug": "trading-ia",
+  "nom": "Trading IA",
+  "categorie": "ia",
+  "accroche": "Un banc d’essai pour observer une IA face aux marchés, avec de l’argent fictif.",
+  "resume": "Une expérience de mars 2026 : un moteur lit des cours de cryptomonnaies, demande un avis à une IA et passe des ordres simulés. Un tableau de bord montre ce qu’il fait. Projet archivé, sans conseil financier.",
+  "concept": [
+    "Que fait une intelligence artificielle quand on lui montre des graphiques de marché ? Trading IA a été construit pour le regarder de près, sans miser d’argent : le moteur est réglé par défaut en mode « PAPER », où tout est simulé.",
+    "D’un côté, un moteur calcule des indicateurs, interroge une IA et applique des règles de prudence. De l’autre, un tableau de bord baptisé APEX affiche le portefeuille fictif, les ordres, les signaux et les raisonnements de l’IA.",
+    "C’était un terrain d’apprentissage. Il ne s’agit ni d’un service ni d’une recommandation, et il n’a pas vocation à gérer de l’argent."
+  ],
+  "histoire": [
+    "Tout se joue en deux jours, les 26 et 27 mars 2026 : le moteur et son serveur d’un côté, l’interface de l’autre. Le tableau de bord change plusieurs fois de visage, passe au rouge, puis gagne en lisibilité.",
+    "La documentation est écrite pour un débutant, avec un glossaire et un ordre de marche pour le premier jour. Les tests automatiques suivent, puis le projet s’arrête là. Il est conservé comme archive."
+  ],
+  "points": [
+    {
+      "titre": "Simulé par défaut",
+      "texte": "La configuration fournie démarre en mode PAPER et sur l’environnement de test de la plateforme d’échange."
+    },
+    {
+      "titre": "Les raisonnements sont visibles",
+      "texte": "Chaque avis de l’IA est affiché avec son explication et son niveau de confiance, pour être critiqué."
+    },
+    {
+      "titre": "Des garde-fous",
+      "texte": "Le moteur limite la taille des positions et les pertes quotidiennes par des règles écrites dans la configuration."
+    },
+    {
+      "titre": "Une documentation pour débuter",
+      "texte": "Le mode d’emploi explique chaque mot technique et l’ordre des étapes."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "11",
+      "libelle": "indicateurs calculés"
+    },
+    {
+      "valeur": "5",
+      "libelle": "unités de temps"
+    },
+    {
+      "valeur": "10",
+      "libelle": "paires suivies par défaut"
+    }
+  ],
+  "technique": [
+    "Python",
+    "FastAPI",
+    "CCXT",
+    "Gemini",
+    "Next.js 15",
+    "Recharts"
+  ],
+  "etapes": [
+    {
+      "date": "2026-03-26",
+      "texte": "Moteur, serveur et première version du tableau de bord."
+    },
+    {
+      "date": "2026-03-27",
+      "texte": "Refonte de l’interface et documentation pour débutants."
+    },
+    {
+      "date": "2026-03-27",
+      "texte": "Tests automatiques et dernière version des deux dépôts."
+    }
+  ],
+  "annee": "2026",
+  "statut": "Archive",
+  "lien": null,
+  "prive": false,
+  "couleurs": [
+    "#fb7185",
+    "#06060a"
+  ],
+  "captures": [
+    {
+      "src": "/images/trading-ia/01-cockpit.webp",
+      "petit": "/images/trading-ia/01-cockpit-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le tableau de bord. Données de démonstration"
+    },
+    {
+      "src": "/images/trading-ia/02-trades-signaux.webp",
+      "petit": "/images/trading-ia/02-trades-signaux-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Ordres et signaux simulés. Données de démonstration"
+    },
+    {
+      "src": "/images/trading-ia/03-analyses.webp",
+      "petit": "/images/trading-ia/03-analyses-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les explications de l’IA. Données de démonstration"
+    },
+    {
+      "src": "/images/trading-ia/04-moteur.webp",
+      "petit": "/images/trading-ia/04-moteur-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’état du moteur en mode simulé. Données de démonstration"
+    },
+    {
+      "src": "/images/trading-ia/05-historique.webp",
+      "petit": "/images/trading-ia/05-historique-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’historique des ordres. Données de démonstration"
+    },
+    {
+      "src": "/images/trading-ia/07-cockpit-telephone.webp",
+      "petit": "/images/trading-ia/07-cockpit-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le tableau de bord sur téléphone. Données de démonstration"
+    },
+    {
+      "src": "/images/trading-ia/08-analyses-telephone.webp",
+      "petit": "/images/trading-ia/08-analyses-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les analyses sur téléphone. Données de démonstration"
+    }
+  ]
+}

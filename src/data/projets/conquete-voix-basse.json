@@ -1,0 +1,211 @@
+{
+  "slug": "conquete-voix-basse",
+  "nom": "Conquête à voix basse",
+  "categorie": "jeu",
+  "accroche": "Trois jeux en un, où l’adversaire est sa propre IA.",
+  "resume": "Un jeu de stratégie sur une planète 3D en hexagones, jouable contre sa propre IA. La même app cache aussi une partie de cache-cache à l’échelle d’un monde et un manoir hanté.",
+  "concept": [
+    "Quatre puissances se disputent une planète. À chaque tour, chacune scelle ses ordres en secret, puis tout se résout en même temps, sans hasard : l’issue d’un combat se calcule et s’affiche avant de valider. Pour gagner, il faut tenir trois des cinq monolithes pendant deux tours. Entre-temps, on murmure : promesses, menaces, trêves… et trahisons, visibles de tous.",
+    "La particularité : l’une des puissances, L’Écho, peut être jouée par l’IA du joueur. On donne un lien à Claude (ou à une autre IA compatible), on lui dit « Joue ton tour », et elle lit le monde, murmure ses plans ou ses bluffs, puis scelle ses ordres. Le jeu n’appelle jamais d’IA lui-même : chacun vient avec la sienne, ou affronte des automates gratuits.",
+    "Deux autres jeux partagent l’application. Dans le cache-cache, une silhouette sans visage, l’Ombre, se cache quelque part sur une planète vivante : un seul indice, trois fouilles. Dans le Manoir des Veilleurs, on avance dans le noir, vu de dessus, en évitant le cône des lanternes. L’IA peut y cacher l’Ombre ou préparer un manoir."
+  ],
+  "histoire": [
+    "Tout commence le 15 novembre 2026 avec une idée simple : un jeu « terminal », où l’intelligence vient des joueurs. La première version, stratégie 3D et branchement de l’IA, est suivie le même jour d’une version mobile, d’un mode en ligne et d’un tutoriel. Les règles sont aussitôt resserrées, avec un modèle en tête : compris en trente secondes, profond pendant des semaines.",
+    "Toujours le 15 novembre arrive le cache-cache, refait presque aussitôt autour de l’Ombre, avec ses biomes, ses cités et ses pouvoirs. Le lendemain, un troisième jeu d’adresse, la Comète, est essayé puis remplacé le jour même par le Manoir des Veilleurs, plus tendu.",
+    "Le Manoir reçoit ensuite tout son décor peint, des Veilleurs plus acharnés, une cloche, des coffres à code, un grand jardin noyé de brume et un domaine fixe, Hiverlune, que l’on apprend nuit après nuit."
+  ],
+  "points": [
+    {
+      "titre": "L’IA a un vrai rôle",
+      "texte": "L’IA du joueur dispose de 26 outils pour lire la carte, murmurer, proposer une trêve, cacher l’Ombre ou préparer un manoir."
+    },
+    {
+      "titre": "Aucun tricheur possible",
+      "texte": "Le brouillard vaut aussi pour l’IA et les automates. Chaque ordre est scellé par une empreinte SHA-256 publiée avant la résolution, puis révélé."
+    },
+    {
+      "titre": "Zéro hasard au combat",
+      "texte": "Attaque contre troupes plus bonus de terrain : le verdict s’affiche avant de s’engager."
+    },
+    {
+      "titre": "Un adversaire entraîné",
+      "texte": "Le niveau Légendaire simule ses plans avec le vrai moteur et juge la position grâce à 1 200 parties d’apprentissage."
+    },
+    {
+      "titre": "Un monde peuplé",
+      "texte": "La planète du cache-cache compte 3 cités, 6 villes et 34 villages, avec habitants, moutons, moulins et voiliers."
+    },
+    {
+      "titre": "Le noir qui écoute",
+      "texte": "Dans le Manoir, courir fait du bruit, certaines lattes grincent, les tapis étouffent les pas."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "3",
+      "libelle": "jeux dans la même app"
+    },
+    {
+      "valeur": "26",
+      "libelle": "outils pour l’IA du joueur"
+    },
+    {
+      "valeur": "34",
+      "libelle": "médailles à gagner"
+    },
+    {
+      "valeur": "5",
+      "libelle": "niveaux dans le manoir"
+    }
+  ],
+  "technique": [
+    "Three.js",
+    "React 19",
+    "TypeScript",
+    "MCP",
+    "Express",
+    "Vite",
+    "Capacitor",
+    "Firebase"
+  ],
+  "etapes": [
+    {
+      "date": "2026-11-15",
+      "texte": "Première version : stratégie 3D jouable avec une IA, puis mobile et mode en ligne"
+    },
+    {
+      "date": "2026-11-15",
+      "texte": "Cache-cache, puis l’Ombre, ses biomes et ses pouvoirs"
+    },
+    {
+      "date": "2026-11-16",
+      "texte": "Duel au cache-cache et Comète, aussitôt remplacée par le Manoir des Veilleurs"
+    },
+    {
+      "date": "2026-11-16",
+      "texte": "Personnages et décor peints du Manoir"
+    },
+    {
+      "date": "2026-11-17",
+      "texte": "Domaine d’Hiverlune, secrets, coffres à code et jardin dans la brume"
+    }
+  ],
+  "annee": "2026",
+  "statut": "En développement",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#4cc2ff",
+    "#b46bff"
+  ],
+  "captures": [
+    {
+      "src": "/images/conquete-voix-basse/01-titre.webp",
+      "petit": "/images/conquete-voix-basse/01-titre-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’écran titre, avec la vraie planète qui tourne"
+    },
+    {
+      "src": "/images/conquete-voix-basse/02-planete.webp",
+      "petit": "/images/conquete-voix-basse/02-planete-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La planète en pleine partie : Azur, Braises et Jade se touchent"
+    },
+    {
+      "src": "/images/conquete-voix-basse/03-murmures.webp",
+      "petit": "/images/conquete-voix-basse/03-murmures-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Les murmures : on négocie, on ment, on menace"
+    },
+    {
+      "src": "/images/conquete-voix-basse/04-bataille.webp",
+      "petit": "/images/conquete-voix-basse/04-bataille-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La bataille de Torbois, rejouée en cinématique"
+    },
+    {
+      "src": "/images/conquete-voix-basse/05-territoire-telephone.webp",
+      "petit": "/images/conquete-voix-basse/05-territoire-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La fiche d’un territoire : la défense est calculée, rien n’est caché"
+    },
+    {
+      "src": "/images/conquete-voix-basse/06-ombre-titre.webp",
+      "petit": "/images/conquete-voix-basse/06-ombre-titre-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Cache-cache : où est l’Ombre ?"
+    },
+    {
+      "src": "/images/conquete-voix-basse/07-cite.webp",
+      "petit": "/images/conquete-voix-basse/07-cite-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Une cité fortifiée et sa foule, où l’Ombre peut se fondre"
+    },
+    {
+      "src": "/images/conquete-voix-basse/08-fouille-telephone.webp",
+      "petit": "/images/conquete-voix-basse/08-fouille-telephone-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Une fouille ratée : « tiède », et le cercle se resserre"
+    },
+    {
+      "src": "/images/conquete-voix-basse/09-manoir-porte.webp",
+      "petit": "/images/conquete-voix-basse/09-manoir-porte-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "À la porte du Manoir des Veilleurs"
+    },
+    {
+      "src": "/images/conquete-voix-basse/10-manoir-veilleur.webp",
+      "petit": "/images/conquete-voix-basse/10-manoir-veilleur-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Un Veilleur entre, il a un doute"
+    },
+    {
+      "src": "/images/conquete-voix-basse/11-manoir-alerte.webp",
+      "petit": "/images/conquete-voix-basse/11-manoir-alerte-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le cône de sa lanterne a touché : il faut courir"
+    },
+    {
+      "src": "/images/conquete-voix-basse/12-manoir-attrape.webp",
+      "petit": "/images/conquete-voix-basse/12-manoir-attrape-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Attrapé…"
+    }
+  ]
+}

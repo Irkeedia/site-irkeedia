@@ -1,0 +1,188 @@
+{
+  "slug": "charlie-codex",
+  "nom": "Charlie Codex",
+  "categorie": "app",
+  "accroche": "Un guide de survie complet qui marche sans réseau.",
+  "resume": "Une application mobile de préparation et de survie : plus de mille fiches consultables hors ligne, une IA, des outils de terrain et des moyens de communiquer quand les antennes se taisent.",
+  "concept": [
+    "Panne de courant, tempête, randonnée qui tourne mal : c’est au moment où l’on a le plus besoin d’informations que la connexion manque. Charlie Codex embarque dans le téléphone un catalogue de fiches sur la santé, l’eau, le feu, l’orientation, les plantes, la réparation ou l’énergie, lisibles à zéro barre de réseau.",
+    "Autour des fiches, une boîte à outils : inventaire avec dates de péremption, plan 72 heures adapté au foyer, boussole, GPS, calculateurs, plan d’énergie, herbier, journal de situation. Charlie, l’assistant, répond en ligne avec une IA complète ou hors ligne, directement sur l’appareil.",
+    "La communication fonctionne sans opérateur : radar de proximité et messages chiffrés en Bluetooth, morse par le son et la lampe, camp Wi-Fi local, et un « Super réseau » où chaque téléphone relaie les messages des autres."
+  ],
+  "histoire": [
+    "Le projet démarre en novembre 2025 sous le nom de « codex de survie », avec une base de fiches et une interface violette. Très vite il prend le nom de Charlie Codex, et Charlie devient le nom de l’assistant.",
+    "Au printemps 2026 l’app apprend à se passer d’Internet : modèles d’IA installés dans le téléphone, messages Bluetooth, camp Wi-Fi chiffré de bout en bout, puis maillage multi-saut. La version iPhone est préparée à partir de mai.",
+    "L’été 2026 apporte le mode agent : avec l’accord de l’utilisateur, Charlie range l’inventaire, règle le plan 72 heures et produit un rapport d’autonomie. À l’automne, l’interface passe aux contrôles natifs, avec une roulette d’outils et la dictée vocale."
+  ],
+  "points": [
+    {
+      "titre": "Hors ligne d’abord",
+      "texte": "Le catalogue entier est embarqué dans l’app. Après le premier lancement, les fiches et les outils n’ont besoin d’aucun réseau."
+    },
+    {
+      "titre": "Une IA dans le téléphone",
+      "texte": "Le module Charlie Local fait tourner un modèle d’IA sur l’appareil, en mode avion."
+    },
+    {
+      "titre": "Les messages rebondissent",
+      "texte": "Le Super réseau fait passer un message de téléphone en téléphone, bien au-delà de la portée d’un seul appareil."
+    },
+    {
+      "titre": "Le morse, dans les deux sens",
+      "texte": "L’app émet en son et en lumière, et décode un signal lumineux avec la caméra."
+    },
+    {
+      "titre": "Rien à déclarer pour lire",
+      "texte": "Aucun compte n’est demandé pour consulter les fiches ; l’inventaire et le journal restent sur l’appareil par défaut."
+    },
+    {
+      "titre": "Un herbier prudent",
+      "texte": "Cinquante plantes avec usages et risques, sans identification automatique : l’app rappelle de ne jamais consommer sans certitude."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "1 229",
+      "libelle": "fiches embarquées par langue"
+    },
+    {
+      "valeur": "5",
+      "libelle": "langues"
+    },
+    {
+      "valeur": "50",
+      "libelle": "plantes dans l’herbier"
+    },
+    {
+      "valeur": "8",
+      "libelle": "outils de terrain"
+    }
+  ],
+  "technique": [
+    "React 19",
+    "Vite",
+    "TypeScript",
+    "Capacitor 7",
+    "SQLite",
+    "Supabase",
+    "Bluetooth LE",
+    "Next.js"
+  ],
+  "etapes": [
+    {
+      "date": "2025-11",
+      "texte": "Première version du codex, puis du site."
+    },
+    {
+      "date": "2026-03",
+      "texte": "Premiers messages en Bluetooth et renforcement de la sécurité."
+    },
+    {
+      "date": "2026-05",
+      "texte": "IA locale, camp Wi-Fi chiffré et Super réseau ; préparation de la version iPhone."
+    },
+    {
+      "date": "2026-08",
+      "texte": "Mode agent : Charlie agit dans les outils, avec l’accord de l’utilisateur."
+    },
+    {
+      "date": "2026-10",
+      "texte": "Contrôles natifs sur iPhone, roulette d’outils et dictée vocale."
+    },
+    {
+      "date": "2026-11",
+      "texte": "Nouvelles images pour l’App Store en cinq langues."
+    }
+  ],
+  "annee": "2025",
+  "statut": "Sur Google Play",
+  "lien": "https://www.codexbycharlie.com",
+  "prive": false,
+  "couleurs": [
+    "#7B61FF",
+    "#1A1433"
+  ],
+  "captures": [
+    {
+      "src": "/images/charlie-codex/01-accueil.webp",
+      "petit": "/images/charlie-codex/01-accueil-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’accueil et ses catégories de fiches"
+    },
+    {
+      "src": "/images/charlie-codex/02-inventaire.webp",
+      "petit": "/images/charlie-codex/02-inventaire-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’inventaire. Données de démonstration"
+    },
+    {
+      "src": "/images/charlie-codex/04-roue-outils.webp",
+      "petit": "/images/charlie-codex/04-roue-outils-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La roulette d’outils"
+    },
+    {
+      "src": "/images/charlie-codex/05-plan-72h.webp",
+      "petit": "/images/charlie-codex/05-plan-72h-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le plan 72 heures adapté au foyer"
+    },
+    {
+      "src": "/images/charlie-codex/06-morse.webp",
+      "petit": "/images/charlie-codex/06-morse-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le morse, par le son et la lumière"
+    },
+    {
+      "src": "/images/charlie-codex/07-communication.webp",
+      "petit": "/images/charlie-codex/07-communication-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Quatre façons de communiquer sans réseau"
+    },
+    {
+      "src": "/images/charlie-codex/08-affiche-ia.webp",
+      "petit": "/images/charlie-codex/08-affiche-ia-p.webp",
+      "l": 1000,
+      "h": 2173,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Visuel officiel : l’IA, connectée ou hors ligne"
+    },
+    {
+      "src": "/images/charlie-codex/09-site.webp",
+      "petit": "/images/charlie-codex/09-site-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le site codexbycharlie.com"
+    },
+    {
+      "src": "/images/charlie-codex/10-super-reseau.webp",
+      "petit": "/images/charlie-codex/10-super-reseau-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le Super réseau expliqué sur le site"
+    }
+  ]
+}

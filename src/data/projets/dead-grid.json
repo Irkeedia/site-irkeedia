@@ -1,0 +1,132 @@
+{
+  "slug": "dead-grid",
+  "nom": "Dead Grid",
+  "categorie": "jeu",
+  "accroche": "Des vagues de morts-vivants, quatre terrains, peu de munitions.",
+  "resume": "Un jeu de survie horrifique vu de dessus, dans le navigateur. Il faut tenir manche après manche, choisir ses améliorations et, parfois, s’échapper.",
+  "concept": [
+    "Vu de dessus, dans la pénombre, on affronte des vagues de plus en plus denses. Les armes se trouvent au sol, les munitions se rechargent en restant immobile près d’une caisse : le moment le plus dangereux de la partie.",
+    "Quatre terrains changent la manière de jouer : le Manoir et ses angles, l’Entrepôt ouvert, la Cabane exiguë, et la Forêt où loups, ours et wendigo remplacent les zombies. Entre deux manches, on choisit une amélioration parmi trois.",
+    "Deux modes : Sans fin, pour le record, ou Extraction, où il faut atteindre la manche 12 puis rejoindre la sortie."
+  ],
+  "histoire": [
+    "Dead Grid est un jeu d’un seul élan, publié le 5 juin 2026, la même semaine que The Hunt. Il est écrit sans moteur : du JavaScript, un Canvas, et des sons fabriqués par le navigateur.",
+    "Le code a été rangé en fichiers séparés pour sa mise en ligne. Le jeu est resté volontairement léger : pas de compte, pas de téléchargement, des scores gardés dans le navigateur."
+  ],
+  "points": [
+    {
+      "titre": "Recharger, c’est s’exposer",
+      "texte": "Les munitions ne reviennent qu’en restant immobile sur la caisse AMMO."
+    },
+    {
+      "titre": "Un boss toutes les cinq manches",
+      "texte": "Titan dans les maisons, wendigo dans la forêt."
+    },
+    {
+      "titre": "Six armes",
+      "texte": "Laser de départ, mitraillette, sniper, lance-flammes, bombes et hache aux coups illimités."
+    },
+    {
+      "titre": "Neuf améliorations",
+      "texte": "Vie, vitesse, dégâts, esquive, vol de vie… trois sont proposées à chaque fin de manche."
+    },
+    {
+      "titre": "Une ambiance réglable",
+      "texte": "Grain de cinéma, sons fabriqués en direct et curseur de lumière."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "4",
+      "libelle": "terrains"
+    },
+    {
+      "valeur": "6",
+      "libelle": "armes"
+    },
+    {
+      "valeur": "9",
+      "libelle": "améliorations"
+    },
+    {
+      "valeur": "12",
+      "libelle": "manches avant l’extraction"
+    }
+  ],
+  "technique": [
+    "JavaScript",
+    "HTML5 Canvas",
+    "Web Audio",
+    "Vercel"
+  ],
+  "etapes": [
+    {
+      "date": "2026-06-05",
+      "texte": "Mise en ligne sur Vercel"
+    }
+  ],
+  "annee": "2026",
+  "statut": "En ligne",
+  "lien": "https://jeux-zombie.vercel.app",
+  "prive": false,
+  "couleurs": [
+    "#9fe3c0",
+    "#ffb43d"
+  ],
+  "captures": [
+    {
+      "src": "/images/dead-grid/01-menu.webp",
+      "petit": "/images/dead-grid/01-menu-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le choix du terrain"
+    },
+    {
+      "src": "/images/dead-grid/02-titan.webp",
+      "petit": "/images/dead-grid/02-titan-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le Titan, boss de la manche 5, dans la Cabane"
+    },
+    {
+      "src": "/images/dead-grid/03-wendigo.webp",
+      "petit": "/images/dead-grid/03-wendigo-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le wendigo sort de la forêt"
+    },
+    {
+      "src": "/images/dead-grid/04-entrepot.webp",
+      "petit": "/images/dead-grid/04-entrepot-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’Entrepôt, lance-flammes vide"
+    },
+    {
+      "src": "/images/dead-grid/05-manoir.webp",
+      "petit": "/images/dead-grid/05-manoir-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le Manoir, la caisse de munitions à deux pas"
+    },
+    {
+      "src": "/images/dead-grid/06-encercle.webp",
+      "petit": "/images/dead-grid/06-encercle-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Encerclé, manche 6"
+    }
+  ]
+}

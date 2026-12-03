@@ -1,0 +1,112 @@
+{
+  "slug": "messagerie-mcp",
+  "nom": "Messagerie et Photos",
+  "categorie": "ia",
+  "accroche": "Demander à Claude ce qui attend une réponse.",
+  "resume": "Deux connecteurs privés qui permettent à Claude de retrouver un message ou une photo, en lecture seule, même quand le Mac est éteint.",
+  "concept": [
+    "Les messages s’éparpillent entre SMS, iMessage et WhatsApp. Ce connecteur les réunit pour une seule chose : poser une question. Qui attend une réponse ? Qu’a-t-on décidé pour samedi ? Fais-moi le point de la matinée.",
+    "Le second connecteur fait de même avec la photothèque : on décrit une photo, un lieu, un texte aperçu sur une capture d’écran, et Claude la retrouve.",
+    "Il n’y a pas d’interface à apprendre. Claude est l’interface, et rien n’est jamais envoyé : aucun outil n’écrit."
+  ],
+  "histoire": [
+    "Le connecteur de messagerie est né le 11 novembre 2026. Le même jour s’ajoutent le point du jour, la liste des réponses en attente et une synchronisation à chaque nouveau message, puis le connecteur de photos.",
+    "Le plus délicat a été de lire les données sans les exposer. Elles sont mises en forme sur le Mac, chiffrées avant de partir, et déchiffrées seulement le temps de répondre.",
+    "Début décembre, l’index des photos a été stabilisé pour envoyer moins de données à chaque changement."
+  ],
+  "points": [
+    {
+      "titre": "Lecture seule",
+      "texte": "Aucun des outils ne sait envoyer, modifier ou supprimer un message ou une photo."
+    },
+    {
+      "titre": "Chiffré avant de partir",
+      "texte": "La copie quitte le Mac chiffrée en AES-256-GCM et reste chiffrée dans son espace de stockage."
+    },
+    {
+      "titre": "La recherche d’images du Mac",
+      "texte": "Étiquettes, lieux et texte déjà reconnus par macOS servent à retrouver une image. Les photos masquées sont exclues."
+    },
+    {
+      "titre": "Un journal sans contenu",
+      "texte": "Le suivi technique n’écrit que des chiffres, jamais le texte d’un message."
+    }
+  ],
+  "chiffres": [
+    {
+      "valeur": "11",
+      "libelle": "outils, tous en lecture"
+    },
+    {
+      "valeur": "3",
+      "libelle": "messageries réunies"
+    },
+    {
+      "valeur": "12",
+      "libelle": "mois de messages"
+    }
+  ],
+  "technique": [
+    "Node.js",
+    "MCP",
+    "OAuth 2.1",
+    "AES-256-GCM",
+    "SQLite",
+    "macOS"
+  ],
+  "etapes": [
+    {
+      "date": "2026-11-11",
+      "texte": "Connecteur de messagerie : SMS, iMessage et WhatsApp."
+    },
+    {
+      "date": "2026-11-11",
+      "texte": "Point du jour, réponses en attente et synchronisation continue."
+    },
+    {
+      "date": "2026-11-11",
+      "texte": "Connecteur de photos."
+    },
+    {
+      "date": "2026-12-03",
+      "texte": "Index des photos stabilisé, moins d’envois."
+    }
+  ],
+  "annee": "2026",
+  "statut": "Usage personnel",
+  "lien": null,
+  "prive": true,
+  "couleurs": [
+    "#2F7BFF",
+    "#19C37D"
+  ],
+  "captures": [
+    {
+      "src": "/images/messagerie-mcp/01-point-du-jour.webp",
+      "petit": "/images/messagerie-mcp/01-point-du-jour-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Le point du jour. Données de démonstration"
+    },
+    {
+      "src": "/images/messagerie-mcp/02-a-repondre.webp",
+      "petit": "/images/messagerie-mcp/02-a-repondre-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les réponses en attente. Données de démonstration"
+    },
+    {
+      "src": "/images/messagerie-mcp/03-photos.webp",
+      "petit": "/images/messagerie-mcp/03-photos-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "La recherche de photos. Données de démonstration"
+    }
+  ]
+}

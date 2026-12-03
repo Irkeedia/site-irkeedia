@@ -1,0 +1,61 @@
+---
+import Fleche from "./Fleche.astro";
+import Gemme from "./Gemme.astro";
+const mail = "irkeedia.com@gmail.com";
+---
+<footer class="contact" id="contact" data-nuit>
+  <div class="cadre">
+    <h2 class="vivant" data-vivant aria-label="On en parle ?">{[..."On en parle ?"].map((c) => <span aria-hidden="true">{c === " " ? " " : c}</span>)}</h2>
+    <p class="t-sous">Un site, une application, un jeu, une idée encore floue : écrivez, on regarde ça ensemble.</p>
+    <div class="actions">
+      <a class="bouton" href={`mailto:${mail}`}>Écrire un e-mail <Fleche sort /></a>
+      <button class="bouton clair" type="button" data-copier={mail}><span data-mot>{mail}</span></button>
+    </div>
+    <div class="pied">
+      <a class="signe" href="/" aria-label="Irkeedia Labs, accueil"><Gemme /><span>Irkeedia Labs</span></a>
+      <nav aria-label="Pied de page"><a href="/projets">Index des projets</a><a href="https://github.com/Irkeedia" rel="noopener">GitHub</a><a href="/mentions-legales">Mentions légales</a></nav>
+      <p>© {new Date().getFullYear()} Mathieu Toffolon</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .contact { position: relative; background: var(--nuit); color: #f2f6ff; --encre: #f2f6ff; --fond: var(--nuit); --doux: #b4c0de; padding-block: clamp(5rem, 15vh, 11rem) 1.6rem; overflow: clip; }
+  .contact::before { content: ""; position: absolute; left: 50%; bottom: -70vmax; width: 130vmax; aspect-ratio: 1; translate: -50% 0; border-radius: 50%; background: radial-gradient(closest-side, #2a62ff, #0e8f8a 45%, transparent 78%); opacity: 0.55; }
+  .cadre { position: relative; }
+  .vivant { display: flex; flex-wrap: wrap; font-family: var(--texte); font-size: clamp(3.4rem, 14.4vw, 15rem); line-height: 0.95; letter-spacing: -0.05em; margin-bottom: 0.35em; cursor: default; }
+  .vivant span { --k: 0; font-variation-settings: "ROND" 100, "wght" calc(380 + 420 * var(--k)), "wdth" calc(92 + 32 * var(--k)); translate: 0 calc(-0.06em * var(--k)); }
+  p { max-width: 34rem; color: var(--doux); }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 2.2rem; }
+  .pied { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2.4rem; margin-top: clamp(5rem, 16vh, 10rem); font-size: 0.9375rem; }
+  .pied nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.8rem; } .pied nav a { padding-block: 0.6rem; } .pied nav a:hover { color: var(--menthe); }
+  .signe { display: flex; align-items: center; gap: 0.7rem; font-weight: 600; } .signe :global(svg) { width: 1.5rem; }
+</style>
+
+<script>
+  import { boucle, reduit, tactile } from "@/lib/qualite";
+  const h = document.querySelector<HTMLElement>("[data-vivant]")!;
+  const ls = [...h.querySelectorAll<HTMLElement>("span")];
+  const b = document.querySelector<HTMLButtonElement>("[data-copier]")!;
+  b.addEventListener("click", async () => {
+    const m = b.querySelector("[data-mot]")!, avant = b.dataset.copier!;
+    try { await navigator.clipboard.writeText(avant); m.textContent = "Adresse copiée"; } catch { m.textContent = avant; }
+    setTimeout(() => (m.textContent = avant), 1800);
+  });
+  if (!reduit()) {
+    let x = -1e4, y = -1e4, dernier = 0;
+    addEventListener("pointermove", (e) => { x = e.clientX; y = e.clientY; dernier = performance.now(); }, { passive: true });
+    const k = ls.map(() => 0);
+    boucle(h, (t) => {
+      const auto = tactile() || performance.now() - dernier > 2500;
+      const rects = ls.map((l) => l.getBoundingClientRect());
+      const ray = rects[0].height * 1.5;
+      ls.forEach((l, i) => {
+        const r = rects[i];
+        const v = auto ? Math.pow(0.5 + 0.5 * Math.sin(t * 1.5 - i * 0.48), 3) : Math.max(0, 1 - Math.hypot(x - r.left - r.width / 2, y - r.top - r.height / 2) / ray);
+        k[i] += (v - k[i]) * 0.09;
+        l.style.setProperty("--k", k[i].toFixed(3));
+      });
+    });
+  }
+</script>

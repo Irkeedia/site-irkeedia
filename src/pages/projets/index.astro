@@ -1,0 +1,56 @@
+---
+import Page from "@/layouts/Page.astro";
+import Contact from "@/components/Contact.astro";
+import { projets, couverture, url, CATEGORIES, CATEGORIE, type Categorie } from "@/lib/projets";
+const cats = (Object.keys(CATEGORIES) as Categorie[]).filter((c) => projets.some((p) => p.categorie === c));
+---
+<Page titre="Tous les projets | Irkeedia Labs" description={`Les ${projets.length} projets d’Irkeedia Labs : applications, jeux, sites, IA, outils et robotique.`}>
+  <section class="index cadre">
+    <h1 class="t-geant" data-plis>Index</h1>
+    <div class="filtres" role="group" aria-label="Filtrer par type">
+      <button type="button" data-f="tout" aria-pressed="true">Tout <sup>{projets.length}</sup></button>
+      {cats.map((c) => <button type="button" data-f={c} aria-pressed="false">{CATEGORIES[c]} <sup>{projets.filter((p) => p.categorie === c).length}</sup></button>)}
+    </div>
+    <ul class="grille" data-grille>
+      {projets.map((p, i) => (
+        <li data-cat={p.categorie} style={`view-transition-name:c-${p.slug}`} class={i % 10 === 0 || i % 10 === 6 ? "grand" : ""}>
+          <a href={url(p)} data-vers data-carte>
+            <span class="im galbe"><img data-couv src={couverture(p, i % 10 !== 0 && i % 10 !== 6)} alt="" width="1600" height="1000" loading={i < 4 ? "eager" : "lazy"} decoding="async" /></span>
+            <span class="t"><b>{p.nom}</b><small>{CATEGORIE[p.categorie]}, {p.annee}</small></span>
+            <span class="a">{p.accroche}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+  <Contact />
+</Page>
+<style>
+  .index { padding-block: clamp(7rem, 18vh, 12rem) clamp(5rem, 12vh, 9rem); }
+  .filtres { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-block: clamp(1.5rem, 4vh, 3rem) clamp(2rem, 5vh, 3.5rem); }
+  .filtres button { min-height: 2.9rem; padding: 0 1.15rem; border-radius: 99rem; background: var(--voile); font-weight: 500; transition: background 0.4s, color 0.4s, transform 0.7s var(--ressort); }
+  .filtres button:hover { background: color-mix(in oklab, var(--encre) 11%, transparent); } .filtres button:active { transform: scale(0.94); }
+  .filtres button[aria-pressed="true"] { background: var(--encre); color: var(--fond); } sup { font-size: 0.7em; opacity: 0.6; margin-left: 0.15em; vertical-align: 0.35em; line-height: 0; }
+  .grille { display: grid; grid-auto-flow: dense; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 3.6rem) clamp(1rem, 2vw, 1.8rem); }
+  li { grid-column: span 6; } li[hidden] { display: none; }
+  @media (min-width: 900px) { li { grid-column: span 4; } li.grand { grid-column: span 8; } li.grand .im { aspect-ratio: auto; height: 100%; } li a { display: flex; flex-direction: column; height: 100%; } li.grand .im { flex: 1; } }
+  @media (max-width: 640px) { li { grid-column: span 12; } }
+  .im { display: block; aspect-ratio: 16/10; overflow: clip; background: var(--voile); transition: border-radius 0.8s var(--glisse); min-height: 0; }
+  .im img { width: 100%; height: 100%; object-fit: cover; transition: scale 1.1s var(--glisse); }
+  a:hover .im img { scale: 1.05; }
+  .t { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-top: 1rem; }
+  .t b { font-family: var(--display); font-weight: 590; font-size: 1.35rem; letter-spacing: -0.028em; } .t small { color: var(--doux); white-space: nowrap; font-size: 0.875rem; }
+  .a { display: block; color: var(--doux); margin-top: 0.25rem; }
+</style>
+<script>
+  import "@/lib/pages";
+  import { ScrollTrigger } from "@/lib/defilement";
+  const bs = [...document.querySelectorAll<HTMLElement>("[data-f]")], li = [...document.querySelectorAll<HTMLElement>("[data-grille] > li")];
+  const appliquer = (f: string) => { let k = 0; li.forEach((x) => { x.hidden = f !== "tout" && x.dataset.cat !== f; if (!x.hidden) { x.classList.toggle("grand", f === "tout" ? x.dataset.g === "1" : k % 10 === 0 || k % 10 === 6); k++; } }); ScrollTrigger.refresh(); };
+  li.forEach((x) => (x.dataset.g = x.classList.contains("grand") ? "1" : "0"));
+  bs.forEach((b) => b.addEventListener("click", () => {
+    bs.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const d = document as Document & { startViewTransition?: (f: () => void) => void };
+    d.startViewTransition ? d.startViewTransition(() => appliquer(b.dataset.f!)) : appliquer(b.dataset.f!);
+  }));
+</script>

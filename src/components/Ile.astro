@@ -1,0 +1,159 @@
+---
+import Gemme from "./Gemme.astro";
+import { projets, CATEGORIE, url, couverture } from "@/lib/projets";
+---
+{/* L'île : la navigation tient dans une pilule qui change de forme. */}
+<header class="ile" data-ile>
+  <a class="marque" href="/" aria-label="Irkeedia Labs, accueil"><Gemme /><span>Irkeedia</span></a>
+  <nav aria-label="Navigation principale">
+    <a href="/#projets">Projets</a>
+    <a href="/#atelier">Atelier</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+  <button class="cherche" type="button" data-ouvrir aria-haspopup="dialog" aria-label="Tous les projets">
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M3 6h14M3 10h9M3 14h14" /></svg>
+  </button>
+</header>
+
+<dialog class="palette" data-palette aria-label="Tous les projets">
+  <div class="dedans">
+    <div class="barre">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="5.5" /><path d="m13.2 13.2 3.8 3.8" /></svg>
+      <input type="search" placeholder="Chercher un projet" aria-label="Chercher un projet" autocomplete="off" spellcheck="false" data-saisie />
+      <button type="button" data-fermer aria-label="Fermer"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" /></svg></button>
+    </div>
+    <div class="liens" data-liens-principaux>
+      <a href="/">Accueil</a><a href="/projets">Index des projets</a><a href="/#atelier">Atelier</a><a href="/#contact">Contact</a>
+    </div>
+    <ul data-resultats data-libre>
+      {projets.map((p) => (
+        <li data-texte={`${p.nom} ${CATEGORIE[p.categorie]} ${p.accroche} ${p.technique.join(" ")}`.toLowerCase()}>
+          <a href={url(p)}>
+            <img src={couverture(p, true)} alt="" width="96" height="60" loading="lazy" decoding="async" />
+            <span><b>{p.nom}</b><small>{p.accroche}</small></span>
+            <i>{CATEGORIE[p.categorie]}</i>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="rien" data-rien hidden>Aucun projet ne correspond.</p>
+  </div>
+</dialog>
+
+<style>
+  .ile {
+    --h: 3.5rem;
+    position: fixed; z-index: 60; left: 50%; top: max(0.9rem, env(safe-area-inset-top)); translate: -50% 0;
+    display: flex; align-items: center; gap: 0.35rem; height: var(--h); padding: 0.4rem;
+    border-radius: 99rem; color: var(--encre);
+    background: color-mix(in oklab, var(--fond) 72%, transparent);
+    -webkit-backdrop-filter: blur(22px) saturate(1.7); backdrop-filter: blur(22px) saturate(1.7);
+    box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--encre) 8%, transparent), inset 0 1px 0 color-mix(in oklab, white 40%, transparent), 0 18px 50px -18px color-mix(in oklab, #020617 45%, transparent);
+    transition: translate 0.8s var(--glisse), --fond 0.5s, --encre 0.5s;
+    view-transition-name: ile;
+  }
+  .ile[data-sombre] { --fond: #0c1436; --encre: #f4f7ff; }
+  .ile[data-cachee] { translate: -50% calc(-100% - 2rem); }
+  .marque { display: flex; align-items: center; gap: 0.6rem; height: 100%; padding: 0 0.9rem 0 0.75rem; border-radius: 99rem; font-weight: 620; letter-spacing: -0.02em; }
+  .marque :global(svg) { width: 1.5rem; transition: rotate 1.1s var(--ressort); }
+  .marque:hover :global(svg) { rotate: 180deg; }
+  nav { display: grid; grid-template-columns: 1fr; transition: grid-template-columns 0.7s var(--glisse), opacity 0.4s; overflow: clip; }
+  nav { display: flex; }
+  nav a { display: grid; place-items: center; height: 2.7rem; padding: 0 1rem; border-radius: 99rem; font-size: 0.9688rem; font-weight: 480; transition: background 0.35s, font-variation-settings 0.5s var(--ressort); }
+  nav a:hover { background: color-mix(in oklab, var(--encre) 8%, transparent); }
+  .cherche { display: grid; place-items: center; width: 2.7rem; height: 2.7rem; border-radius: 50%; background: var(--encre); color: var(--fond); transition: transform 0.7s var(--ressort); }
+  .cherche:hover { transform: scale(1.08) rotate(-8deg); }
+  .cherche svg { width: 1.15rem; }
+  @media (max-width: 640px) { nav { display: none; } .ile { gap: 0.2rem; } }
+
+  .palette {
+    position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; padding: max(0.7rem, env(safe-area-inset-top)) 0.7rem 0.7rem; border: 0; background: none; color: var(--encre);
+  }
+  .palette::backdrop { background: color-mix(in oklab, #03061a 45%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); animation: voile 0.4s both; }
+  .dedans {
+    display: flex; flex-direction: column; width: min(46rem, 100%); max-height: 100%; margin-inline: auto; padding: 0.6rem; border-radius: 2rem; background: var(--fond);
+    box-shadow: 0 50px 120px -30px #03061a99; transform-origin: 50% 0; animation: eclot 0.75s var(--ressort) both; overflow: hidden;
+  }
+  @keyframes eclot { from { opacity: 0; transform: translateY(0.3rem) scale(0.42, 0.12); border-radius: 6rem; } 45% { opacity: 1; } }
+  @keyframes voile { from { opacity: 0; } }
+  .barre { display: flex; align-items: center; gap: 0.8rem; padding: 0.25rem 0.25rem 0.25rem 1rem; border-radius: 1.5rem; background: var(--voile); }
+  .barre > svg { width: 1.2rem; flex: none; opacity: 0.6; }
+  .barre input { flex: 1; min-width: 0; height: 3.1rem; border: 0; background: none; outline: 0; font-size: 1.125rem; }
+  .barre input::placeholder { color: var(--tenu); }
+  .barre input::-webkit-search-cancel-button { display: none; }
+  .barre button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; }
+  .barre button:hover { background: var(--voile); }
+  .barre button svg { width: 1.15rem; }
+  .liens { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0.7rem 0.3rem 0.5rem; }
+  .liens a { padding: 0.5rem 1rem; border-radius: 99rem; box-shadow: inset 0 0 0 1px var(--filet); font-size: 0.9375rem; }
+  .liens a:hover { background: var(--encre); color: var(--fond); }
+  ul { overflow-y: auto; overscroll-behavior: contain; padding-bottom: 0.3rem; }
+  li a { display: grid; grid-template-columns: 6rem minmax(0, 1fr) auto; align-items: center; gap: 1rem; padding: 0.45rem; border-radius: 1.4rem; transition: background 0.25s; }
+  li a:hover, li a:focus-visible { background: var(--voile); }
+  li img { width: 6rem; aspect-ratio: 8/5; object-fit: cover; border-radius: 0.95rem; background: var(--voile); transition: transform 0.7s var(--ressort); }
+  li a:hover img { transform: scale(1.06); }
+  li b { display: block; font-weight: 600; letter-spacing: -0.015em; line-height: 1.25; }
+  li small { display: block; color: var(--doux); font-size: 0.875rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  li i { font-style: normal; font-size: 0.8125rem; color: var(--doux); padding-right: 0.6rem; }
+  .rien { padding: 2rem; text-align: center; color: var(--doux); }
+  @media (max-width: 560px) { li a { grid-template-columns: 5rem minmax(0, 1fr); } li img { width: 5rem; } li i { display: none; } }
+</style>
+
+<script>
+  const ile = document.querySelector<HTMLElement>("[data-ile]")!;
+  const pal = document.querySelector<HTMLDialogElement>("[data-palette]")!;
+  const saisie = pal.querySelector<HTMLInputElement>("[data-saisie]")!;
+  const items = [...pal.querySelectorAll<HTMLElement>("[data-texte]")];
+  const rien = pal.querySelector<HTMLElement>("[data-rien]")!;
+  const plat = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+  const ouvrir = () => { if (pal.open) return; pal.showModal(); document.documentElement.style.overflow = "hidden"; if (matchMedia("(hover:hover)").matches) saisie.focus(); };
+  const fermer = () => pal.close();
+  pal.addEventListener("close", () => { document.documentElement.style.overflow = ""; saisie.value = ""; filtrer(); });
+  document.querySelectorAll("[data-ouvrir]").forEach((b) => b.addEventListener("click", ouvrir));
+  pal.querySelector("[data-fermer]")!.addEventListener("click", fermer);
+  pal.addEventListener("click", (e) => { if (e.target === pal || (e.target as HTMLElement).closest("a")) fermer(); });
+  document.addEventListener("keydown", (e) => { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") { e.preventDefault(); ouvrir(); } });
+  function filtrer() {
+    const m = plat(saisie.value).split(/\s+/).filter(Boolean);
+    let n = 0;
+    items.forEach((li) => { const ok = m.every((x) => plat(li.dataset.texte!).includes(x)); li.hidden = !ok; if (ok) n++; });
+    rien.hidden = n > 0;
+  }
+  saisie.addEventListener("input", filtrer);
+  saisie.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") items.find((li) => !li.hidden)?.querySelector("a")?.click();
+    if (e.key === "ArrowDown") { e.preventDefault(); items.find((li) => !li.hidden)?.querySelector("a")?.focus(); }
+  });
+  pal.querySelector("ul")!.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+    e.preventDefault();
+    const vis = items.filter((li) => !li.hidden).map((li) => li.querySelector("a")!);
+    const i = vis.indexOf(document.activeElement as HTMLAnchorElement) + (e.key === "ArrowDown" ? 1 : -1);
+    i < 0 ? saisie.focus() : vis[Math.min(i, vis.length - 1)]?.focus();
+  });
+
+  /* L'île s'efface quand on descend, revient dès qu'on remonte */
+  let y0 = scrollY;
+  addEventListener("scroll", () => {
+    const y = scrollY;
+    if (Math.abs(y - y0) < 6) return;
+    ile.toggleAttribute("data-cachee", y > y0 && y > 500);
+    y0 = y;
+  }, { passive: true });
+  ile.addEventListener("focusin", () => ile.removeAttribute("data-cachee"));
+
+  /* Elle prend la couleur de la section qu'elle survole */
+  const nuits = new Set<Element>();
+  const io = new IntersectionObserver((es) => { es.forEach((e) => (e.isIntersecting ? nuits.add(e.target) : nuits.delete(e.target))); ile.toggleAttribute("data-sombre", nuits.size > 0); }, { rootMargin: "-5% 0px -92% 0px" });
+  document.querySelectorAll("[data-nuit]").forEach((n) => io.observe(n));
+
+  /* Les boutons-gouttes : le remplissage part du pointeur */
+  document.addEventListener("pointerover", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>(".bouton");
+    if (!b) return;
+    const r = b.getBoundingClientRect();
+    b.style.setProperty("--bx", `${e.clientX - r.left}px`);
+    b.style.setProperty("--by", `${e.clientY - r.top}px`);
+  });
+</script>
