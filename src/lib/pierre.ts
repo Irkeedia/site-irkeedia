@@ -167,7 +167,7 @@ export function creerPierre(canvas: HTMLCanvasElement, zone: HTMLElement, titre:
   let L = 1, H = 1, monde = { l: 1, h: 1 };
   const taille = () => {
     L = zone.clientWidth; H = zone.clientHeight;
-    renderer.dpr = cadence.dpr;
+    renderer.dpr = cadence.borne(L * H);
     renderer.setSize(L, H);
     camera.perspective({ aspect: L / H });
     monde.h = 2 * Math.tan((camera.fov * Math.PI) / 360) * camera.position.z;
@@ -179,7 +179,7 @@ export function creerPierre(canvas: HTMLCanvasElement, zone: HTMLElement, titre:
     (fond.program.uniforms.uRes.value as number[]) = [L, H];
     ecrire();
   };
-  const cadence = new Cadence(() => taille(), 2);
+  const cadence = new Cadence(() => taille(), 2, 2.2e6);
 
   /* Le titre, redessiné au même endroit que le vrai texte HTML */
   const ecrire = () => {

@@ -1,5 +1,5 @@
 import { Renderer, Camera, Transform, Program, Mesh, Plane, Texture, Vec2 } from "ogl";
-import { boucle, Cadence, niveau } from "./qualite";
+import { boucle, Cadence, chargerImage, niveau } from "./qualite";
 import { Ressort, borne, lisse, mix } from "./ressort";
 
 /** La bobine : les écrans s'enroulent sur un tambour vertical qui tourne avec le défilement. */
@@ -69,17 +69,14 @@ export function creerBobine(canvas: HTMLCanvasElement, zone: HTMLElement, images
     const p = plans[i];
     if (!p || p.charge) return;
     p.charge = true;
-    const img = new Image();
-    img.decoding = "async";
-    img.onload = () => { p.tex.image = img; let t0 = performance.now(); const f = () => { p.pret.value = borne((performance.now() - t0) / 500); if (p.pret.value < 1) requestAnimationFrame(f); }; f(); };
-    img.src = p.src;
+    chargerImage(p.src, (img) => { p.tex.image = img; const t0 = performance.now(); const f = () => { p.pret.value = borne((performance.now() - t0) / 500); if (p.pret.value < 1) requestAnimationFrame(f); }; f(); });
   };
 
   let L = 1, H = 1, l = 1, h = 1, cx = 0, cy = 0, ml = 1, mh = 1;
   const cadence = new Cadence(() => taille());
   const taille = () => {
     L = canvas.clientWidth; H = canvas.clientHeight;
-    renderer.dpr = cadence.dpr; renderer.setSize(L, H);
+    renderer.dpr = cadence.borne(L * H); renderer.setSize(L, H);
     canvas.style.width = canvas.style.height = "";
     camera.perspective({ aspect: L / H });
     mh = 2 * Math.tan((camera.fov * Math.PI) / 360) * camera.position.z; ml = mh * (L / H);

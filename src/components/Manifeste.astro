@@ -20,8 +20,9 @@ const fragments: (string | { slug: string })[] = [
   .manifeste { position: relative; background: var(--nuit); color: #f2f6ff; padding-block: clamp(1rem, 4vh, 3rem) clamp(7rem, 22vh, 15rem); }
   .manifeste::before { content: ""; position: absolute; inset: 0; background: radial-gradient(60% 45% at 18% 25%, #1f4fd855, transparent 70%), radial-gradient(55% 45% at 88% 80%, #0c9b7f4d, transparent 70%); }
   p { position: relative; font-family: var(--texte); font-size: clamp(2rem, 5.4vw, 5.6rem); line-height: 1.12; letter-spacing: -0.035em; text-wrap: initial; }
-  .mot { display: inline-block; --r: 1; opacity: calc(0.16 + 0.84 * var(--r)); font-variation-settings: "ROND" calc(100 * var(--r)), "wght" calc(300 + 270 * var(--r)), "wdth" calc(88 + 14 * var(--r)); }
-  .pastille { --r: 1; display: inline-block; vertical-align: -0.13em; height: 0.86em; width: calc(0.86em + 0.95em * var(--r)); border-radius: 99rem; overflow: clip; margin-inline: 0.06em; transition: width 0.7s var(--ressort), scale 0.7s var(--ressort); }
+  .mot { display: inline-block; --r: 1; text-align: center; white-space: nowrap; opacity: calc(0.16 + 0.84 * var(--r)); font-variation-settings: "ROND" calc(100 * var(--r)), "wght" calc(300 + 270 * var(--r)), "wdth" calc(88 + 14 * var(--r)); }
+  /* La pastille garde sa largeur finale : elle s'ouvre par découpe, sans rien décaler autour */
+  .pastille { --r: 1; display: inline-block; vertical-align: -0.13em; height: 0.86em; width: 1.81em; overflow: clip; margin-inline: 0.06em; clip-path: inset(0 calc(0.475em * (1 - var(--r))) round 99rem); transition: scale 0.7s var(--ressort); }
   .pastille:hover { scale: 1.12; }
   .pastille img { width: 100%; height: 100%; object-fit: cover; scale: calc(1.5 - 0.35 * var(--r)); }
 </style>
@@ -32,8 +33,21 @@ const fragments: (string | { slug: string })[] = [
   const s = document.querySelector<HTMLElement>("[data-manifeste]")!;
   const els = [...s.querySelectorAll<HTMLElement>(".mot, .pastille")];
   if (!reduit()) {
-    els.forEach((e) => e.style.setProperty("--r", "0"));
     const vals = new Array(els.length).fill(0);
+    /* Chaque mot reçoit sa largeur finale (graisse et chasse pleines) : quand la graisse varie au
+       défilement, le mot change dans sa boîte, mais les lignes ne bougent plus. Avant, le paragraphe
+       gagnait ou perdait une ligne en cours de route et toute la page se décalait sous le doigt. */
+    const mots = els.filter((e) => e.classList.contains("mot"));
+    const mesurer = () => {
+      mots.forEach((m) => { m.style.width = ""; m.style.setProperty("--r", "1"); });
+      const l = mots.map((m) => m.getBoundingClientRect().width);
+      mots.forEach((m, i) => (m.style.width = `${l[i]}px`));
+      els.forEach((e, i) => e.style.setProperty("--r", String(vals[i])));
+    };
+    mesurer();
+    let largeur = innerWidth;
+    document.fonts.ready.then(() => { mesurer(); ScrollTrigger.refresh(); });
+    addEventListener("resize", () => { if (innerWidth !== largeur) { largeur = innerWidth; mesurer(); } });
     ScrollTrigger.create({
       trigger: s.querySelector("p")!, start: "top 82%", end: "bottom 55%", scrub: true,
       onUpdate: (st) => {

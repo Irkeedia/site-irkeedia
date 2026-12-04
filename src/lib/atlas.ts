@@ -1,5 +1,5 @@
 import { Renderer, Camera, Transform, Program, Mesh, Plane, Texture, Vec2, Vec3, Quat } from "ogl";
-import { boucle, Cadence, niveau } from "./qualite";
+import { boucle, Cadence, chargerImage, niveau } from "./qualite";
 import { Ressort, borne, mix } from "./ressort";
 
 /** L'atlas : tous les projets en suspension. Trois figures (sphère, vague, spirale), un seul vol de ressorts. */
@@ -114,16 +114,14 @@ export function creerAtlas(canvas: HTMLCanvasElement, zone: HTMLElement, fiches:
   const charger = () => cartes.forEach((c, k) => {
     if (c.charge) return; c.charge = true;
     setTimeout(() => {
-      const img = new Image(); img.decoding = "async";
-      img.onload = () => { c.tex.image = img; const d = performance.now(); const f = () => { c.u.uPret.value = borne((performance.now() - d) / 450); if (c.u.uPret.value < 1) requestAnimationFrame(f); }; f(); };
-      img.src = c.f.image;
+      chargerImage(c.f.image, (img) => { c.tex.image = img; const d = performance.now(); const f = () => { c.u.uPret.value = borne((performance.now() - d) / 450); if (c.u.uPret.value < 1) requestAnimationFrame(f); }; f(); });
     }, k * 45);
   });
 
   const cadence = new Cadence(() => taille(), 1.75);
   const taille = () => {
     L = canvas.clientWidth; H = canvas.clientHeight; const m = L < 760;
-    renderer.dpr = cadence.dpr; renderer.setSize(L, H); canvas.style.width = canvas.style.height = "";
+    renderer.dpr = cadence.borne(L * H); renderer.setSize(L, H); canvas.style.width = canvas.style.height = "";
     camera.perspective({ aspect: L / H });
     const chg = m !== mobile; mobile = m;
     dist = mobile ? 11.5 : Math.max(12.4, 9.6 / (L / H) * 1.75);
