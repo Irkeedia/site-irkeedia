@@ -44,9 +44,9 @@ const cats = (Object.keys(CATEGORIES) as Categorie[]).filter((c) => projets.some
 </style>
 <script>
   import "@/lib/pages";
-  import { ScrollTrigger } from "@/lib/defilement";
+  import { rafraichir } from "@/lib/defilement";
   const bs = [...document.querySelectorAll<HTMLElement>("[data-f]")], li = [...document.querySelectorAll<HTMLElement>("[data-grille] > li")];
-  const appliquer = (f: string) => { let k = 0; li.forEach((x) => { x.hidden = f !== "tout" && x.dataset.cat !== f; if (!x.hidden) { x.classList.toggle("grand", f === "tout" ? x.dataset.g === "1" : k % 10 === 0 || k % 10 === 6); k++; } }); ScrollTrigger.refresh(); };
+  const appliquer = (f: string) => { let k = 0; li.forEach((x) => { x.hidden = f !== "tout" && x.dataset.cat !== f; if (!x.hidden) { x.classList.toggle("grand", f === "tout" ? x.dataset.g === "1" : k % 10 === 0 || k % 10 === 6); k++; } }); rafraichir(); };
   li.forEach((x) => (x.dataset.g = x.classList.contains("grand") ? "1" : "0"));
   bs.forEach((b) => b.addEventListener("click", () => {
     bs.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));

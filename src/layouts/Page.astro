@@ -35,6 +35,8 @@ const style = [fond && `--fond:${fond}`, encre && `--encre:${encre}`, teinte && 
       (function () {
         var h = document.documentElement, n = 0;
         h.classList.add("js");
+        /* Masque les blocs à révéler jusqu'à ce que leur animation soit prête (filet : 4 s) */
+        if (!matchMedia("(prefers-reduced-motion: reduce)").matches) { h.classList.add("attente"); setTimeout(function () { h.classList.remove("attente"); }, 4000); }
         try {
           var nav = navigator, c = nav.connection;
           if (!matchMedia("(prefers-reduced-motion: reduce)").matches && location.search.indexOf("sobre") < 0 && !(c && c.saveData)) {

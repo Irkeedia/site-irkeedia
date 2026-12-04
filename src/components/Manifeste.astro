@@ -28,7 +28,7 @@ const fragments: (string | { slug: string })[] = [
 </style>
 
 <script>
-  import { ScrollTrigger } from "@/lib/defilement";
+  import { ScrollTrigger, rafraichir } from "@/lib/defilement";
   import { reduit } from "@/lib/qualite";
   const s = document.querySelector<HTMLElement>("[data-manifeste]")!;
   const els = [...s.querySelectorAll<HTMLElement>(".mot, .pastille")];
@@ -46,7 +46,7 @@ const fragments: (string | { slug: string })[] = [
     };
     mesurer();
     let largeur = innerWidth;
-    document.fonts.ready.then(() => { mesurer(); ScrollTrigger.refresh(); });
+    document.fonts.ready.then(() => { mesurer(); rafraichir(); });
     addEventListener("resize", () => { if (innerWidth !== largeur) { largeur = innerWidth; mesurer(); } });
     ScrollTrigger.create({
       trigger: s.querySelector("p")!, start: "top 82%", end: "bottom 55%", scrub: true,
