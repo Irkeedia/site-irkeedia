@@ -2,17 +2,19 @@
   "slug": "irkeedia-social",
   "nom": "Irkeedia Social",
   "categorie": "ia",
-  "accroche": "Préparer et publier ses posts en parlant à Claude.",
-  "resume": "Un serveur privé qui relie Claude aux réseaux sociaux d’Irkeedia Labs, avec aperçu obligatoire, calendrier, journal complet et arrêt d’urgence.",
+  "accroche": "Une influenceuse IA qui publie trois Reels par jour, préparés par Claude, validés d’un geste.",
+  "resume": "Un serveur privé qui relie Claude aux réseaux sociaux d’Irkeedia Labs : Claude fabrique les vidéos de Céleste Fard, les dépose à valider, et le serveur les publie sur Instagram au bon moment, avec aperçu obligatoire, file d’attente, journal complet et arrêt d’urgence.",
   "concept": [
-    "Irkeedia Social donne à Claude les outils d’un responsable de publication : importer un média, rédiger, adapter le texte à chaque réseau, prévisualiser, programmer, lire les statistiques et répondre aux commentaires.",
-    "Rien ne part à l’aveugle. Avant chaque publication, un aperçu montre le post tel qu’il apparaîtra, et le serveur refuse d’envoyer un contenu qui aurait changé depuis. Un compte peut aussi passer en mode brouillon : on valide alors d’un geste, en faisant glisser la carte.",
-    "Le tableau de bord réunit la journée, le calendrier, les posts à valider et le journal de tout ce qui a été fait, par qui et quand."
+    "Irkeedia Social donne à Claude les outils d’un responsable de publication : importer une vidéo, rédiger la légende, l’adapter à chaque réseau, prévisualiser, publier ou programmer, lire les statistiques et répondre aux commentaires.",
+    "Au-dessus, une machine à Reels tourne seule trois fois par jour pour Céleste Fard, l’influenceuse IA d’Irkeedia Labs. Claude crée les photos et les vidéos avec Gemini, garde son visage identique d’un jour à l’autre grâce à un contrôle à l’aveugle, monte le motion design avec HyperFrames, puis dépose le Reel « à valider ».",
+    "Rien ne part à l’aveugle. Le post publié est exactement celui de l’aperçu, et un compte en mode brouillon attend une validation d’un geste sur le téléphone. Une fois validés, les posts entrent dans une file qui les espace de trois heures, entre 8 h et 22 h.",
+    "Le matin, Céleste défend des théories absurdes face caméra (« Copper Logic »). À midi, elle danse. Le soir, la machine choisit. Les styles de motion design restent les mêmes ; seul le contenu change."
   ],
   "histoire": [
-    "Le projet est construit le 20 novembre 2026 pour remplacer un service tiers par un outil maison. Première étape choisie : Instagram et Facebook, de bout en bout, avant d’ouvrir d’autres réseaux.",
-    "Le serveur est mis en ligne le jour même. La connexion se fait avec le visage ou l’empreinte, et aucune IA payante ne tourne côté serveur : Claude écrit, le serveur vérifie.",
-    "La suite est tracée : YouTube, TikTok, Threads, LinkedIn et X, chacun avec ses règles et ses quotas."
+    "Le projet est construit le 20 novembre 2026 pour remplacer un service tiers par un outil maison. Première étape : Instagram et Facebook, de bout en bout, avant d’ouvrir d’autres réseaux.",
+    "Le 5 décembre, Instagram est branché par la connexion unifiée de Meta et le premier Reel de Céleste part en direct. La même soirée arrivent la validation pour Claude, l’aperçu vidéo lisible et la file d’attente.",
+    "Le 6 décembre, la machine à Reels devient autonome : trois séances par jour, un programme de contenu de trois mois, un mail à chaque fin de séance. Le soir même, « Copper Logic · ep. 01 », une vidéo où Céleste explique que les calories d’un croissant mangé debout tombent par terre, est publiée.",
+    "Aucune IA payante ne tourne côté serveur : Claude écrit et fabrique, le serveur vérifie et publie. La suite : TikTok, YouTube, Threads, LinkedIn et X."
   ],
   "points": [
     {
@@ -20,34 +22,38 @@
       "texte": "La publication exige l’identifiant de l’aperçu et une empreinte du contenu. Un post modifié entre-temps est refusé."
     },
     {
+      "titre": "Une machine à Reels autonome",
+      "texte": "Trois séances par jour : photos et vidéos Gemini, contrôle du visage, montage HyperFrames, légende, dépôt à valider, puis un mail de compte rendu."
+    },
+    {
+      "titre": "Le même visage, chaque jour",
+      "texte": "Chaque photo de Céleste passe un contrôle à l’aveugle face à ses vrais portraits avant d’être animée."
+    },
+    {
+      "titre": "Une file d’attente",
+      "texte": "Les posts validés partent espacés d’au moins trois heures, en journée. Un bouton les publie tout de suite."
+    },
+    {
       "titre": "Un arrêt d’urgence",
       "texte": "Un bouton à maintenir, ou une phrase à Claude, et plus rien ne part, ni direct ni programmé."
     },
     {
-      "titre": "Une vraie lecture seule",
-      "texte": "Sans autorisation d’écriture, les outils de publication ne sont même pas proposés à l’IA."
-    },
-    {
       "titre": "Tout est consigné",
       "texte": "Le journal garde qui a agi, le résultat, le coût et l’aperçu exact de chaque publication."
-    },
-    {
-      "titre": "Un design de poche",
-      "texte": "Cartes en relief, gros dégradés, pile à faire glisser : le tableau de bord est dessiné d’abord pour le téléphone."
     }
   ],
   "chiffres": [
     {
-      "valeur": "24",
+      "valeur": "26",
       "libelle": "outils pour Claude"
     },
     {
-      "valeur": "30",
-      "libelle": "tests automatiques"
+      "valeur": "3",
+      "libelle": "Reels préparés par jour"
     },
     {
-      "valeur": "2",
-      "libelle": "réseaux pris en charge"
+      "valeur": "47",
+      "libelle": "tests automatiques"
     }
   ],
   "technique": [
@@ -57,25 +63,31 @@
     "Drizzle",
     "MCP",
     "OAuth 2.1",
-    "Passkeys",
+    "API Meta",
+    "Gemini",
+    "HyperFrames",
     "ffmpeg"
   ],
   "etapes": [
     {
       "date": "2026-11-20",
-      "texte": "Socle du serveur, Instagram et Facebook."
+      "texte": "Socle du serveur, Instagram et Facebook, premier déploiement."
     },
     {
-      "date": "2026-11-20",
-      "texte": "Documentation de reprise et nom de domaine."
+      "date": "2026-12-05",
+      "texte": "Instagram branché, premier Reel publié, validation et file d’attente."
     },
     {
-      "date": "2026-11-20",
-      "texte": "Base de données créée et premier déploiement en ligne."
+      "date": "2026-12-06",
+      "texte": "Machine à Reels autonome, trois séances par jour."
+    },
+    {
+      "date": "2026-12-06",
+      "texte": "« Copper Logic · ep. 01 » publié."
     }
   ],
   "annee": "2026",
-  "statut": "En développement",
+  "statut": "En ligne",
   "lien": null,
   "prive": true,
   "couleurs": [
@@ -83,6 +95,33 @@
     "#FF6B5B"
   ],
   "captures": [
+    {
+      "src": "/images/irkeedia-social/07-copper-logic.webp",
+      "petit": "/images/irkeedia-social/07-copper-logic-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "« Copper Logic · ep. 01 » : Céleste prouve qu’un croissant mangé debout ne fait pas grossir. Fabriqué et publié par la machine"
+    },
+    {
+      "src": "/images/irkeedia-social/08-copper-logic-pause.webp",
+      "petit": "/images/irkeedia-social/08-copper-logic-pause-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La « dramatic pause » de l’épisode 1"
+    },
+    {
+      "src": "/images/irkeedia-social/09-dance-with-me.webp",
+      "petit": "/images/irkeedia-social/09-dance-with-me-p.webp",
+      "l": 1000,
+      "h": 1778,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "« Dance with me » : décompte, égaliseur calé sur la musique et ondes de basse"
+    },
     {
       "src": "/images/irkeedia-social/01-aujourdhui.webp",
       "petit": "/images/irkeedia-social/01-aujourdhui-p.webp",
