@@ -1,0 +1,27 @@
+---
+import Page from "@/layouts/Page.astro";
+import Contact from "@/components/Contact.astro";
+const mail = "irkeedia.com@gmail.com";
+---
+<Page titre="Politique de confidentialité | Irkeedia Labs" description="Données personnelles traitées sur irkeedia.com : aucun traceur, aucun formulaire, contact par e-mail.">
+  <section class="cadre legal">
+    <h1 class="t-grand">Confidentialité</h1>
+    <p class="t-sous">Politique de confidentialité du site irkeedia.com.</p>
+    <h2>Responsable du traitement</h2>
+    <p>Mathieu Hugo TOFFOLON, entrepreneur individuel (nom commercial IRKEEDIA), 13 impasse des Aires, 11200 Montséret. Contact : <a href={`mailto:${mail}`}>{mail}</a>.</p>
+    <h2>Ce que le site collecte</h2>
+    <p>Aucun cookie, aucun traceur, aucun outil de mesure d’audience, aucun formulaire, aucun contenu tiers intégré. Les polices sont hébergées sur le site lui-même : votre navigateur ne contacte aucun autre serveur que celui du site.</p>
+    <p>Comme tout hébergeur, Vercel enregistre des journaux techniques lors de la consultation (adresse IP, date, page demandée, navigateur) pour assurer la sécurité et le fonctionnement du service. Base légale : intérêt légitime (sécurité). Vercel Inc. est établi aux États-Unis : un transfert hors Union européenne est donc possible, encadré par les clauses contractuelles types ou le cadre de protection des données UE-États-Unis selon les cas.</p>
+    <h2>Si vous m’écrivez</h2>
+    <p>Le contact se fait par e-mail (lien « mailto »). Votre adresse et votre message sont traités pour vous répondre (mesures précontractuelles ou intérêt légitime). Ils transitent par la messagerie Gmail de Google, qui agit comme prestataire et peut traiter les données aux États-Unis. Ils sont conservés le temps de l’échange puis, sans suite, supprimés au plus tard 3 ans après le dernier contact ; en cas de relation commerciale, les pièces comptables sont conservées 10 ans. Aucune cession à des tiers.</p>
+    <h2>Vos droits</h2>
+    <p>Accès, rectification, effacement, limitation, portabilité et opposition : écrivez à <a href={`mailto:${mail}`}>{mail}</a>. Vous pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr" rel="noopener">cnil.fr</a>, 3 place de Fontenoy, 75007 Paris).</p>
+    <p class="maj">Dernière mise à jour : 18 décembre 2026.</p>
+  </section>
+  <Contact />
+</Page>
+<style>
+  .legal { padding-block: clamp(7rem, 18vh, 12rem) clamp(5rem, 12vh, 9rem); } .legal > * { max-width: 48rem; } h1 { margin-bottom: 0.4em; } .t-sous { color: var(--doux); }
+  h2 { font-family: var(--display); font-size: 1.7rem; margin: 3rem 0 0.9rem; } p + p { margin-top: 1rem; } a { text-decoration: underline; text-underline-offset: 0.2em; } .maj { color: var(--doux); margin-top: 3rem; }
+</style>
+<script>import "@/lib/pages";</script>
