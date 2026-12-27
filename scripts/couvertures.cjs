@@ -15,7 +15,7 @@ const tel = (src, css) => `<div style="position:absolute;aspect-ratio:402/874;bo
 const fen = (src, css, pos) => `<div style="position:absolute;border-radius:30px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.22),${ombre};${css}"><img src="${src}" style="width:100%;height:100%;object-fit:cover;object-position:${pos}"></div>`;
 
 (async () => {
-  const b = await chromium.launch();
+  const b = await chromium.launch().catch(() => chromium.launch({ channel: "chrome" }));
   const p = await b.newPage({ viewport: { width: 1600, height: 1000 }, deviceScaleFactor: 1 });
   for (const f of fs.readdirSync("src/data/projets")) {
     const d = JSON.parse(fs.readFileSync(`src/data/projets/${f}`, "utf8"));

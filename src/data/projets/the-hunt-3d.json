@@ -2,38 +2,42 @@
   "slug": "the-hunt-3d",
   "nom": "The Hunt 3D",
   "categorie": "jeu",
-  "accroche": "Une proie, un traqueur plus rapide qu’elle, un monde sans fin.",
-  "resume": "Un jeu de poursuite en 3D pour téléphone. Le traqueur est 25 % plus rapide que la proie : il faut feinter, utiliser le décor et tenir le plus longtemps possible.",
+  "accroche": "Un pouce, un vaisseau, et quelque chose qui ne lâche jamais.",
+  "resume": "Un jeu de poursuite en 3D pour iPhone et Android. On pilote un petit vaisseau d’un seul pouce, un traqueur aux trousses, à travers sept mondes sans fin.",
   "concept": [
-    "On incarne une petite fusée poursuivie par un traqueur qui ne renonce jamais. Le monde se construit au fur et à mesure, à l’infini, et traverse trois univers très différents : rose, bleu et vert.",
-    "Un seul pouce suffit : un joystick, une caméra fixe, et le décor pour s’en sortir. Trous noirs, téléporteurs et boîtes mystère (bouclier, super-vitesse, leurre) peuvent sauver une partie ou la terminer. Rester sur place déclenche une onde destructrice.",
-    "Trois modes : Classique pour survivre, Compétition dans une arène noire où seule compte la distance, et Exploration pour se promener sans traqueur, avec les autres dangers toujours présents."
+    "On pilote un petit vaisseau, un traqueur arrive, il faut tenir. Un seul pouce suffit, une partie se comprend en trente secondes, et le jeu marche sans réseau ni compte.",
+    "Le mode Classique se joue de deux façons. En Survie, le temps compte : le traqueur part à peine moins vite que le vaisseau, puis accélère toutes les trente secondes. En Compétition, c’est la distance : plus on s’éloigne, plus chaque mètre rapporte, et plus les ennemis sont nombreux.",
+    "Deux autres modes changent les règles. Dans Le Casse, il faut voler des cristaux sans se faire voir ni entendre. Dans L’Arène, impossible de tirer : on attire les ennemis jusqu’à ce qu’ils s’écrasent sur les monuments, ou les uns sur les autres."
   ],
   "histoire": [
-    "The Hunt 3D est la réécriture en trois dimensions du jeu The Hunt, né un mois plus tôt dans le navigateur. Le premier commit date du 5 juillet 2026.",
-    "En deux jours, le jeu gagne ses hitboxes précises, ses skins, ses versions iPhone et Android, puis les mondes bleu et vert. Des ralentissements obligent à alléger fortement les modèles 3D, et l’invisibilité, jugée moins intéressante, devient une super-vitesse.",
-    "Le 7 juillet arrivent le classement mondial, la boutique de vaisseaux, l’Arène noire et l’Exploration. En novembre, la connexion passe à Google et la sauvegarde à Firebase."
+    "The Hunt 3D est la réécriture en trois dimensions de The Hunt, un jeu né un mois plus tôt dans le navigateur. En trois jours de juillet 2026, il gagne ses premiers mondes, ses versions iPhone et Android, son classement et sa boutique de vaisseaux.",
+    "En décembre, le jeu change d’ampleur : musique et vibrations, Le Casse, L’Arène, puis des mondes redessinés avec de vraies matières, du quartz au jade. Une idée de course tout droit est essayée, puis jetée le jour même.",
+    "Les réglages se décident en jouant, sur un vrai téléphone. C’est ainsi que le traqueur, d’abord un quart plus rapide que le vaisseau, a été ralenti au départ : on fuyait si bien qu’on ne regardait plus rien. Le jeu est aujourd’hui en test privé, avant sa sortie."
   ],
   "points": [
     {
-      "titre": "Le traqueur va plus vite",
-      "texte": "C’est le cœur du jeu : sa vitesse de pointe dépasse de 25 % celle de la proie, mais ses virages se trompent."
+      "titre": "Sept mondes, sans fin",
+      "texte": "Quartz rose, fonds marins, jade, casino, tombeau d’or, glace et espace : le décor se construit devant le vaisseau, à l’infini, et reste le même quand on revient sur ses pas."
     },
     {
-      "titre": "Un monde jamais enregistré",
-      "texte": "Chaque zone est recalculée à l’identique à partir de ses coordonnées : on peut y revenir sans rien stocker."
+      "titre": "Un traqueur qui monte en puissance",
+      "texte": "Il anticipe les virages, puis charge, puis accélère. L’attirer dans un décor au bon moment le sonne ; le frôler sans être touché rapporte des lumières."
     },
     {
-      "titre": "La distance vaut des points",
-      "texte": "Dans l’Arène noire, chaque anneau de 90 unités augmente le multiplicateur, et le nombre d’ennemis."
+      "titre": "Une arène où l’on ne tire pas",
+      "texte": "Un filament d’or annonce chaque charge. À chacun de s’écarter au dernier instant pour que le marbre fasse le reste. Un boss attend toutes les cinq manches."
     },
     {
-      "titre": "Jouable sans réseau",
-      "texte": "Record, lumières et boutique fonctionnent hors ligne, puis se synchronisent."
+      "titre": "Voler en silence",
+      "texte": "Dans Le Casse, le chasseur voit dans son faisceau et entend les moteurs poussés à fond. Un pouce léger et un décor bien choisi valent mieux que la vitesse."
     },
     {
-      "titre": "Une physique régulière",
-      "texte": "La simulation tourne à 60 pas par seconde, quel que soit l’écran."
+      "titre": "L’orbe",
+      "texte": "Rare et indestructible, elle descend du ciel et tord l’image autour d’elle. Elle va moins vite que le vaisseau, mais son contact ne pardonne pas."
+    },
+    {
+      "titre": "Du style, jamais d’avantage",
+      "texte": "Les vaisseaux se gagnent en jouant ou s’échangent contre des lumières ramassées. Quelques duos seront vendus à part. Tous changent l’allure, jamais les chances de survivre. Et il n’y a pas de publicité."
     }
   ],
   "chiffres": [
@@ -42,23 +46,25 @@
       "libelle": "modes de jeu"
     },
     {
-      "valeur": "3",
-      "libelle": "mondes, plus l’arène noire"
+      "valeur": "7",
+      "libelle": "mondes à traverser"
     },
     {
-      "valeur": "16",
-      "libelle": "vaisseaux à débloquer ou acheter"
+      "valeur": "31",
+      "libelle": "vaisseaux à gagner en jouant"
     },
     {
-      "valeur": "25 %",
-      "libelle": "de vitesse en plus pour le traqueur"
+      "valeur": "9",
+      "libelle": "ennemis et boss dans L’Arène"
     }
   ],
   "technique": [
     "Three.js",
+    "WebGL",
     "Vite",
     "Capacitor",
-    "Firebase"
+    "Firebase",
+    "Meshy"
   ],
   "etapes": [
     {
@@ -66,29 +72,33 @@
       "texte": "Réécriture en 3D de The Hunt"
     },
     {
-      "date": "2026-07-06",
-      "texte": "Support Android, mondes bleu et vert, lumières à ramasser"
-    },
-    {
       "date": "2026-07-07",
-      "texte": "Classement mondial, boutique, Arène noire, mode Exploration"
+      "texte": "Classement mondial, boutique de vaisseaux, Compétition"
     },
     {
-      "date": "2026-07-22",
-      "texte": "Correction du blocage hors ligne à la connexion"
+      "date": "2026-12-24",
+      "texte": "Le Casse, L’Arène et trois nouveaux mondes"
     },
     {
-      "date": "2026-11-16",
-      "texte": "Connexion Google et sauvegarde Firebase"
+      "date": "2026-12-25",
+      "texte": "L’orbe, et de vrais sols dans chaque monde"
+    },
+    {
+      "date": "2026-12-26",
+      "texte": "Une collection de vaisseaux et de traqueurs redessinée"
+    },
+    {
+      "date": "2026-12-27",
+      "texte": "L’Espace profond, les atouts et un traqueur mieux dosé"
     }
   ],
   "annee": "2026",
-  "statut": "En développement",
+  "statut": "En test privé",
   "lien": null,
   "prive": true,
   "couleurs": [
-    "#ff6fb8",
-    "#4dbeff"
+    "#a45cff",
+    "#ff3d63"
   ],
   "captures": [
     {
@@ -98,16 +108,16 @@
       "h": 2174,
       "lp": 480,
       "format": "telephone",
-      "legende": "Le menu et ses trois modes"
+      "legende": "L’accueil : trois modes, sept mondes au choix"
     },
     {
-      "src": "/images/the-hunt-3d/02-abysse-azur.webp",
-      "petit": "/images/the-hunt-3d/02-abysse-azur-p.webp",
+      "src": "/images/the-hunt-3d/02-tombeau-dor.webp",
+      "petit": "/images/the-hunt-3d/02-tombeau-dor-p.webp",
       "l": 2000,
       "h": 1250,
       "lp": 900,
       "format": "ordinateur",
-      "legende": "Abysse Azur : fleurs géantes, portails et trous noirs"
+      "legende": "Tombeau d’or : la vue s’élargit près des géants"
     },
     {
       "src": "/images/the-hunt-3d/03-nebuleuse-rose.webp",
@@ -116,52 +126,97 @@
       "h": 2174,
       "lp": 480,
       "format": "telephone",
-      "legende": "Nébuleuse Rose : bonus de vitesse au dernier moment"
+      "legende": "Nébuleuse rose : le traqueur dans le sillage"
     },
     {
-      "src": "/images/the-hunt-3d/04-sylve-emeraude.webp",
-      "petit": "/images/the-hunt-3d/04-sylve-emeraude-p.webp",
+      "src": "/images/the-hunt-3d/04-arene-boss.webp",
+      "petit": "/images/the-hunt-3d/04-arene-boss-p.webp",
       "l": 2000,
       "h": 1250,
       "lp": 900,
       "format": "ordinateur",
-      "legende": "Sylve Émeraude : on passe sous les arcs-en-ciel"
+      "legende": "L’Arène : le filament d’or annonce la charge du boss"
     },
     {
-      "src": "/images/the-hunt-3d/05-arene-noire.webp",
-      "petit": "/images/the-hunt-3d/05-arene-noire-p.webp",
+      "src": "/images/the-hunt-3d/05-casse.webp",
+      "petit": "/images/the-hunt-3d/05-casse-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le Casse : la lumière bleue des cristaux, les faisceaux des gardes"
+    },
+    {
+      "src": "/images/the-hunt-3d/06-orbe.webp",
+      "petit": "/images/the-hunt-3d/06-orbe-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’orbe tord l’espace autour d’elle"
+    },
+    {
+      "src": "/images/the-hunt-3d/07-hangar.webp",
+      "petit": "/images/the-hunt-3d/07-hangar-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le hangar et ses vaisseaux"
+    },
+    {
+      "src": "/images/the-hunt-3d/08-casino-rouge.webp",
+      "petit": "/images/the-hunt-3d/08-casino-rouge-p.webp",
       "l": 2000,
       "h": 1250,
       "lp": 900,
       "format": "ordinateur",
-      "legende": "L’Arène noire, le mode Compétition"
+      "legende": "Casino rouge : jetons, roulettes et machines à sous"
     },
     {
-      "src": "/images/the-hunt-3d/06-arene-noire-telephone.webp",
-      "petit": "/images/the-hunt-3d/06-arene-noire-telephone-p.webp",
+      "src": "/images/the-hunt-3d/09-sylve-emeraude.webp",
+      "petit": "/images/the-hunt-3d/09-sylve-emeraude-p.webp",
       "l": 1000,
       "h": 2174,
       "lp": 480,
       "format": "telephone",
-      "legende": "Plus on s’éloigne, plus chaque mètre rapporte"
+      "legende": "Sylve émeraude : temples oubliés et fougères géantes"
     },
     {
-      "src": "/images/the-hunt-3d/07-fleur-geante.webp",
-      "petit": "/images/the-hunt-3d/07-fleur-geante-p.webp",
+      "src": "/images/the-hunt-3d/10-abysse-azur.webp",
+      "petit": "/images/the-hunt-3d/10-abysse-azur-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Abysse azur : dieux marins et nautiles fossiles"
+    },
+    {
+      "src": "/images/the-hunt-3d/11-palais-de-glace.webp",
+      "petit": "/images/the-hunt-3d/11-palais-de-glace-p.webp",
       "l": 1000,
       "h": 2174,
       "lp": 480,
       "format": "telephone",
-      "legende": "Poursuite serrée derrière une rose géante"
+      "legende": "Palais de glace : ours sculptés et trous de ver"
     },
     {
-      "src": "/images/the-hunt-3d/08-skins.webp",
-      "petit": "/images/the-hunt-3d/08-skins-p.webp",
-      "l": 1000,
-      "h": 2174,
-      "lp": 480,
-      "format": "telephone",
-      "legende": "La galerie de vaisseaux (progression de démonstration)"
+      "src": "/images/the-hunt-3d/12-arene-noire.webp",
+      "petit": "/images/the-hunt-3d/12-arene-noire-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "L’arène noire, décor de la Compétition"
+    },
+    {
+      "src": "/images/the-hunt-3d/13-poursuite.webp",
+      "petit": "/images/the-hunt-3d/13-poursuite-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Nébula poursuivie par l’Abyssal"
     }
   ]
 }
