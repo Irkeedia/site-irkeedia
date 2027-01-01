@@ -31,6 +31,10 @@ npm run check    # types
 3. Ajouter le slug dans `src/data/ordre.json`.
 4. `NODE_PATH=<dossier avec playwright> node scripts/couvertures.cjs <slug>` : couverture et image de partage.
 
+## La télécommande d'Orion
+
+`/orion/telecommande` est la vraie application du robot, branchée sur un robot simulé (`public/orion/demo.js`) : aucune demande ne quitte la page. Après un changement de l'application : `node scripts/telecommande.mjs`. Les yeux (`public/orion/yeux.js`, tables `trou.gz`) sont le portage du programme de la carte. Section de la page projet : `src/components/Orion.astro`.
+
 ## Les idées de mise en scène
 
 - **La pierre** : le saphir du logo, en verre. Une seule sphère sculptée par une superquadrique : diamant, goutte, galet ou étoile selon un exposant. Elle réfracte le titre (copie dessinée dans une texture). Au défilement, on entre dedans : c'est le passage du jour à la nuit.

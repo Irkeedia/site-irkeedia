@@ -3,6 +3,7 @@ import Page from "@/layouts/Page.astro";
 import Carrousel from "@/components/Carrousel.astro";
 import Contact from "@/components/Contact.astro";
 import Fleche from "@/components/Fleche.astro";
+import Orion from "@/components/Orion.astro";
 import { projets, couverture, url, domaine, CATEGORIE, type Projet } from "@/lib/projets";
 import { nuit, jour, lisible, lueur } from "@/lib/couleurs";
 
@@ -39,6 +40,8 @@ const ld = { "@context": "https://schema.org", "@type": "CreativeWork", name: p.
         {p.concept.map((x, k) => <p class={k === 0 ? "premier" : ""} data-leve>{x}</p>)}
       </div>
     </section>
+
+    {p.slug === "orion" && <Orion />}
 
     {p.chiffres.length > 0 && (
       <section class="chiffres cadre" aria-label="En chiffres">

@@ -2,51 +2,51 @@
   "slug": "orion",
   "nom": "Orion",
   "categorie": "robot",
-  "accroche": "Un robot qui voit, parle et a son caractère.",
-  "resume": "Un robot compagnon bâti sur un Raspberry Pi 5 : il reconnaît les objets, converse à voix haute, affiche ses émotions sur un visage animé et roule sur demande.",
+  "accroche": "Un robot aux yeux de trou noir, qui écoute, répond et vous suit.",
+  "resume": "Un robot à roues bâti sur un Raspberry Pi 5. Il discute à voix haute, mesure la pièce autour de lui grâce à un lidar, et son regard change avec son humeur.",
   "concept": [
-    "Orion est un robot à roues avec un écran pour visage. Une caméra et une puce dédiée repèrent personnes et objets autour de lui, un micro écoute, et une IA vocale répond directement en audio, avec un ton volontairement hautain et drôle.",
-    "On le conduit à la voix, ou depuis un téléphone avec une télécommande à joystick. Son visage change de couleur et d’expression selon l’humeur, et sa bouche suit les syllabes.",
-    "Un connecteur permet aussi à Claude de prendre la conversation : il regarde par la caméra, écoute, parle et propose de petits déplacements mesurés par les capteurs des roues."
+    "Orion est un petit robot de compagnie. On lui parle, il répond de vive voix, avec ses propres opinions et sans mauvaise humeur. Ses deux yeux sont de vrais écrans ronds : ils clignent, suivent un visage, s’écarquillent ou se plissent selon la conversation.",
+    "Il ne regarde pas seulement avec ses caméras. Un lidar mesure tout autour de lui la distance des murs et des meubles, dix fois par seconde. C’est lui qui refuse d’avancer devant un obstacle, et c’est lui qui repère des jambes quand on dit « suis-moi ».",
+    "On le conduit à la voix ou depuis un téléphone. Claude peut aussi prendre la parole à sa place : il regarde par ses caméras, écoute, répond, et ne roule que si on l’y autorise."
   ],
   "histoire": [
-    "Les premières sauvegardes datent de février 2026 : vision, ouïe et mémoire, puis un visage animé et la reconnaissance des visages. En quelques semaines, Orion apprend à répondre en continu et à réagir sans qu’on lui parle.",
-    "En avril arrivent la télécommande avec caméra et le réglage du Wi-Fi sans clavier. En juillet, tout passe à une IA vocale en direct : fini l’enchaînement écoute, texte, synthèse. La mémoire devient locale.",
-    "Le 3 décembre 2026, Orion est relié à Claude, avec des lignes de guidage dessinées sur l’image, façon caméra de recul, et des mouvements courts et bornés."
+    "Orion commence en février 2026 avec un écran pour visage, une puce de vision et un caractère volontairement hautain. Au fil des mois, il gagne une télécommande, une voix en direct et une mémoire, mais son programme devient lourd.",
+    "En décembre, tout change. Un lidar lui donne le sens des distances. Puis, dans la nuit du 30 au 31, son cerveau est réécrit de zéro : plus d’écran, plus de puce de vision, un programme court et un caractère gentil. Deux yeux ronds remplacent le visage.",
+    "Le 1er janvier 2027, il apprend à suivre quelqu’un en contournant les meubles et à s’éteindre quand on le lui demande. Le suivi a d’abord été mis au point dans une pièce simulée, puis les roues en l’air. Il reste à l’essayer pour de bon, au sol."
   ],
   "points": [
     {
-      "titre": "Un regard qui change de couleur",
-      "texte": "Treize expressions dessinées en code, de la joie au soupçon, avec dix palettes lumineuses."
+      "titre": "Des yeux qui courbent la lumière",
+      "texte": "Sa pupille est un trou noir. Le disque lumineux autour suit un vrai calcul du trajet de la lumière, puis s’anime en direct sur une petite puce, à trente images par seconde."
     },
     {
-      "titre": "Trois sécurités pour s’arrêter",
-      "texte": "Relâcher la commande, une surveillance sur le robot et une autre dans l’Arduino : sans ordre, le freinage arrive en une demi-seconde au plus."
+      "titre": "Il dit non",
+      "texte": "À moins de vingt-cinq centimètres d’un obstacle, il refuse d’avancer, quel que soit celui qui conduit. Et sans nouvel ordre, les roues freinent seules en une demi-seconde."
     },
     {
-      "titre": "Une vision embarquée",
-      "texte": "Une puce Hailo reconnaît quatre-vingts catégories d’objets autour de trente fois par seconde, sans passer par Internet."
+      "titre": "Suis-moi",
+      "texte": "Il repère des jambes avec son lidar, garde environ quatre-vingts centimètres de distance et cherche un passage entre les meubles. Le mot « stop » coupe les roues tout de suite."
     },
     {
-      "titre": "Une mémoire locale",
-      "texte": "Ce qu’Orion retient reste dans une petite base de données, sur le robot."
+      "titre": "Un visage reste chez lui",
+      "texte": "Le suivi du regard se calcule entièrement sur le robot : aucune image n’est envoyée pour ça."
     },
     {
-      "titre": "Conduit par petites touches",
-      "texte": "Avec Claude, un déplacement vaut au plus quarante centimètres ou un quart de tour, et le robot trouve seul la puissance nécessaire."
+      "titre": "Deux « oui » pour s’éteindre",
+      "texte": "« Éteins-toi » ne suffit pas : il demande confirmation et attend une vraie réponse. Et si plus personne n’est là depuis une demi-heure, il prévient, puis s’éteint seul."
     }
   ],
   "chiffres": [
     {
-      "valeur": "13",
-      "libelle": "expressions"
+      "valeur": "10",
+      "libelle": "expressions du regard"
     },
     {
-      "valeur": "80",
-      "libelle": "catégories d’objets reconnues"
+      "valeur": "30",
+      "libelle": "images par seconde dans ses yeux"
     },
     {
-      "valeur": "7",
+      "valeur": "8",
       "libelle": "outils offerts à Claude"
     },
     {
@@ -56,12 +56,13 @@
   ],
   "technique": [
     "Raspberry Pi 5",
-    "Hailo 8L",
-    "YOLOv8",
+    "Lidar LD06",
+    "ESP32-S3",
+    "Arduino Mega",
     "Gemini Live",
+    "OpenCV",
     "Python",
-    "Flask",
-    "Arduino",
+    "C++",
     "MCP"
   ],
   "etapes": [
@@ -70,20 +71,28 @@
       "texte": "Première sauvegarde : vision, ouïe et mémoire."
     },
     {
-      "date": "2026-02-17",
-      "texte": "Visage animé, reconnaissance des visages et roues motrices."
-    },
-    {
       "date": "2026-04",
-      "texte": "Télécommande avec caméra et réglage du Wi-Fi."
+      "texte": "Télécommande avec caméra."
     },
     {
       "date": "2026-07",
-      "texte": "IA vocale en direct, mémoire locale, visage V4 et navigation par la vision."
+      "texte": "Voix en direct et mémoire locale."
     },
     {
       "date": "2026-12-03",
-      "texte": "Connecteur Claude, lignes de guidage et mouvements mesurés."
+      "texte": "Claude peut voir, écouter et parler à travers lui."
+    },
+    {
+      "date": "2026-12-10",
+      "texte": "Lidar et seconde caméra : il connaît les distances."
+    },
+    {
+      "date": "2026-12-31",
+      "texte": "Nouveau cerveau, deux yeux ronds et un caractère gentil."
+    },
+    {
+      "date": "2027-01-01",
+      "texte": "Suis-moi, extinction à la voix et regard « Singularité »."
     }
   ],
   "annee": "2026",
@@ -91,54 +100,81 @@
   "lien": null,
   "prive": true,
   "couleurs": [
-    "#4DE8FF",
-    "#E8C547"
+    "#7A4DFF",
+    "#5EE0FF"
   ],
   "captures": [
     {
-      "src": "/images/orion/01-visage.webp",
-      "petit": "/images/orion/01-visage-p.webp",
+      "src": "/images/orion/01-regard.webp",
+      "petit": "/images/orion/01-regard-p.webp",
       "l": 2000,
       "h": 1250,
       "lp": 900,
       "format": "ordinateur",
-      "legende": "Le visage au repos"
+      "legende": "Le regard « Singularité »"
     },
     {
-      "src": "/images/orion/02-visage-tendre.webp",
-      "petit": "/images/orion/02-visage-tendre-p.webp",
+      "src": "/images/orion/02-humeurs.webp",
+      "petit": "/images/orion/02-humeurs-p.webp",
       "l": 2000,
       "h": 1250,
       "lp": 900,
       "format": "ordinateur",
-      "legende": "Le visage qui parle, humeur tendre"
+      "legende": "Six de ses dix expressions"
     },
     {
-      "src": "/images/orion/03-expressions.webp",
-      "petit": "/images/orion/03-expressions-p.webp",
-      "l": 2000,
-      "h": 1250,
-      "lp": 900,
-      "format": "ordinateur",
-      "legende": "Dix des expressions d’Orion"
-    },
-    {
-      "src": "/images/orion/04-telecommande.webp",
-      "petit": "/images/orion/04-telecommande-p.webp",
+      "src": "/images/orion/04-vision.webp",
+      "petit": "/images/orion/04-vision-p.webp",
       "l": 1000,
       "h": 2174,
       "lp": 480,
       "format": "telephone",
-      "legende": "La télécommande. Données de démonstration, image simulée"
+      "legende": "La télécommande. Robot et pièce simulés"
     },
     {
-      "src": "/images/orion/05-allumage.webp",
-      "petit": "/images/orion/05-allumage-p.webp",
+      "src": "/images/orion/03-telecommande.webp",
+      "petit": "/images/orion/03-telecommande-p.webp",
       "l": 2000,
       "h": 1250,
       "lp": 900,
       "format": "ordinateur",
-      "legende": "L’écran d’allumage"
+      "legende": "Il suit quelqu’un, vu au radar. Robot et pièce simulés"
+    },
+    {
+      "src": "/images/orion/05-yeux.webp",
+      "petit": "/images/orion/05-yeux-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le choix des yeux et de l’humeur"
+    },
+    {
+      "src": "/images/orion/07-circuit-cyborg.webp",
+      "petit": "/images/orion/07-circuit-cyborg-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Ses deux autres regards, Circuit et Cyborg"
+    },
+    {
+      "src": "/images/orion/06-radar.webp",
+      "petit": "/images/orion/06-radar-p.webp",
+      "l": 1000,
+      "h": 2174,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Le radar lidar. Pièce simulée"
+    },
+    {
+      "src": "/images/orion/08-ancien-visage.webp",
+      "petit": "/images/orion/08-ancien-visage-p.webp",
+      "l": 2000,
+      "h": 1250,
+      "lp": 900,
+      "format": "ordinateur",
+      "legende": "Son ancien visage, sur écran, jusqu’en décembre 2026"
     }
   ]
 }
