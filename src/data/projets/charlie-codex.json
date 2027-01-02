@@ -6,10 +6,10 @@
   "resume": "Une application mobile pour se préparer et tenir quand le réseau tombe : plus de 1 500 fiches hors ligne, des cartes, une boîte à outils, un assistant IA que l’on peut appeler et des messages sans antenne.",
   "concept": [
     "Panne de courant, tempête, randonnée qui tourne mal : c’est au moment où l’on a le plus besoin d’informations que la connexion manque. Charlie Codex est pensé comme une assurance dans le téléphone : plus de 1 500 fiches sur la santé, l’eau, le feu, l’orientation, les plantes ou l’énergie, lisibles à zéro barre de réseau.",
-    "Tout commence par un bilan de survie : quelques questions, puis les trois risques prioritaires de la commune, chacun avec sa source. En France, il s’appuie sur les données publiques Géorisques. L’accueil dit ensuite à combien de pour cent le téléphone est prêt, et quelle est la prochaine étape.",
+    "Tout commence par un bilan de survie : quelques questions, puis les trois risques prioritaires de la commune, chacun avec sa source. En France, il s’appuie sur les données publiques Géorisques. L’accueil, une carte en relief qui suit l’heure du jour, montre ensuite la prochaine étape et à combien de pour cent le téléphone est prêt.",
     "Autour des fiches, une boîte à outils : cartes hors ligne de six pays avec position et repères, inventaire avec dates de péremption, plan 72 heures adapté au foyer, boussole, calculateurs, énergie, herbier et journal de situation.",
     "Charlie, l’assistant, tient une seule conversation, à l’écrit ou au téléphone. Il ne fait pas que répondre : il ajoute un article au stock, règle le plan 72 heures, ouvre la bonne page. Sans connexion, il s’appuie sur les fiches du téléphone.",
-    "Et quand les antennes se taisent, les téléphones se parlent entre eux : radar et messages chiffrés en Bluetooth, camp Wi-Fi local, morse par le son et la lumière, et un « Super réseau » où chaque téléphone relaie les messages des autres."
+    "Avec du réseau, la « Sortie entre amis » montre tout le groupe sur la carte et permet de se parler. Et quand les antennes se taisent, les téléphones se parlent entre eux : radar et messages chiffrés en Bluetooth, camp Wi-Fi local, morse par le son et la lumière, et un « Super réseau » où chaque téléphone relaie les messages des autres."
   ],
   "histoire": [
     "Le projet démarre en novembre 2025 sous le nom de « codex de survie », avec une base de fiches et une interface violette. Très vite il prend le nom de Charlie Codex, et Charlie devient le nom de l’assistant.",
@@ -108,6 +108,14 @@
     {
       "date": "2026-12-25",
       "texte": "Une seule conversation, une mémoire, Gemma 4 hors ligne et 338 nouvelles fiches par langue."
+    },
+    {
+      "date": "2026-12-31",
+      "texte": "« Sortie entre amis », nouveau visage de Charlie et site entièrement refait."
+    },
+    {
+      "date": "2027-01-02",
+      "texte": "Nouvel accueil en relief, qui suit l’heure du jour, et fiches redessinées, sur Google Play."
     }
   ],
   "annee": "2025",
@@ -120,17 +128,26 @@
   ],
   "captures": [
     {
-      "src": "/images/charlie-codex/21-accueil.webp",
-      "petit": "/images/charlie-codex/21-accueil-p.webp",
+      "src": "/images/charlie-codex/41-accueil.webp",
+      "petit": "/images/charlie-codex/41-accueil-p.webp",
       "l": 1000,
       "h": 2173,
       "lp": 480,
       "format": "telephone",
-      "legende": "L’accueil dit à combien de pour cent le téléphone est prêt"
+      "legende": "L’accueil change avec l’heure du jour et montre la prochaine étape"
     },
     {
-      "src": "/images/charlie-codex/22-fiche.webp",
-      "petit": "/images/charlie-codex/22-fiche-p.webp",
+      "src": "/images/charlie-codex/42-familles.webp",
+      "petit": "/images/charlie-codex/42-familles-p.webp",
+      "l": 1000,
+      "h": 2173,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Les familles de fiches, chacune avec son Charlie"
+    },
+    {
+      "src": "/images/charlie-codex/43-fiche.webp",
+      "petit": "/images/charlie-codex/43-fiche-p.webp",
       "l": 1000,
       "h": 2173,
       "lp": 480,
@@ -138,17 +155,26 @@
       "legende": "Une fiche de survie, lisible sans réseau"
     },
     {
-      "src": "/images/charlie-codex/23-appel.webp",
-      "petit": "/images/charlie-codex/23-appel-p.webp",
+      "src": "/images/charlie-codex/44-preparation.webp",
+      "petit": "/images/charlie-codex/44-preparation-p.webp",
       "l": 1000,
       "h": 2173,
       "lp": 480,
       "format": "telephone",
-      "legende": "L’appel avec Charlie, sans quitter la discussion"
+      "legende": "Ce qui est prêt, et ce qui manque encore"
     },
     {
-      "src": "/images/charlie-codex/24-conversation.webp",
-      "petit": "/images/charlie-codex/24-conversation-p.webp",
+      "src": "/images/charlie-codex/45-appel.webp",
+      "petit": "/images/charlie-codex/45-appel-p.webp",
+      "l": 1000,
+      "h": 2173,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "L’appel avec Charlie"
+    },
+    {
+      "src": "/images/charlie-codex/46-conversation.webp",
+      "petit": "/images/charlie-codex/46-conversation-p.webp",
       "l": 1000,
       "h": 2173,
       "lp": 480,
@@ -156,13 +182,31 @@
       "legende": "Charlie répond d’après le stock du foyer. Réponse d’exemple"
     },
     {
-      "src": "/images/charlie-codex/25-connecte-ton-ia.webp",
-      "petit": "/images/charlie-codex/25-connecte-ton-ia-p.webp",
+      "src": "/images/charlie-codex/47-connecte-ton-ia.webp",
+      "petit": "/images/charlie-codex/47-connecte-ton-ia-p.webp",
       "l": 1000,
       "h": 2173,
       "lp": 480,
       "format": "telephone",
       "legende": "Brancher Claude, ChatGPT ou Muse sur l’app"
+    },
+    {
+      "src": "/images/charlie-codex/48-communiquer.webp",
+      "petit": "/images/charlie-codex/48-communiquer-p.webp",
+      "l": 1000,
+      "h": 2173,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "Communiquer : avec du réseau, ou quand plus rien ne capte"
+    },
+    {
+      "src": "/images/charlie-codex/49-sortie.webp",
+      "petit": "/images/charlie-codex/49-sortie-p.webp",
+      "l": 1000,
+      "h": 2173,
+      "lp": 480,
+      "format": "telephone",
+      "legende": "La « Sortie entre amis » : tout le groupe sur la carte. Groupe d’exemple"
     },
     {
       "src": "/images/charlie-codex/26-super-reseau.webp",
@@ -174,8 +218,8 @@
       "legende": "Le Super réseau : chaque message dit par combien de relais il est passé"
     },
     {
-      "src": "/images/charlie-codex/27-bilan.webp",
-      "petit": "/images/charlie-codex/27-bilan-p.webp",
+      "src": "/images/charlie-codex/51-bilan.webp",
+      "petit": "/images/charlie-codex/51-bilan-p.webp",
       "l": 1000,
       "h": 2173,
       "lp": 480,
@@ -201,8 +245,8 @@
       "legende": "La carte hors ligne et ses repères : camp, eau, voiture"
     },
     {
-      "src": "/images/charlie-codex/30-inventaire.webp",
-      "petit": "/images/charlie-codex/30-inventaire-p.webp",
+      "src": "/images/charlie-codex/54-inventaire.webp",
+      "petit": "/images/charlie-codex/54-inventaire-p.webp",
       "l": 1000,
       "h": 2173,
       "lp": 480,
@@ -210,8 +254,8 @@
       "legende": "L’inventaire et l’autonomie du foyer. Données de démonstration"
     },
     {
-      "src": "/images/charlie-codex/31-plan-72h.webp",
-      "petit": "/images/charlie-codex/31-plan-72h-p.webp",
+      "src": "/images/charlie-codex/55-plan-72h.webp",
+      "petit": "/images/charlie-codex/55-plan-72h-p.webp",
       "l": 1000,
       "h": 2173,
       "lp": 480,
@@ -237,8 +281,8 @@
       "legende": "Le morse, par le son et la lumière"
     },
     {
-      "src": "/images/charlie-codex/34-site.webp",
-      "petit": "/images/charlie-codex/34-site-p.webp",
+      "src": "/images/charlie-codex/57-site.webp",
+      "petit": "/images/charlie-codex/57-site-p.webp",
       "l": 2000,
       "h": 1250,
       "lp": 900,
